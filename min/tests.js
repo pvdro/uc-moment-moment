@@ -7634,7 +7634,7 @@
         var start = moment([2007, 1, 28]);
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ s: 44 }), true),
-            'birneçə saniyə',
+            'bir neçə saniyə',
             '44 seconds = a few seconds'
         );
         assert.equal(
@@ -7770,14 +7770,14 @@
     });
 
     test('suffix', function (assert) {
-        assert.equal(moment(30000).from(0), 'birneçə saniyə sonra', 'prefix');
-        assert.equal(moment(0).from(30000), 'birneçə saniyə əvvəl', 'suffix');
+        assert.equal(moment(30000).from(0), 'bir neçə saniyə sonra', 'prefix');
+        assert.equal(moment(0).from(30000), 'bir neçə saniyə əvvəl', 'suffix');
     });
 
     test('now from now', function (assert) {
         assert.equal(
             moment().fromNow(),
-            'birneçə saniyə əvvəl',
+            'bir neçə saniyə əvvəl',
             'now from now should display as in the past'
         );
     });
@@ -7785,7 +7785,7 @@
     test('fromNow', function (assert) {
         assert.equal(
             moment().add({ s: 30 }).fromNow(),
-            'birneçə saniyə sonra',
+            'bir neçə saniyə sonra',
             'in a few seconds'
         );
         assert.equal(moment().add({ d: 5 }).fromNow(), '5 gün sonra', 'in 5 days');
@@ -34081,7 +34081,7 @@
     test('translated invalid date', function (assert) {
         assert.equal(
             moment('nonsense', 'DD-MMM-YYYY').format(),
-            'Fecha invalida',
+            'Fecha inválida',
             'Invalid date should translate'
         );
     });
@@ -45699,7 +45699,7 @@
                 ['D Do DD', '14 14वेर 14'],
                 ['d do dddd ddd dd', '0 0 आयतार आयत. आ'],
                 ['DDD DDDo DDDD', '45 45 045'],
-                ['w wo ww', '6 6 06'],
+                ['w wo ww', '7 7 07'],
                 ['h hh', '3 03'],
                 ['H HH', '15 15'],
                 ['m mm', '25 25'],
@@ -46076,8 +46076,8 @@
     test('weeks year starting sunday format', function (assert) {
         assert.equal(
             moment([2012, 0, 1]).format('w ww wo'),
-            '52 52 52',
-            'Jan  1 2012 should be week 52'
+            '1 01 1',
+            'Jan  1 2012 should be week 1'
         );
         assert.equal(
             moment([2012, 0, 2]).format('w ww wo'),
@@ -46086,8 +46086,8 @@
         );
         assert.equal(
             moment([2012, 0, 8]).format('w ww wo'),
-            '1 01 1',
-            'Jan  8 2012 should be week 1'
+            '2 02 2',
+            'Jan  8 2012 should be week 2'
         );
         assert.equal(
             moment([2012, 0, 14]).format('w ww wo'),
@@ -46096,8 +46096,8 @@
         );
         assert.equal(
             moment([2012, 0, 15]).format('w ww wo'),
-            '2 02 2',
-            'Jan 15 2012 should be week 2'
+            '3 03 3',
+            'Jan 15 2012 should be week 3'
         );
     });
 
@@ -46551,7 +46551,7 @@
                 ['D Do DD', '14 14er 14'],
                 ['d do dddd ddd dd', '0 0 Aitar Ait. Ai'],
                 ['DDD DDDo DDDD', '45 45 045'],
-                ['w wo ww', '6 6 06'],
+                ['w wo ww', '7 7 07'],
                 ['h hh', '3 03'],
                 ['H HH', '15 15'],
                 ['m mm', '25 25'],
@@ -46928,8 +46928,8 @@
     test('weeks year starting sunday format', function (assert) {
         assert.equal(
             moment([2012, 0, 1]).format('w ww wo'),
-            '52 52 52',
-            'Jan  1 2012 should be week 52'
+            '1 01 1',
+            'Jan  1 2012 should be week 1'
         );
         assert.equal(
             moment([2012, 0, 2]).format('w ww wo'),
@@ -46938,8 +46938,8 @@
         );
         assert.equal(
             moment([2012, 0, 8]).format('w ww wo'),
-            '1 01 1',
-            'Jan  8 2012 should be week 1'
+            '2 02 2',
+            'Jan  8 2012 should be week 2'
         );
         assert.equal(
             moment([2012, 0, 14]).format('w ww wo'),
@@ -46948,8 +46948,8 @@
         );
         assert.equal(
             moment([2012, 0, 15]).format('w ww wo'),
-            '2 02 2',
-            'Jan 15 2012 should be week 2'
+            '3 03 3',
+            'Jan 15 2012 should be week 3'
         );
     });
 
@@ -126291,6 +126291,28 @@
             moment('2019-W01').format(moment.HTML5_FMT.WEEK),
             '2019-W01',
             'issue #4833 regression'
+        );
+    });
+
+    test('does not modify original moment instance', function (assert) {
+        let m = moment(0),
+            original = moment(0);
+        m.format('yyyy-MM-DD');
+        assert.equal(
+            m.toISOString(),
+            original.toISOString(),
+            'issue #5571 regression'
+        );
+
+        assert.deepEqual(
+            moment(new Date('2020-08-11 23:59:59'))
+                .format('yyyy-MM-DD HH:mm:ss')
+                .split(' '),
+            moment(new Date('2020-08-11 23:59:59'))
+                .format('HH:mm:ss yyyy-MM-DD')
+                .split(' ')
+                .reverse(),
+            'issue #5681 regression'
         );
     });
 
