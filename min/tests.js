@@ -394,9 +394,10 @@
     localeModule('af');
 
     test('parse', function (assert) {
-        var tests = 'Januarie Jan_Februarie Feb_Maart Mrt_April Apr_Mei Mei_Junie Jun_Julie Jul_Augustus Aug_September Sep_Oktober Okt_November Nov_Desember Des'.split(
-                '_'
-            ),
+        var tests =
+                'Januarie Jan_Februarie Feb_Maart Mrt_April Apr_Mei Mei_Junie Jun_Julie Jul_Augustus Aug_September Sep_Oktober Okt_November Nov_Desember Des'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -509,9 +510,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Januarie Jan_Februarie Feb_Maart Mrt_April Apr_Mei Mei_Junie Jun_Julie Jul_Augustus Aug_September Sep_Oktober Okt_November Nov_Desember Des'.split(
-                '_'
-            ),
+        var expected =
+                'Januarie Jan_Februarie Feb_Maart Mrt_April Apr_Mei Mei_Junie Jun_Julie Jul_Augustus Aug_September Sep_Oktober Okt_November Nov_Desember Des'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -523,9 +525,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sondag Son So_Maandag Maa Ma_Dinsdag Din Di_Woensdag Woe Wo_Donderdag Don Do_Vrydag Vry Vr_Saterdag Sat Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sondag Son So_Maandag Maa Ma_Dinsdag Din Di_Woensdag Woe Wo_Donderdag Don Do_Vrydag Vry Vr_Saterdag Sat Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -1233,9 +1236,10 @@
     localeModule('ar-dz');
 
     test('parse', function (assert) {
-        var tests = 'جانفي:جانفي_فيفري:فيفري_مارس:مارس_أفريل:أفريل_ماي:ماي_جوان:جوان_جويلية:جويلية_أوت:أوت_سبتمبر:سبتمبر_أكتوبر:أكتوبر_نوفمبر:نوفمبر_ديسمبر:ديسمبر'.split(
-                '_'
-            ),
+        var tests =
+                'جانفي:جانفي_فيفري:فيفري_مارس:مارس_أفريل:أفريل_ماي:ماي_جوان:جوان_جويلية:جويلية_أوت:أوت_سبتمبر:سبتمبر_أكتوبر:أكتوبر_نوفمبر:نوفمبر_ديسمبر:ديسمبر'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -1352,9 +1356,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'جانفي جانفي_فيفري فيفري_مارس مارس_أفريل أفريل_ماي ماي_جوان جوان_جويلية جويلية_أوت أوت_سبتمبر سبتمبر_أكتوبر أكتوبر_نوفمبر نوفمبر_ديسمبر ديسمبر'.split(
-                '_'
-            ),
+        var expected =
+                'جانفي جانفي_فيفري فيفري_مارس مارس_أفريل أفريل_ماي ماي_جوان جوان_جويلية جويلية_أوت أوت_سبتمبر سبتمبر_أكتوبر أكتوبر_نوفمبر نوفمبر_ديسمبر ديسمبر'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -1366,9 +1371,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
-                '_'
-            ),
+        var expected =
+                'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -2108,9 +2114,10 @@
     localeModule('ar-kw');
 
     test('parse', function (assert) {
-        var tests = 'يناير:يناير_فبراير:فبراير_مارس:مارس_أبريل:أبريل_ماي:ماي_يونيو:يونيو_يوليوز:يوليوز_غشت:غشت_شتنبر:شتنبر_أكتوبر:أكتوبر_نونبر:نونبر_دجنبر:دجنبر'.split(
-                '_'
-            ),
+        var tests =
+                'يناير:يناير_فبراير:فبراير_مارس:مارس_أبريل:أبريل_ماي:ماي_يونيو:يونيو_يوليوز:يوليوز_غشت:غشت_شتنبر:شتنبر_أكتوبر:أكتوبر_نونبر:نونبر_دجنبر:دجنبر'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -2223,9 +2230,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'يناير يناير_فبراير فبراير_مارس مارس_أبريل أبريل_ماي ماي_يونيو يونيو_يوليوز يوليوز_غشت غشت_شتنبر شتنبر_أكتوبر أكتوبر_نونبر نونبر_دجنبر دجنبر'.split(
-                '_'
-            ),
+        var expected =
+                'يناير يناير_فبراير فبراير_مارس مارس_أبريل أبريل_ماي ماي_يونيو يونيو_يوليوز يوليوز_غشت غشت_شتنبر شتنبر_أكتوبر أكتوبر_نونبر نونبر_دجنبر دجنبر'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -2237,9 +2245,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'الأحد احد ح_الإتنين اتنين ن_الثلاثاء ثلاثاء ث_الأربعاء اربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
-                '_'
-            ),
+        var expected =
+                'الأحد احد ح_الإتنين اتنين ن_الثلاثاء ثلاثاء ث_الأربعاء اربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -3096,9 +3105,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
-                '_'
-            ),
+        var expected =
+                'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -3861,9 +3871,10 @@
     localeModule('ar-ma');
 
     test('parse', function (assert) {
-        var tests = 'يناير:يناير_فبراير:فبراير_مارس:مارس_أبريل:أبريل_ماي:ماي_يونيو:يونيو_يوليوز:يوليوز_غشت:غشت_شتنبر:شتنبر_أكتوبر:أكتوبر_نونبر:نونبر_دجنبر:دجنبر'.split(
-                '_'
-            ),
+        var tests =
+                'يناير:يناير_فبراير:فبراير_مارس:مارس_أبريل:أبريل_ماي:ماي_يونيو:يونيو_يوليوز:يوليوز_غشت:غشت_شتنبر:شتنبر_أكتوبر:أكتوبر_نونبر:نونبر_دجنبر:دجنبر'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -3976,9 +3987,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'يناير يناير_فبراير فبراير_مارس مارس_أبريل أبريل_ماي ماي_يونيو يونيو_يوليوز يوليوز_غشت غشت_شتنبر شتنبر_أكتوبر أكتوبر_نونبر نونبر_دجنبر دجنبر'.split(
-                '_'
-            ),
+        var expected =
+                'يناير يناير_فبراير فبراير_مارس مارس_أبريل أبريل_ماي ماي_يونيو يونيو_يوليوز يوليوز_غشت غشت_شتنبر شتنبر_أكتوبر أكتوبر_نونبر نونبر_دجنبر دجنبر'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -3990,9 +4002,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'الأحد احد ح_الإثنين اثنين ن_الثلاثاء ثلاثاء ث_الأربعاء اربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
-                '_'
-            ),
+        var expected =
+                'الأحد احد ح_الإثنين اثنين ن_الثلاثاء ثلاثاء ث_الأربعاء اربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -4700,9 +4713,10 @@
     localeModule('ar-sa');
 
     test('parse', function (assert) {
-        var tests = 'يناير:يناير_فبراير:فبراير_مارس:مارس_أبريل:أبريل_مايو:مايو_يونيو:يونيو_يوليو:يوليو_أغسطس:أغسطس_سبتمبر:سبتمبر_أكتوبر:أكتوبر_نوفمبر:نوفمبر_ديسمبر:ديسمبر'.split(
-                '_'
-            ),
+        var tests =
+                'يناير:يناير_فبراير:فبراير_مارس:مارس_أبريل:أبريل_مايو:مايو_يونيو:يونيو_يوليو:يوليو_أغسطس:أغسطس_سبتمبر:سبتمبر_أكتوبر:أكتوبر_نوفمبر:نوفمبر_ديسمبر:ديسمبر'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -4819,9 +4833,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'يناير يناير_فبراير فبراير_مارس مارس_أبريل أبريل_مايو مايو_يونيو يونيو_يوليو يوليو_أغسطس أغسطس_سبتمبر سبتمبر_أكتوبر أكتوبر_نوفمبر نوفمبر_ديسمبر ديسمبر'.split(
-                '_'
-            ),
+        var expected =
+                'يناير يناير_فبراير فبراير_مارس مارس_أبريل أبريل_مايو مايو_يونيو يونيو_يوليو يوليو_أغسطس أغسطس_سبتمبر سبتمبر_أكتوبر أكتوبر_نوفمبر نوفمبر_ديسمبر ديسمبر'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -4833,9 +4848,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
-                '_'
-            ),
+        var expected =
+                'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -5558,9 +5574,10 @@
     localeModule('ar-tn');
 
     test('parse', function (assert) {
-        var tests = 'جانفي:جانفي_فيفري:فيفري_مارس:مارس_أفريل:أفريل_ماي:ماي_جوان:جوان_جويلية:جويلية_أوت:أوت_سبتمبر:سبتمبر_أكتوبر:أكتوبر_نوفمبر:نوفمبر_ديسمبر:ديسمبر'.split(
-                '_'
-            ),
+        var tests =
+                'جانفي:جانفي_فيفري:فيفري_مارس:مارس_أفريل:أفريل_ماي:ماي_جوان:جوان_جويلية:جويلية_أوت:أوت_سبتمبر:سبتمبر_أكتوبر:أكتوبر_نوفمبر:نوفمبر_ديسمبر:ديسمبر'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -5674,9 +5691,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'جانفي جانفي_فيفري فيفري_مارس مارس_أفريل أفريل_ماي ماي_جوان جوان_جويلية جويلية_أوت أوت_سبتمبر سبتمبر_أكتوبر أكتوبر_نوفمبر نوفمبر_ديسمبر ديسمبر'.split(
-                '_'
-            ),
+        var expected =
+                'جانفي جانفي_فيفري فيفري_مارس مارس_أفريل أفريل_ماي ماي_جوان جوان_جويلية جويلية_أوت أوت_سبتمبر سبتمبر_أكتوبر أكتوبر_نوفمبر نوفمبر_ديسمبر ديسمبر'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -5688,9 +5706,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
-                '_'
-            ),
+        var expected =
+                'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -6711,9 +6730,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
-                '_'
-            ),
+        var expected =
+                'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -7476,9 +7496,10 @@
     localeModule('az');
 
     test('parse', function (assert) {
-        var tests = 'yanvar yan_fevral fev_mart mar_Aprel apr_may may_iyun iyn_iyul iyl_Avqust avq_sentyabr sen_oktyabr okt_noyabr noy_dekabr dek'.split(
-                '_'
-            ),
+        var tests =
+                'yanvar yan_fevral fev_mart mar_Aprel apr_may may_iyun iyn_iyul iyl_Avqust avq_sentyabr sen_oktyabr okt_noyabr noy_dekabr dek'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -7603,9 +7624,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'yanvar yan_fevral fev_mart mar_aprel apr_may may_iyun iyn_iyul iyl_avqust avq_sentyabr sen_oktyabr okt_noyabr noy_dekabr dek'.split(
-                '_'
-            ),
+        var expected =
+                'yanvar yan_fevral fev_mart mar_aprel apr_may may_iyun iyn_iyul iyl_avqust avq_sentyabr sen_oktyabr okt_noyabr noy_dekabr dek'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -7617,9 +7639,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Bazar Baz Bz_Bazar ertəsi BzE BE_Çərşənbə axşamı ÇAx ÇA_Çərşənbə Çər Çə_Cümə axşamı CAx CA_Cümə Cüm Cü_Şənbə Şən Şə'.split(
-                '_'
-            ),
+        var expected =
+                'Bazar Baz Bz_Bazar ertəsi BzE BE_Çərşənbə axşamı ÇAx ÇA_Çərşənbə Çər Çə_Cümə axşamı CAx CA_Cümə Cüm Cü_Şənbə Şən Şə'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -8322,9 +8345,10 @@
     localeModule('be');
 
     test('parse', function (assert) {
-        var tests = 'студзень студ_люты лют_сакавік сак_красавік крас_травень трав_чэрвень чэрв_ліпень ліп_жнівень жнів_верасень вер_кастрычнік каст_лістапад ліст_снежань снеж'.split(
-                '_'
-            ),
+        var tests =
+                'студзень студ_люты лют_сакавік сак_красавік крас_травень трав_чэрвень чэрв_ліпень ліп_жнівень жнів_верасень вер_кастрычнік каст_лістапад ліст_снежань снеж'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -8464,9 +8488,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'студзень студ_люты лют_сакавік сак_красавік крас_травень трав_чэрвень чэрв_ліпень ліп_жнівень жнів_верасень вер_кастрычнік каст_лістапад ліст_снежань снеж'.split(
-                '_'
-            ),
+        var expected =
+                'студзень студ_люты лют_сакавік сак_красавік крас_травень трав_чэрвень чэрв_ліпень ліп_жнівень жнів_верасень вер_кастрычнік каст_лістапад ліст_снежань снеж'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -8479,12 +8504,14 @@
 
     test('format month case', function (assert) {
         var months = {
-                nominative: 'студзень_люты_сакавік_красавік_травень_чэрвень_ліпень_жнівень_верасень_кастрычнік_лістапад_снежань'.split(
-                    '_'
-                ),
-                accusative: 'студзеня_лютага_сакавіка_красавіка_траўня_чэрвеня_ліпеня_жніўня_верасня_кастрычніка_лістапада_снежня'.split(
-                    '_'
-                ),
+                nominative:
+                    'студзень_люты_сакавік_красавік_травень_чэрвень_ліпень_жнівень_верасень_кастрычнік_лістапад_снежань'.split(
+                        '_'
+                    ),
+                accusative:
+                    'студзеня_лютага_сакавіка_красавіка_траўня_чэрвеня_ліпеня_жніўня_верасня_кастрычніка_лістапада_снежня'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -8503,12 +8530,14 @@
 
     test('format month case with escaped symbols', function (assert) {
         var months = {
-                nominative: 'студзень_люты_сакавік_красавік_травень_чэрвень_ліпень_жнівень_верасень_кастрычнік_лістапад_снежань'.split(
-                    '_'
-                ),
-                accusative: 'студзеня_лютага_сакавіка_красавіка_траўня_чэрвеня_ліпеня_жніўня_верасня_кастрычніка_лістапада_снежня'.split(
-                    '_'
-                ),
+                nominative:
+                    'студзень_люты_сакавік_красавік_травень_чэрвень_ліпень_жнівень_верасень_кастрычнік_лістапад_снежань'.split(
+                        '_'
+                    ),
+                accusative:
+                    'студзеня_лютага_сакавіка_красавіка_траўня_чэрвеня_ліпеня_жніўня_верасня_кастрычніка_лістапада_снежня'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -8536,9 +8565,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'нядзеля нд нд_панядзелак пн пн_аўторак ат ат_серада ср ср_чацвер чц чц_пятніца пт пт_субота сб сб'.split(
-                '_'
-            ),
+        var expected =
+                'нядзеля нд нд_панядзелак пн пн_аўторак ат ат_серада ср ср_чацвер чц чц_пятніца пт пт_субота сб сб'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -9290,9 +9320,10 @@
     localeModule('bg');
 
     test('parse', function (assert) {
-        var tests = 'януари яну_февруари фев_март мар_април апр_май май_юни юни_юли юли_август авг_септември сеп_октомври окт_ноември ное_декември дек'.split(
-                '_'
-            ),
+        var tests =
+                'януари яну_февруари фев_март мар_април апр_май май_юни юни_юли юли_август авг_септември сеп_октомври окт_ноември ное_декември дек'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -9403,9 +9434,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'януари яну_февруари фев_март мар_април апр_май май_юни юни_юли юли_август авг_септември сеп_октомври окт_ноември ное_декември дек'.split(
-                '_'
-            ),
+        var expected =
+                'януари яну_февруари фев_март мар_април апр_май май_юни юни_юли юли_август авг_септември сеп_октомври окт_ноември ное_декември дек'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -9417,9 +9449,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'неделя нед нд_понеделник пон пн_вторник вто вт_сряда сря ср_четвъртък чет чт_петък пет пт_събота съб сб'.split(
-                '_'
-            ),
+        var expected =
+                'неделя нед нд_понеделник пон пн_вторник вто вт_сряда сря ср_четвъртък чет чт_петък пет пт_събота съб сб'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -10143,9 +10176,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'Zanwuyekalo Zan_Fewuruyekalo Few_Marisikalo Mar_Awirilikalo Awi_Mɛkalo Mɛ_Zuwɛnkalo Zuw_Zuluyekalo Zul_Utikalo Uti_Sɛtanburukalo Sɛt_ɔkutɔburukalo ɔku_Nowanburukalo Now_Desanburukalo Des'.split(
-                '_'
-            );
+            tests =
+                'Zanwuyekalo Zan_Fewuruyekalo Few_Marisikalo Mar_Awirilikalo Awi_Mɛkalo Mɛ_Zuwɛnkalo Zuw_Zuluyekalo Zul_Utikalo Uti_Sɛtanburukalo Sɛt_ɔkutɔburukalo ɔku_Nowanburukalo Now_Desanburukalo Des'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -10223,9 +10257,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'Zanwuyekalo Zan_Fewuruyekalo Few_Marisikalo Mar_Awirilikalo Awi_Mɛkalo Mɛ_Zuwɛnkalo Zuw_Zuluyekalo Zul_Utikalo Uti_Sɛtanburukalo Sɛt_ɔkutɔburukalo ɔku_Nowanburukalo Now_Desanburukalo Des'.split(
-                '_'
-            );
+            expected =
+                'Zanwuyekalo Zan_Fewuruyekalo Few_Marisikalo Mar_Awirilikalo Awi_Mɛkalo Mɛ_Zuwɛnkalo Zuw_Zuluyekalo Zul_Utikalo Uti_Sɛtanburukalo Sɛt_ɔkutɔburukalo ɔku_Nowanburukalo Now_Desanburukalo Des'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -10238,9 +10273,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'Kari Kar Ka_Ntɛnɛn Ntɛ Nt_Tarata Tar Ta_Araba Ara Ar_Alamisa Ala Al_Juma Jum Ju_Sibiri Sib Si'.split(
-                '_'
-            );
+            expected =
+                'Kari Kar Ka_Ntɛnɛn Ntɛ Nt_Tarata Tar Ta_Araba Ara Ar_Alamisa Ala Al_Juma Jum Ju_Sibiri Sib Si'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -10943,9 +10979,10 @@
     localeModule('bn-bd');
 
     test('parse', function (assert) {
-        var tests = 'জানুয়ারি জানু_ফেব্রুয়ারি ফেব্রু_মার্চ মার্চ_এপ্রিল এপ্রিল_মে মে_জুন জুন_জুলাই জুলাই_আগস্ট আগস্ট_সেপ্টেম্বর সেপ্ট_অক্টোবর অক্টো_নভেম্বর নভে_ডিসেম্বর ডিসে'.split(
-                '_'
-            ),
+        var tests =
+                'জানুয়ারি জানু_ফেব্রুয়ারি ফেব্রু_মার্চ মার্চ_এপ্রিল এপ্রিল_মে মে_জুন জুন_জুলাই জুলাই_আগস্ট আগস্ট_সেপ্টেম্বর সেপ্ট_অক্টোবর অক্টো_নভেম্বর নভে_ডিসেম্বর ডিসে'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -11057,9 +11094,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'জানুয়ারি জানু_ফেব্রুয়ারি ফেব্রু_মার্চ মার্চ_এপ্রিল এপ্রিল_মে মে_জুন জুন_জুলাই জুলাই_আগস্ট আগস্ট_সেপ্টেম্বর সেপ্ট_অক্টোবর অক্টো_নভেম্বর নভে_ডিসেম্বর ডিসে'.split(
-                '_'
-            ),
+        var expected =
+                'জানুয়ারি জানু_ফেব্রুয়ারি ফেব্রু_মার্চ মার্চ_এপ্রিল এপ্রিল_মে মে_জুন জুন_জুলাই জুলাই_আগস্ট আগস্ট_সেপ্টেম্বর সেপ্ট_অক্টোবর অক্টো_নভেম্বর নভে_ডিসেম্বর ডিসে'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -11071,9 +11109,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'রবিবার রবি রবি_সোমবার সোম সোম_মঙ্গলবার মঙ্গল মঙ্গল_বুধবার বুধ বুধ_বৃহস্পতিবার বৃহস্পতি বৃহ_শুক্রবার শুক্র শুক্র_শনিবার শনি শনি'.split(
-                '_'
-            ),
+        var expected =
+                'রবিবার রবি রবি_সোমবার সোম সোম_মঙ্গলবার মঙ্গল মঙ্গল_বুধবার বুধ বুধ_বৃহস্পতিবার বৃহস্পতি বৃহ_শুক্রবার শুক্র শুক্র_শনিবার শনি শনি'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -11809,9 +11848,10 @@
     localeModule('bn');
 
     test('parse', function (assert) {
-        var tests = 'জানুয়ারি জানু_ফেব্রুয়ারি ফেব্রু_মার্চ মার্চ_এপ্রিল এপ্রিল_মে মে_জুন জুন_জুলাই জুলাই_আগস্ট আগস্ট_সেপ্টেম্বর সেপ্ট_অক্টোবর অক্টো_নভেম্বর নভে_ডিসেম্বর ডিসে'.split(
-                '_'
-            ),
+        var tests =
+                'জানুয়ারি জানু_ফেব্রুয়ারি ফেব্রু_মার্চ মার্চ_এপ্রিল এপ্রিল_মে মে_জুন জুন_জুলাই জুলাই_আগস্ট আগস্ট_সেপ্টেম্বর সেপ্ট_অক্টোবর অক্টো_নভেম্বর নভে_ডিসেম্বর ডিসে'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -11923,9 +11963,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'জানুয়ারি জানু_ফেব্রুয়ারি ফেব্রু_মার্চ মার্চ_এপ্রিল এপ্রিল_মে মে_জুন জুন_জুলাই জুলাই_আগস্ট আগস্ট_সেপ্টেম্বর সেপ্ট_অক্টোবর অক্টো_নভেম্বর নভে_ডিসেম্বর ডিসে'.split(
-                '_'
-            ),
+        var expected =
+                'জানুয়ারি জানু_ফেব্রুয়ারি ফেব্রু_মার্চ মার্চ_এপ্রিল এপ্রিল_মে মে_জুন জুন_জুলাই জুলাই_আগস্ট আগস্ট_সেপ্টেম্বর সেপ্ট_অক্টোবর অক্টো_নভেম্বর নভে_ডিসেম্বর ডিসে'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -11937,9 +11978,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'রবিবার রবি রবি_সোমবার সোম সোম_মঙ্গলবার মঙ্গল মঙ্গল_বুধবার বুধ বুধ_বৃহস্পতিবার বৃহস্পতি বৃহ_শুক্রবার শুক্র শুক্র_শনিবার শনি শনি'.split(
-                '_'
-            ),
+        var expected =
+                'রবিবার রবি রবি_সোমবার সোম সোম_মঙ্গলবার মঙ্গল মঙ্গল_বুধবার বুধ বুধ_বৃহস্পতিবার বৃহস্পতি বৃহ_শুক্রবার শুক্র শুক্র_শনিবার শনি শনি'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -12683,9 +12725,10 @@
     localeModule('bo');
 
     test('parse', function (assert) {
-        var tests = 'ཟླ་བ་དང་པོ ཟླ་༡_ཟླ་བ་གཉིས་པ ཟླ་༢_ཟླ་བ་གསུམ་པ ཟླ་༣_ཟླ་བ་བཞི་པ ཟླ་༤_ཟླ་བ་ལྔ་པ ཟླ་༥_ཟླ་བ་དྲུག་པ ཟླ་༦_ཟླ་བ་བདུན་པ ཟླ་༧_ཟླ་བ་བརྒྱད་པ ཟླ་༨_ཟླ་བ་དགུ་པ ཟླ་༩_ཟླ་བ་བཅུ་པ ཟླ་༡༠_ཟླ་བ་བཅུ་གཅིག་པ ཟླ་༡༡_ཟླ་བ་བཅུ་གཉིས་པ ཟླ་༡༢'.split(
-                '_'
-            ),
+        var tests =
+                'ཟླ་བ་དང་པོ ཟླ་༡_ཟླ་བ་གཉིས་པ ཟླ་༢_ཟླ་བ་གསུམ་པ ཟླ་༣_ཟླ་བ་བཞི་པ ཟླ་༤_ཟླ་བ་ལྔ་པ ཟླ་༥_ཟླ་བ་དྲུག་པ ཟླ་༦_ཟླ་བ་བདུན་པ ཟླ་༧_ཟླ་བ་བརྒྱད་པ ཟླ་༨_ཟླ་བ་དགུ་པ ཟླ་༩_ཟླ་བ་བཅུ་པ ཟླ་༡༠_ཟླ་བ་བཅུ་གཅིག་པ ཟླ་༡༡_ཟླ་བ་བཅུ་གཉིས་པ ཟླ་༡༢'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -12800,9 +12843,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ཟླ་བ་དང་པོ ཟླ་༡_ཟླ་བ་གཉིས་པ ཟླ་༢_ཟླ་བ་གསུམ་པ ཟླ་༣_ཟླ་བ་བཞི་པ ཟླ་༤_ཟླ་བ་ལྔ་པ ཟླ་༥_ཟླ་བ་དྲུག་པ ཟླ་༦_ཟླ་བ་བདུན་པ ཟླ་༧_ཟླ་བ་བརྒྱད་པ ཟླ་༨_ཟླ་བ་དགུ་པ ཟླ་༩_ཟླ་བ་བཅུ་པ ཟླ་༡༠_ཟླ་བ་བཅུ་གཅིག་པ ཟླ་༡༡_ཟླ་བ་བཅུ་གཉིས་པ ཟླ་༡༢'.split(
-                '_'
-            ),
+        var expected =
+                'ཟླ་བ་དང་པོ ཟླ་༡_ཟླ་བ་གཉིས་པ ཟླ་༢_ཟླ་བ་གསུམ་པ ཟླ་༣_ཟླ་བ་བཞི་པ ཟླ་༤_ཟླ་བ་ལྔ་པ ཟླ་༥_ཟླ་བ་དྲུག་པ ཟླ་༦_ཟླ་བ་བདུན་པ ཟླ་༧_ཟླ་བ་བརྒྱད་པ ཟླ་༨_ཟླ་བ་དགུ་པ ཟླ་༩_ཟླ་བ་བཅུ་པ ཟླ་༡༠_ཟླ་བ་བཅུ་གཅིག་པ ཟླ་༡༡_ཟླ་བ་བཅུ་གཉིས་པ ཟླ་༡༢'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -12814,9 +12858,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'གཟའ་ཉི་མ་ ཉི་མ་ ཉི_གཟའ་ཟླ་བ་ ཟླ་བ་ ཟླ_གཟའ་མིག་དམར་ མིག་དམར་ མིག_གཟའ་ལྷག་པ་ ལྷག་པ་ ལྷག_གཟའ་ཕུར་བུ ཕུར་བུ ཕུར_གཟའ་པ་སངས་ པ་སངས་ སངས_གཟའ་སྤེན་པ་ སྤེན་པ་ སྤེན'.split(
-                '_'
-            ),
+        var expected =
+                'གཟའ་ཉི་མ་ ཉི་མ་ ཉི_གཟའ་ཟླ་བ་ ཟླ་བ་ ཟླ_གཟའ་མིག་དམར་ མིག་དམར་ མིག_གཟའ་ལྷག་པ་ ལྷག་པ་ ལྷག_གཟའ་ཕུར་བུ ཕུར་བུ ཕུར_གཟའ་པ་སངས་ པ་སངས་ སངས_གཟའ་སྤེན་པ་ སྤེན་པ་ སྤེན'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -13577,9 +13622,10 @@
     localeModule('br');
 
     test('parse', function (assert) {
-        var tests = 'Genver Gen_Cʼhwevrer Cʼhwe_Meurzh Meu_Ebrel Ebr_Mae Mae_Mezheven Eve_Gouere Gou_Eost Eos_Gwengolo Gwe_Here Her_Du Du_Kerzu Ker'.split(
-                '_'
-            ),
+        var tests =
+                'Genver Gen_Cʼhwevrer Cʼhwe_Meurzh Meu_Ebrel Ebr_Mae Mae_Mezheven Eve_Gouere Gou_Eost Eos_Gwengolo Gwe_Here Her_Du Du_Kerzu Ker'.split(
+                    '_'
+                ),
             i,
             monthsWithRegularQuoteMark = ["C'hwevrer", "C'hwe"];
 
@@ -13725,9 +13771,10 @@
 
     test('format month', function (assert) {
         moment.locale('br');
-        var expected = 'Genver Gen_Cʼhwevrer Cʼhwe_Meurzh Meu_Ebrel Ebr_Mae Mae_Mezheven Eve_Gouere Gou_Eost Eos_Gwengolo Gwe_Here Her_Du Du_Kerzu Ker'.split(
-                '_'
-            ),
+        var expected =
+                'Genver Gen_Cʼhwevrer Cʼhwe_Meurzh Meu_Ebrel Ebr_Mae Mae_Mezheven Eve_Gouere Gou_Eost Eos_Gwengolo Gwe_Here Her_Du Du_Kerzu Ker'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -13740,9 +13787,10 @@
 
     test('format week', function (assert) {
         moment.locale('br');
-        var expected = 'Sul Sul Su_Lun Lun Lu_Meurzh Meu Me_Mercʼher Mer Mer_Yaou Yao Ya_Gwener Gwe Gw_Sadorn Sad Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sul Sul Su_Lun Lun Lu_Meurzh Meu Me_Mercʼher Mer Mer_Yaou Yao Ya_Gwener Gwe Gw_Sadorn Sad Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -14511,9 +14559,10 @@
     localeModule('bs');
 
     test('parse', function (assert) {
-        var tests = 'januar jan._februar feb._mart mar._april apr._maj maj._juni jun._juli jul._august aug._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
-                '_'
-            ),
+        var tests =
+                'januar jan._februar feb._mart mar._april apr._maj maj._juni jun._juli jul._august aug._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -14625,9 +14674,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januar jan._februar feb._mart mar._april apr._maj maj._juni jun._juli jul._august aug._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
-                '_'
-            ),
+        var expected =
+                'januar jan._februar feb._mart mar._april apr._maj maj._juni jun._juli jul._august aug._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -14639,9 +14689,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'nedjelja ned. ne_ponedjeljak pon. po_utorak uto. ut_srijeda sri. sr_četvrtak čet. če_petak pet. pe_subota sub. su'.split(
-                '_'
-            ),
+        var expected =
+                'nedjelja ned. ne_ponedjeljak pon. po_utorak uto. ut_srijeda sri. sr_četvrtak čet. če_petak pet. pe_subota sub. su'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -15382,9 +15433,10 @@
     localeModule('ca');
 
     test('parse', function (assert) {
-        var tests = 'gener gen._febrer febr._març març_abril abr._maig maig_juny juny_juliol jul._agost ag._setembre set._octubre oct._novembre nov._desembre des.'.split(
-                '_'
-            ),
+        var tests =
+                'gener gen._febrer febr._març març_abril abr._maig maig_juny juny_juliol jul._agost ag._setembre set._octubre oct._novembre nov._desembre des.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -15496,9 +15548,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'gener gen._febrer febr._març març_abril abr._maig maig_juny juny_juliol jul._agost ag._setembre set._octubre oct._novembre nov._desembre des.'.split(
-                '_'
-            ),
+        var expected =
+                'gener gen._febrer febr._març març_abril abr._maig maig_juny juny_juliol jul._agost ag._setembre set._octubre oct._novembre nov._desembre des.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -15510,9 +15563,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'diumenge dg. dg_dilluns dl. dl_dimarts dt. dt_dimecres dc. dc_dijous dj. dj_divendres dv. dv_dissabte ds. ds'.split(
-                '_'
-            ),
+        var expected =
+                'diumenge dg. dg_dilluns dl. dl_dimarts dt. dt_dimecres dc. dc_dijous dj. dj_divendres dv. dv_dissabte ds. ds'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -16247,9 +16301,10 @@
     localeModule('cs');
 
     test('parse', function (assert) {
-        var tests = 'leden led ledna_únor úno února_březen bře března_duben dub dubna_květen kvě května_červen čvn června_červenec čvc července_srpen srp srpna_září zář září_říjen říj října_listopad lis listopadu_prosinec pro prosince'.split(
-                '_'
-            ),
+        var tests =
+                'leden led ledna_únor úno února_březen bře března_duben dub dubna_květen kvě května_červen čvn června_červenec čvc července_srpen srp srpna_září zář září_říjen říj října_listopad lis listopadu_prosinec pro prosince'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, monthIndex) {
             assert.equal(
@@ -16294,9 +16349,9 @@
 
     test('format', function (assert) {
         var a = [
-                ['dddd, MMMM Do YYYY, h:mm:ss', 'neděle, únor 14. 2010, 3:25:50'],
+                ['dddd, MMMM Do YYYY, h:mm:ss', 'neděle, února 14. 2010, 3:25:50'],
                 ['ddd, h', 'ne, 3'],
-                ['M Mo MM MMMM MMM', '2 2. 02 únor úno'],
+                ['M Mo MM MMMM MMM', '2 2. 02 února úno'],
                 ['YYYY YY', '2010 10'],
                 ['D Do DD', '14 14. 14'],
                 ['d do dddd ddd dd', '0 0. neděle ne ne'],
@@ -16310,9 +16365,9 @@
                 ['DDDo [den v roce]', '45. den v roce'],
                 ['LTS', '15:25:50'],
                 ['L', '14.02.2010'],
-                ['LL', '14. únor 2010'],
-                ['LLL', '14. únor 2010 15:25'],
-                ['LLLL', 'neděle 14. únor 2010 15:25'],
+                ['LL', '14. února 2010'],
+                ['LLL', '14. února 2010 15:25'],
+                ['LLLL', 'neděle 14. února 2010 15:25'],
                 ['l', '14. 2. 2010'],
                 ['ll', '14. úno 2010'],
                 ['lll', '14. úno 2010 15:25'],
@@ -16363,9 +16418,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'leden led_únor úno_březen bře_duben dub_květen kvě_červen čvn_červenec čvc_srpen srp_září zář_říjen říj_listopad lis_prosinec pro'.split(
-                '_'
-            ),
+        var expected =
+                'ledna led_února úno_března bře_dubna dub_května kvě_června čvn_července čvc_srpna srp_září zář_října říj_listopadu lis_prosince pro'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -16376,10 +16432,37 @@
         }
     });
 
+    test('format month case', function (assert) {
+        var months = {
+                nominative:
+                    'ledna_února_března_dubna_května_června_července_srpna_září_října_listopadu_prosince'.split(
+                        '_'
+                    ),
+                accusative:
+                    'leden_únor_březen_duben_květen_červen_červenec_srpen_září_říjen_listopad_prosinec'.split(
+                        '_'
+                    ),
+            },
+            i;
+        for (i = 0; i < 12; i++) {
+            assert.equal(
+                moment([2011, i, 1]).format('D MMMM'),
+                '1 ' + months.accusative[i],
+                '1 ' + months.accusative[i]
+            );
+            assert.equal(
+                moment([2011, i, 1]).format('MMMM'),
+                months.nominative[i],
+                '1 ' + months.nominative[i]
+            );
+        }
+    });
+
     test('format week', function (assert) {
-        var expected = 'neděle ne ne_pondělí po po_úterý út út_středa st st_čtvrtek čt čt_pátek pá pá_sobota so so'.split(
-                '_'
-            ),
+        var expected =
+                'neděle ne ne_pondělí po po_úterý út út_středa st st_čtvrtek čt čt_pátek pá pá_sobota so so'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -17275,9 +17358,10 @@
     localeModule('cv');
 
     test('parse', function (assert) {
-        var tests = 'кӑрлач кӑр_нарӑс нар_пуш пуш_ака ака_май май_ҫӗртме ҫӗр_утӑ утӑ_ҫурла ҫур_авӑн авн_юпа юпа_чӳк чӳк_раштав раш'.split(
-                '_'
-            ),
+        var tests =
+                'кӑрлач кӑр_нарӑс нар_пуш пуш_ака ака_май май_ҫӗртме ҫӗр_утӑ утӑ_ҫурла ҫур_авӑн авн_юпа юпа_чӳк чӳк_раштав раш'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -17389,9 +17473,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'кӑрлач кӑр_нарӑс нар_пуш пуш_ака ака_май май_ҫӗртме ҫӗр_утӑ утӑ_ҫурла ҫур_авӑн авн_юпа юпа_чӳк чӳк_раштав раш'.split(
-                '_'
-            ),
+        var expected =
+                'кӑрлач кӑр_нарӑс нар_пуш пуш_ака ака_май май_ҫӗртме ҫӗр_утӑ утӑ_ҫурла ҫур_авӑн авн_юпа юпа_чӳк чӳк_раштав раш'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -17403,9 +17488,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'вырсарникун выр вр_тунтикун тун тн_ытларикун ытл ыт_юнкун юн юн_кӗҫнерникун кӗҫ кҫ_эрнекун эрн эр_шӑматкун шӑм шм'.split(
-                '_'
-            ),
+        var expected =
+                'вырсарникун выр вр_тунтикун тун тн_ытларикун ытл ыт_юнкун юн юн_кӗҫнерникун кӗҫ кҫ_эрнекун эрн эр_шӑматкун шӑм шм'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -18127,9 +18213,10 @@
     localeModule('cy');
 
     test('parse', function (assert) {
-        var tests = 'Ionawr Ion_Chwefror Chwe_Mawrth Maw_Ebrill Ebr_Mai Mai_Mehefin Meh_Gorffennaf Gor_Awst Aws_Medi Med_Hydref Hyd_Tachwedd Tach_Rhagfyr Rhag'.split(
-                '_'
-            ),
+        var tests =
+                'Ionawr Ion_Chwefror Chwe_Mawrth Maw_Ebrill Ebr_Mai Mai_Mehefin Meh_Gorffennaf Gor_Awst Aws_Medi Med_Hydref Hyd_Tachwedd Tach_Rhagfyr Rhag'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -18242,9 +18329,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Ionawr Ion_Chwefror Chwe_Mawrth Maw_Ebrill Ebr_Mai Mai_Mehefin Meh_Gorffennaf Gor_Awst Aws_Medi Med_Hydref Hyd_Tachwedd Tach_Rhagfyr Rhag'.split(
-                '_'
-            ),
+        var expected =
+                'Ionawr Ion_Chwefror Chwe_Mawrth Maw_Ebrill Ebr_Mai Mai_Mehefin Meh_Gorffennaf Gor_Awst Aws_Medi Med_Hydref Hyd_Tachwedd Tach_Rhagfyr Rhag'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -18256,9 +18344,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Dydd Sul Sul Su_Dydd Llun Llun Ll_Dydd Mawrth Maw Ma_Dydd Mercher Mer Me_Dydd Iau Iau Ia_Dydd Gwener Gwe Gw_Dydd Sadwrn Sad Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Dydd Sul Sul Su_Dydd Llun Llun Ll_Dydd Mawrth Maw Ma_Dydd Mercher Mer Me_Dydd Iau Iau Ia_Dydd Gwener Gwe Gw_Dydd Sadwrn Sad Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -18964,9 +19053,10 @@
     localeModule('da');
 
     test('parse', function (assert) {
-        var tests = 'januar jan_februar feb_marts mar_april apr_maj maj_juni jun_juli jul_august aug_september sep_oktober okt_november nov_december dec'.split(
-                '_'
-            ),
+        var tests =
+                'januar jan_februar feb_marts mar_april apr_maj maj_juni jun_juli jul_august aug_september sep_oktober okt_november nov_december dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -19078,9 +19168,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januar jan_februar feb_marts mar_april apr_maj maj_juni jun_juli jul_august aug_september sep_oktober okt_november nov_december dec'.split(
-                '_'
-            ),
+        var expected =
+                'januar jan_februar feb_marts mar_april apr_maj maj_juni jun_juli jul_august aug_september sep_oktober okt_november nov_december dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -19092,9 +19183,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'søndag søn sø_mandag man ma_tirsdag tir ti_onsdag ons on_torsdag tor to_fredag fre fr_lørdag lør lø'.split(
-                '_'
-            ),
+        var expected =
+                'søndag søn sø_mandag man ma_tirsdag tir ti_onsdag ons on_torsdag tor to_fredag fre fr_lørdag lør lø'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -19804,9 +19896,10 @@
     localeModule('de-at');
 
     test('parse', function (assert) {
-        var tests = 'Jänner Jän._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
-                '_'
-            ),
+        var tests =
+                'Jänner Jän._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -19919,9 +20012,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Jänner Jän._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
-                '_'
-            ),
+        var expected =
+                'Jänner Jän._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -19933,9 +20027,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sonntag So. So_Montag Mo. Mo_Dienstag Di. Di_Mittwoch Mi. Mi_Donnerstag Do. Do_Freitag Fr. Fr_Samstag Sa. Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sonntag So. So_Montag Mo. Mo_Dienstag Di. Di_Mittwoch Mi. Mi_Donnerstag Do. Do_Freitag Fr. Fr_Samstag Sa. Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -20673,9 +20768,10 @@
     localeModule('de-ch');
 
     test('parse', function (assert) {
-        var tests = 'Januar Jan._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
-                '_'
-            ),
+        var tests =
+                'Januar Jan._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -20788,9 +20884,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Januar Jan._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
-                '_'
-            ),
+        var expected =
+                'Januar Jan._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -20802,9 +20899,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sonntag So So_Montag Mo Mo_Dienstag Di Di_Mittwoch Mi Mi_Donnerstag Do Do_Freitag Fr Fr_Samstag Sa Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sonntag So So_Montag Mo Mo_Dienstag Di Di_Mittwoch Mi Mi_Donnerstag Do Do_Freitag Fr Fr_Samstag Sa Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -21547,9 +21645,10 @@
     localeModule('de');
 
     test('parse', function (assert) {
-        var tests = 'Januar Jan._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
-                '_'
-            ),
+        var tests =
+                'Januar Jan._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -21661,9 +21760,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Januar Jan._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
-                '_'
-            ),
+        var expected =
+                'Januar Jan._Februar Feb._März März_April Apr._Mai Mai_Juni Juni_Juli Juli_August Aug._September Sep._Oktober Okt._November Nov._Dezember Dez.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -21675,9 +21775,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sonntag So. So_Montag Mo. Mo_Dienstag Di. Di_Mittwoch Mi. Mi_Donnerstag Do. Do_Freitag Fr. Fr_Samstag Sa. Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sonntag So. So_Montag Mo. Mo_Dienstag Di. Di_Mittwoch Mi. Mi_Donnerstag Do. Do_Freitag Fr. Fr_Samstag Sa. Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -23233,9 +23334,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'Ιανουάριος Ιαν_Φεβρουάριος Φεβ_Μάρτιος Μαρ_Απρίλιος Απρ_Μάιος Μαϊ_Ιούνιος Ιουν_Ιούλιος Ιουλ_Αύγουστος Αυγ_Σεπτέμβριος Σεπ_Οκτώβριος Οκτ_Νοέμβριος Νοε_Δεκέμβριος Δεκ'.split(
-                '_'
-            );
+            tests =
+                'Ιανουάριος Ιαν_Φεβρουάριος Φεβ_Μάρτιος Μαρ_Απρίλιος Απρ_Μάιος Μαϊ_Ιούνιος Ιουν_Ιούλιος Ιουλ_Αύγουστος Αυγ_Σεπτέμβριος Σεπ_Οκτώβριος Οκτ_Νοέμβριος Νοε_Δεκέμβριος Δεκ'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -23412,9 +23514,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'Ιανουάριος Ιαν_Φεβρουάριος Φεβ_Μάρτιος Μαρ_Απρίλιος Απρ_Μάιος Μαϊ_Ιούνιος Ιουν_Ιούλιος Ιουλ_Αύγουστος Αυγ_Σεπτέμβριος Σεπ_Οκτώβριος Οκτ_Νοέμβριος Νοε_Δεκέμβριος Δεκ'.split(
-                '_'
-            );
+            expected =
+                'Ιανουάριος Ιαν_Φεβρουάριος Φεβ_Μάρτιος Μαρ_Απρίλιος Απρ_Μάιος Μαϊ_Ιούνιος Ιουν_Ιούλιος Ιουλ_Αύγουστος Αυγ_Σεπτέμβριος Σεπ_Οκτώβριος Οκτ_Νοέμβριος Νοε_Δεκέμβριος Δεκ'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -23427,9 +23530,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'Κυριακή Κυρ Κυ_Δευτέρα Δευ Δε_Τρίτη Τρι Τρ_Τετάρτη Τετ Τε_Πέμπτη Πεμ Πε_Παρασκευή Παρ Πα_Σάββατο Σαβ Σα'.split(
-                '_'
-            );
+            expected =
+                'Κυριακή Κυρ Κυ_Δευτέρα Δευ Δε_Τρίτη Τρι Τρ_Τετάρτη Τετ Τε_Πέμπτη Πεμ Πε_Παρασκευή Παρ Πα_Σάββατο Σαβ Σα'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -24169,9 +24273,10 @@
     localeModule('en-au');
 
     test('parse', function (assert) {
-        var tests = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var tests =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -24283,9 +24388,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var expected =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -24297,9 +24403,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -25043,9 +25150,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            );
+            tests =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -25159,9 +25267,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            );
+            expected =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -25174,9 +25283,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
-                '_'
-            );
+            expected =
+                'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -25886,9 +25996,10 @@
     localeModule('en-gb');
 
     test('parse', function (assert) {
-        var tests = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var tests =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -26000,9 +26111,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var expected =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -26014,9 +26126,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -26725,9 +26838,10 @@
     localeModule('en-ie');
 
     test('parse', function (assert) {
-        var tests = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var tests =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -26839,9 +26953,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var expected =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -26853,9 +26968,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -27564,9 +27680,10 @@
     localeModule('en-il');
 
     test('parse', function (assert) {
-        var tests = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var tests =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -27678,9 +27795,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var expected =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -27692,9 +27810,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -28411,9 +28530,10 @@
     localeModule('en-in');
 
     test('parse', function (assert) {
-        var tests = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var tests =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -28509,9 +28629,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var expected =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -28523,9 +28644,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -29268,9 +29390,10 @@
     localeModule('en-nz');
 
     test('parse', function (assert) {
-        var tests = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var tests =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -29382,9 +29505,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var expected =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -29396,9 +29520,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -30107,9 +30232,10 @@
     localeModule('en-sg');
 
     test('parse', function (assert) {
-        var tests = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var tests =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -30205,9 +30331,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            ),
+        var expected =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -30219,9 +30346,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -30931,9 +31059,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            );
+            tests =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -31121,9 +31250,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
-                '_'
-            );
+            expected =
+                'January Jan_February Feb_March Mar_April Apr_May May_June Jun_July Jul_August Aug_September Sep_October Oct_November Nov_December Dec'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -31136,9 +31266,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
-                '_'
-            );
+            expected =
+                'Sunday Sun Su_Monday Mon Mo_Tuesday Tue Tu_Wednesday Wed We_Thursday Thu Th_Friday Fri Fr_Saturday Sat Sa'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -31885,9 +32016,10 @@
     localeModule('eo');
 
     test('parse', function (assert) {
-        var tests = 'januaro jan_februaro feb_marto mart_aprilo apr_majo maj_junio jun_julio jul_aŭgusto aŭg_septembro sept_oktobro okt_novembro nov_decembro dec'.split(
-                '_'
-            ),
+        var tests =
+                'januaro jan_februaro feb_marto mart_aprilo apr_majo maj_junio jun_julio jul_aŭgusto aŭg_septembro sept_oktobro okt_novembro nov_decembro dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -31999,9 +32131,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januaro jan_februaro feb_marto mart_aprilo apr_majo maj_junio jun_julio jul_aŭgusto aŭg_septembro sept_oktobro okt_novembro nov_decembro dec'.split(
-                '_'
-            ),
+        var expected =
+                'januaro jan_februaro feb_marto mart_aprilo apr_majo maj_junio jun_julio jul_aŭgusto aŭg_septembro sept_oktobro okt_novembro nov_decembro dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -32013,9 +32146,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'dimanĉo dim di_lundo lun lu_mardo mard ma_merkredo merk me_ĵaŭdo ĵaŭ ĵa_vendredo ven ve_sabato sab sa'.split(
-                '_'
-            ),
+        var expected =
+                'dimanĉo dim di_lundo lun lu_mardo mard ma_merkredo merk me_ĵaŭdo ĵaŭ ĵa_vendredo ven ve_sabato sab sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -32733,9 +32867,10 @@
     localeModule('es-do');
 
     test('parse', function (assert) {
-        var tests = 'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
-                '_'
-            ),
+        var tests =
+                'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -32848,9 +32983,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
-                '_'
-            ),
+        var expected =
+                'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -32862,9 +32998,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'domingo dom. do_lunes lun. lu_martes mar. ma_miércoles mié. mi_jueves jue. ju_viernes vie. vi_sábado sáb. sá'.split(
-                '_'
-            ),
+        var expected =
+                'domingo dom. do_lunes lun. lu_martes mar. ma_miércoles mié. mi_jueves jue. ju_viernes vie. vi_sábado sáb. sá'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -33599,9 +33736,10 @@
     localeModule('es-mx');
 
     test('parse', function (assert) {
-        var tests = 'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
-                '_'
-            ),
+        var tests =
+                'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -33714,9 +33852,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
-                '_'
-            ),
+        var expected =
+                'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -33728,9 +33867,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'domingo dom. do_lunes lun. lu_martes mar. ma_miércoles mié. mi_jueves jue. ju_viernes vie. vi_sábado sáb. sá'.split(
-                '_'
-            ),
+        var expected =
+                'domingo dom. do_lunes lun. lu_martes mar. ma_miércoles mié. mi_jueves jue. ju_viernes vie. vi_sábado sáb. sá'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -34506,9 +34646,10 @@
     localeModule('es-us');
 
     test('parse', function (assert) {
-        var tests = 'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
-                '_'
-            ),
+        var tests =
+                'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -34623,9 +34764,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
-                '_'
-            );
+            expected =
+                'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -34638,9 +34780,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'domingo dom. do_lunes lun. lu_martes mar. ma_miércoles mié. mi_jueves jue. ju_viernes vie. vi_sábado sáb. sá'.split(
-                '_'
-            );
+            expected =
+                'domingo dom. do_lunes lun. lu_martes mar. ma_miércoles mié. mi_jueves jue. ju_viernes vie. vi_sábado sáb. sá'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -35388,9 +35531,10 @@
     localeModule('es');
 
     test('parse', function (assert) {
-        var tests = 'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
-                '_'
-            ),
+        var tests =
+                'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -35503,9 +35647,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
-                '_'
-            ),
+        var expected =
+                'enero ene._febrero feb._marzo mar._abril abr._mayo may._junio jun._julio jul._agosto ago._septiembre sep._octubre oct._noviembre nov._diciembre dic.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -35517,9 +35662,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'domingo dom. do_lunes lun. lu_martes mar. ma_miércoles mié. mi_jueves jue. ju_viernes vie. vi_sábado sáb. sá'.split(
-                '_'
-            ),
+        var expected =
+                'domingo dom. do_lunes lun. lu_martes mar. ma_miércoles mié. mi_jueves jue. ju_viernes vie. vi_sábado sáb. sá'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -36257,9 +36403,10 @@
     localeModule('et');
 
     test('parse', function (assert) {
-        var tests = 'jaanuar jaan_veebruar veebr_märts märts_aprill apr_mai mai_juuni juuni_juuli juuli_august aug_september sept_oktoober okt_november nov_detsember dets'.split(
-                '_'
-            ),
+        var tests =
+                'jaanuar jaan_veebruar veebr_märts märts_aprill apr_mai mai_juuni juuni_juuli juuli_august aug_september sept_oktoober okt_november nov_detsember dets'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -36371,9 +36518,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'jaanuar jaan_veebruar veebr_märts märts_aprill apr_mai mai_juuni juuni_juuli juuli_august aug_september sept_oktoober okt_november nov_detsember dets'.split(
-                '_'
-            ),
+        var expected =
+                'jaanuar jaan_veebruar veebr_märts märts_aprill apr_mai mai_juuni juuni_juuli juuli_august aug_september sept_oktoober okt_november nov_detsember dets'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -36385,9 +36533,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'pühapäev P P_esmaspäev E E_teisipäev T T_kolmapäev K K_neljapäev N N_reede R R_laupäev L L'.split(
-                '_'
-            ),
+        var expected =
+                'pühapäev P P_esmaspäev E E_teisipäev T T_kolmapäev K K_neljapäev N N_reede R R_laupäev L L'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -37183,9 +37332,10 @@
     localeModule('eu');
 
     test('parse', function (assert) {
-        var tests = 'urtarrila urt._otsaila ots._martxoa mar._apirila api._maiatza mai._ekaina eka._uztaila uzt._abuztua abu._iraila ira._urria urr._azaroa aza._abendua abe.'.split(
-                '_'
-            ),
+        var tests =
+                'urtarrila urt._otsaila ots._martxoa mar._apirila api._maiatza mai._ekaina eka._uztaila uzt._abuztua abu._iraila ira._urria urr._azaroa aza._abendua abe.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -37297,9 +37447,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'urtarrila urt._otsaila ots._martxoa mar._apirila api._maiatza mai._ekaina eka._uztaila uzt._abuztua abu._iraila ira._urria urr._azaroa aza._abendua abe.'.split(
-                '_'
-            ),
+        var expected =
+                'urtarrila urt._otsaila ots._martxoa mar._apirila api._maiatza mai._ekaina eka._uztaila uzt._abuztua abu._iraila ira._urria urr._azaroa aza._abendua abe.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -37311,9 +37462,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'igandea ig. ig_astelehena al. al_asteartea ar. ar_asteazkena az. az_osteguna og. og_ostirala ol. ol_larunbata lr. lr'.split(
-                '_'
-            ),
+        var expected =
+                'igandea ig. ig_astelehena al. al_asteartea ar. ar_asteazkena az. az_osteguna og. og_ostirala ol. ol_larunbata lr. lr'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -38021,9 +38173,10 @@
     localeModule('fa');
 
     test('parse', function (assert) {
-        var tests = 'ژانویه_فوریه_مارس_آوریل_مه_ژوئن_ژوئیه_اوت_سپتامبر_اکتبر_نوامبر_دسامبر'.split(
-                '_'
-            ),
+        var tests =
+                'ژانویه_فوریه_مارس_آوریل_مه_ژوئن_ژوئیه_اوت_سپتامبر_اکتبر_نوامبر_دسامبر'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -38136,9 +38289,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ژانویه ژانویه_فوریه فوریه_مارس مارس_آوریل آوریل_مه مه_ژوئن ژوئن_ژوئیه ژوئیه_اوت اوت_سپتامبر سپتامبر_اکتبر اکتبر_نوامبر نوامبر_دسامبر دسامبر'.split(
-                '_'
-            ),
+        var expected =
+                'ژانویه ژانویه_فوریه فوریه_مارس مارس_آوریل آوریل_مه مه_ژوئن ژوئن_ژوئیه ژوئیه_اوت اوت_سپتامبر سپتامبر_اکتبر اکتبر_نوامبر نوامبر_دسامبر دسامبر'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -38150,9 +38304,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'یک\u200cشنبه یک\u200cشنبه ی_دوشنبه دوشنبه د_سه\u200cشنبه سه\u200cشنبه س_چهارشنبه چهارشنبه چ_پنج\u200cشنبه پنج\u200cشنبه پ_جمعه جمعه ج_شنبه شنبه ش'.split(
-                '_'
-            ),
+        var expected =
+                'یک\u200cشنبه یک\u200cشنبه ی_دوشنبه دوشنبه د_سه\u200cشنبه سه\u200cشنبه س_چهارشنبه چهارشنبه چ_پنج\u200cشنبه پنج\u200cشنبه پ_جمعه جمعه ج_شنبه شنبه ش'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -38875,9 +39030,10 @@
     localeModule('fi');
 
     test('parse', function (assert) {
-        var tests = 'tammikuu tammi_helmikuu helmi_maaliskuu maalis_huhtikuu huhti_toukokuu touko_kesäkuu kesä_heinäkuu heinä_elokuu elo_syyskuu syys_lokakuu loka_marraskuu marras_joulukuu joulu'.split(
-                '_'
-            ),
+        var tests =
+                'tammikuu tammi_helmikuu helmi_maaliskuu maalis_huhtikuu huhti_toukokuu touko_kesäkuu kesä_heinäkuu heinä_elokuu elo_syyskuu syys_lokakuu loka_marraskuu marras_joulukuu joulu'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -38989,9 +39145,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'tammikuu tammi_helmikuu helmi_maaliskuu maalis_huhtikuu huhti_toukokuu touko_kesäkuu kesä_heinäkuu heinä_elokuu elo_syyskuu syys_lokakuu loka_marraskuu marras_joulukuu joulu'.split(
-                '_'
-            ),
+        var expected =
+                'tammikuu tammi_helmikuu helmi_maaliskuu maalis_huhtikuu huhti_toukokuu touko_kesäkuu kesä_heinäkuu heinä_elokuu elo_syyskuu syys_lokakuu loka_marraskuu marras_joulukuu joulu'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -39003,9 +39160,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'sunnuntai su su_maanantai ma ma_tiistai ti ti_keskiviikko ke ke_torstai to to_perjantai pe pe_lauantai la la'.split(
-                '_'
-            ),
+        var expected =
+                'sunnuntai su su_maanantai ma ma_tiistai ti ti_keskiviikko ke ke_torstai to to_perjantai pe pe_lauantai la la'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -39757,9 +39915,10 @@
     localeModule('fil');
 
     test('parse', function (assert) {
-        var tests = 'Enero Ene_Pebrero Peb_Marso Mar_Abril Abr_Mayo May_Hunyo Hun_Hulyo Hul_Agosto Ago_Setyembre Set_Oktubre Okt_Nobyembre Nob_Disyembre Dis'.split(
-                '_'
-            ),
+        var tests =
+                'Enero Ene_Pebrero Peb_Marso Mar_Abril Abr_Mayo May_Hunyo Hun_Hulyo Hul_Agosto Ago_Setyembre Set_Oktubre Okt_Nobyembre Nob_Disyembre Dis'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -39872,9 +40031,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Enero Ene_Pebrero Peb_Marso Mar_Abril Abr_Mayo May_Hunyo Hun_Hulyo Hul_Agosto Ago_Setyembre Set_Oktubre Okt_Nobyembre Nob_Disyembre Dis'.split(
-                '_'
-            ),
+        var expected =
+                'Enero Ene_Pebrero Peb_Marso Mar_Abril Abr_Mayo May_Hunyo Hun_Hulyo Hul_Agosto Ago_Setyembre Set_Oktubre Okt_Nobyembre Nob_Disyembre Dis'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -39886,9 +40046,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Linggo Lin Li_Lunes Lun Lu_Martes Mar Ma_Miyerkules Miy Mi_Huwebes Huw Hu_Biyernes Biy Bi_Sabado Sab Sab'.split(
-                '_'
-            ),
+        var expected =
+                'Linggo Lin Li_Lunes Lun Lu_Martes Mar Ma_Miyerkules Miy Mi_Huwebes Huw Hu_Biyernes Biy Bi_Sabado Sab Sab'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -40598,9 +40759,10 @@
     localeModule('fo');
 
     test('parse', function (assert) {
-        var tests = 'januar jan_februar feb_mars mar_apríl apr_mai mai_juni jun_juli jul_august aug_september sep_oktober okt_november nov_desember des'.split(
-                '_'
-            ),
+        var tests =
+                'januar jan_februar feb_mars mar_apríl apr_mai mai_juni jun_juli jul_august aug_september sep_oktober okt_november nov_desember des'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -40712,9 +40874,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januar jan_februar feb_mars mar_apríl apr_mai mai_juni jun_juli jul_august aug_september sep_oktober okt_november nov_desember des'.split(
-                '_'
-            ),
+        var expected =
+                'januar jan_februar feb_mars mar_apríl apr_mai mai_juni jun_juli jul_august aug_september sep_oktober okt_november nov_desember des'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -40726,9 +40889,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'sunnudagur sun su_mánadagur mán má_týsdagur týs tý_mikudagur mik mi_hósdagur hós hó_fríggjadagur frí fr_leygardagur ley le'.split(
-                '_'
-            ),
+        var expected =
+                'sunnudagur sun su_mánadagur mán má_týsdagur týs tý_mikudagur mik mi_hósdagur hós hó_fríggjadagur frí fr_leygardagur ley le'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -41446,9 +41610,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
-                '_'
-            );
+            tests =
+                'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -41578,9 +41743,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
-                '_'
-            );
+            expected =
+                'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -41593,9 +41759,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'dimanche dim. di_lundi lun. lu_mardi mar. ma_mercredi mer. me_jeudi jeu. je_vendredi ven. ve_samedi sam. sa'.split(
-                '_'
-            );
+            expected =
+                'dimanche dim. di_lundi lun. lu_mardi mar. ma_mercredi mer. me_jeudi jeu. je_vendredi ven. ve_samedi sam. sa'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -42299,9 +42466,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
-                '_'
-            );
+            tests =
+                'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -42431,9 +42599,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
-                '_'
-            );
+            expected =
+                'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -42446,9 +42615,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'dimanche dim. di_lundi lun. lu_mardi mar. ma_mercredi mer. me_jeudi jeu. je_vendredi ven. ve_samedi sam. sa'.split(
-                '_'
-            );
+            expected =
+                'dimanche dim. di_lundi lun. lu_mardi mar. ma_mercredi mer. me_jeudi jeu. je_vendredi ven. ve_samedi sam. sa'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -43152,12 +43322,14 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
-                '_'
-            ),
-            testsNoDot = 'janvier janv_février févr_mars mars_avril avr_mai mai_juin juin_juillet juil_août août_septembre sept_octobre oct_novembre nov_décembre déc'.split(
-                '_'
-            );
+            tests =
+                'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
+                    '_'
+                ),
+            testsNoDot =
+                'janvier janv_février févr_mars mars_avril avr_mai mai_juin juin_juillet juil_août août_septembre sept_octobre oct_novembre nov_décembre déc'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -43306,9 +43478,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
-                '_'
-            );
+            expected =
+                'janvier janv._février févr._mars mars_avril avr._mai mai_juin juin_juillet juil._août août_septembre sept._octobre oct._novembre nov._décembre déc.'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -43321,9 +43494,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'dimanche dim. di_lundi lun. lu_mardi mar. ma_mercredi mer. me_jeudi jeu. je_vendredi ven. ve_samedi sam. sa'.split(
-                '_'
-            );
+            expected =
+                'dimanche dim. di_lundi lun. lu_mardi mar. ma_mercredi mer. me_jeudi jeu. je_vendredi ven. ve_samedi sam. sa'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -44026,9 +44200,10 @@
     localeModule('fy');
 
     test('parse', function (assert) {
-        var tests = 'jannewaris jan._febrewaris feb._maart mrt._april apr._maaie mai._juny jun._july jul._augustus aug._septimber sep._oktober okt._novimber nov._desimber des.'.split(
-                '_'
-            ),
+        var tests =
+                'jannewaris jan._febrewaris feb._maart mrt._april apr._maaie mai._juny jun._july jul._augustus aug._septimber sep._oktober okt._novimber nov._desimber des.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -44143,9 +44318,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'jannewaris jan._febrewaris feb._maart mrt._april apr._maaie mai_juny jun._july jul._augustus aug._septimber sep._oktober okt._novimber nov._desimber des.'.split(
-                '_'
-            ),
+        var expected =
+                'jannewaris jan._febrewaris feb._maart mrt._april apr._maaie mai_juny jun._july jul._augustus aug._septimber sep._oktober okt._novimber nov._desimber des.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -44157,9 +44333,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'snein si. Si_moandei mo. Mo_tiisdei ti. Ti_woansdei wo. Wo_tongersdei to. To_freed fr. Fr_sneon so. So'.split(
-                '_'
-            ),
+        var expected =
+                'snein si. Si_moandei mo. Mo_tiisdei ti. Ti_woansdei wo. Wo_tongersdei to. To_freed fr. Fr_sneon so. So'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -46575,9 +46752,10 @@
     localeModule('gl');
 
     test('parse', function (assert) {
-        var tests = 'xaneiro xan._febreiro feb._marzo mar._abril abr._maio mai._xuño xuñ._xullo xul._agosto ago._setembro set._outubro out._novembro nov._decembro dec.'.split(
-                '_'
-            ),
+        var tests =
+                'xaneiro xan._febreiro feb._marzo mar._abril abr._maio mai._xuño xuñ._xullo xul._agosto ago._setembro set._outubro out._novembro nov._decembro dec.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -46688,9 +46866,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'xaneiro xan._febreiro feb._marzo mar._abril abr._maio mai._xuño xuñ._xullo xul._agosto ago._setembro set._outubro out._novembro nov._decembro dec.'.split(
-                '_'
-            ),
+        var expected =
+                'xaneiro xan._febreiro feb._marzo mar._abril abr._maio mai._xuño xuñ._xullo xul._agosto ago._setembro set._outubro out._novembro nov._decembro dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -46702,9 +46881,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'domingo dom. do_luns lun. lu_martes mar. ma_mércores mér. mé_xoves xov. xo_venres ven. ve_sábado sáb. sá'.split(
-                '_'
-            ),
+        var expected =
+                'domingo dom. do_luns lun. lu_martes mar. ma_mércores mér. mé_xoves xov. xo_venres ven. ve_sábado sáb. sá'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -47435,9 +47615,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'जानेवारी जाने._फेब्रुवारी फेब्रु._मार्च मार्च_एप्रील एप्री._मे मे_जून जून_जुलय जुल._ऑगस्ट ऑग._सप्टेंबर सप्टें._ऑक्टोबर ऑक्टो._नोव्हेंबर नोव्हें._डिसेंबर डिसें.'.split(
-                '_'
-            );
+            tests =
+                'जानेवारी जाने._फेब्रुवारी फेब्रु._मार्च मार्च_एप्रील एप्री._मे मे_जून जून_जुलय जुल._ऑगस्ट ऑग._सप्टेंबर सप्टें._ऑक्टोबर ऑक्टो._नोव्हेंबर नोव्हें._डिसेंबर डिसें.'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -47536,9 +47717,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'जानेवारी जाने._फेब्रुवारी फेब्रु._मार्च मार्च_एप्रील एप्री._मे मे_जून जून_जुलय जुल._ऑगस्ट ऑग._सप्टेंबर सप्टें._ऑक्टोबर ऑक्टो._नोव्हेंबर नोव्हें._डिसेंबर डिसें.'.split(
-                '_'
-            );
+            expected =
+                'जानेवारी जाने._फेब्रुवारी फेब्रु._मार्च मार्च_एप्रील एप्री._मे मे_जून जून_जुलय जुल._ऑगस्ट ऑग._सप्टेंबर सप्टें._ऑक्टोबर ऑक्टो._नोव्हेंबर नोव्हें._डिसेंबर डिसें.'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -47551,9 +47733,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'आयतार आयत. आ_सोमार सोम. सो_मंगळार मंगळ. मं_बुधवार बुध. बु_बिरेस्तार ब्रेस्त. ब्रे_सुक्रार सुक्र. सु_शेनवार शेन. शे'.split(
-                '_'
-            );
+            expected =
+                'आयतार आयत. आ_सोमार सोम. सो_मंगळार मंगळ. मं_बुधवार बुध. बु_बिरेस्तार ब्रेस्त. ब्रे_सुक्रार सुक्र. सु_शेनवार शेन. शे'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -48273,9 +48456,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'Janer Jan._Febrer Feb._Mars Mars_Abril Abr._Mai Mai_Jun Jun_Julai Jul._Agost Ago._Setembr Set._Otubr Otu._Novembr Nov._Dezembr Dez.'.split(
-                '_'
-            );
+            tests =
+                'Janer Jan._Febrer Feb._Mars Mars_Abril Abr._Mai Mai_Jun Jun_Julai Jul._Agost Ago._Setembr Set._Otubr Otu._Novembr Nov._Dezembr Dez.'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -48388,9 +48572,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'Janer Jan._Febrer Feb._Mars Mars_Abril Abr._Mai Mai_Jun Jun_Julai Jul._Agost Ago._Setembr Set._Otubr Otu._Novembr Nov._Dezembr Dez.'.split(
-                '_'
-            );
+            expected =
+                'Janer Jan._Febrer Feb._Mars Mars_Abril Abr._Mai Mai_Jun Jun_Julai Jul._Agost Ago._Setembr Set._Otubr Otu._Novembr Nov._Dezembr Dez.'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -48403,9 +48588,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = "Aitar Ait. Ai_Somar Som. Sm_Mongllar Mon. Mo_Budhvar Bud. Bu_Birestar Bre. Br_Sukrar Suk. Su_Son'var Son. Sn".split(
-                '_'
-            );
+            expected =
+                "Aitar Ait. Ai_Somar Som. Sm_Mongllar Mon. Mo_Budhvar Bud. Bu_Birestar Bre. Br_Sukrar Suk. Su_Son'var Son. Sn".split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -49124,9 +49310,10 @@
     localeModule('gu');
 
     test('parse', function (assert) {
-        var tests = 'જાન્યુઆરી જાન્યુ._ફેબ્રુઆરી ફેબ્રુ._માર્ચ માર્ચ_એપ્રિલ એપ્રિ._મે મે_જૂન જૂન_જુલાઈ જુલા._ઑગસ્ટ ઑગ._સપ્ટેમ્બર સપ્ટે._ઑક્ટ્બર ઑક્ટ્._નવેમ્બર નવે._ડિસેમ્બર ડિસે..'.split(
-                '_'
-            ),
+        var tests =
+                'જાન્યુઆરી જાન્યુ._ફેબ્રુઆરી ફેબ્રુ._માર્ચ માર્ચ_એપ્રિલ એપ્રિ._મે મે_જૂન જૂન_જુલાઈ જુલા._ઑગસ્ટ ઑગ._સપ્ટેમ્બર સપ્ટે._ઑક્ટ્બર ઑક્ટ્._નવેમ્બર નવે._ડિસેમ્બર ડિસે..'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -49239,9 +49426,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'જાન્યુઆરી જાન્યુ._ફેબ્રુઆરી ફેબ્રુ._માર્ચ માર્ચ_એપ્રિલ એપ્રિ._મે મે_જૂન જૂન_જુલાઈ જુલા._ઑગસ્ટ ઑગ._સપ્ટેમ્બર સપ્ટે._ઑક્ટ્બર ઑક્ટ્._નવેમ્બર નવે._ડિસેમ્બર ડિસે.'.split(
-                '_'
-            ),
+        var expected =
+                'જાન્યુઆરી જાન્યુ._ફેબ્રુઆરી ફેબ્રુ._માર્ચ માર્ચ_એપ્રિલ એપ્રિ._મે મે_જૂન જૂન_જુલાઈ જુલા._ઑગસ્ટ ઑગ._સપ્ટેમ્બર સપ્ટે._ઑક્ટ્બર ઑક્ટ્._નવેમ્બર નવે._ડિસેમ્બર ડિસે.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -49253,9 +49441,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'રવિવાર રવિ ર_સોમવાર સોમ સો_મંગળવાર મંગળ મં_બુધ્વાર બુધ્ બુ_ગુરુવાર ગુરુ ગુ_શુક્રવાર શુક્ર શુ_શનિવાર શનિ શ'.split(
-                '_'
-            ),
+        var expected =
+                'રવિવાર રવિ ર_સોમવાર સોમ સો_મંગળવાર મંગળ મં_બુધ્વાર બુધ્ બુ_ગુરુવાર ગુરુ ગુ_શુક્રવાર શુક્ર શુ_શનિવાર શનિ શ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -49433,36 +49622,36 @@
     });
 
     test('calendar day', function (assert) {
-        var a = moment().hours(2).minutes(0).seconds(0);
+        var a = moment().hours(12).minutes(0).seconds(0);
 
         assert.equal(
             moment(a).calendar(),
-            'આજ રાત ૨:૦૦ વાગ્યે',
+            'આજ બપોર ૧૨:૦૦ વાગ્યે',
             'today at the same time'
         );
         assert.equal(
             moment(a).add({ m: 25 }).calendar(),
-            'આજ રાત ૨:૨૫ વાગ્યે',
+            'આજ બપોર ૧૨:૨૫ વાગ્યે',
             'Now plus 25 min'
         );
         assert.equal(
             moment(a).add({ h: 3 }).calendar(),
-            'આજ સવાર ૫:૦૦ વાગ્યે',
+            'આજ બપોર ૩:૦૦ વાગ્યે',
             'Now plus 3 hour'
         );
         assert.equal(
             moment(a).add({ d: 1 }).calendar(),
-            'કાલે રાત ૨:૦૦ વાગ્યે',
+            'કાલે બપોર ૧૨:૦૦ વાગ્યે',
             'tomorrow at the same time'
         );
         assert.equal(
             moment(a).subtract({ h: 1 }).calendar(),
-            'આજ રાત ૧:૦૦ વાગ્યે',
+            'આજ બપોર ૧૧:૦૦ વાગ્યે',
             'Now minus 1 hour'
         );
         assert.equal(
             moment(a).subtract({ d: 1 }).calendar(),
-            'ગઇકાલે રાત ૨:૦૦ વાગ્યે',
+            'ગઇકાલે બપોર ૧૨:૦૦ વાગ્યે',
             'yesterday at the same time'
         );
     });
@@ -50004,9 +50193,10 @@
     localeModule('he');
 
     test('parse', function (assert) {
-        var tests = 'ינואר ינו׳_פברואר פבר׳_מרץ מרץ_אפריל אפר׳_מאי מאי_יוני יוני_יולי יולי_אוגוסט אוג׳_ספטמבר ספט׳_אוקטובר אוק׳_נובמבר נוב׳_דצמבר דצמ׳'.split(
-                '_'
-            ),
+        var tests =
+                'ינואר ינו׳_פברואר פבר׳_מרץ מרץ_אפריל אפר׳_מאי מאי_יוני יוני_יולי יולי_אוגוסט אוג׳_ספטמבר ספט׳_אוקטובר אוק׳_נובמבר נוב׳_דצמבר דצמ׳'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -50080,9 +50270,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ינואר ינו׳_פברואר פבר׳_מרץ מרץ_אפריל אפר׳_מאי מאי_יוני יוני_יולי יולי_אוגוסט אוג׳_ספטמבר ספט׳_אוקטובר אוק׳_נובמבר נוב׳_דצמבר דצמ׳'.split(
-                '_'
-            ),
+        var expected =
+                'ינואר ינו׳_פברואר פבר׳_מרץ מרץ_אפריל אפר׳_מאי מאי_יוני יוני_יולי יולי_אוגוסט אוג׳_ספטמבר ספט׳_אוקטובר אוק׳_נובמבר נוב׳_דצמבר דצמ׳'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -50094,9 +50285,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'ראשון א׳ א|שני ב׳ ב|שלישי ג׳ ג|רביעי ד׳ ד|חמישי ה׳ ה|שישי ו׳ ו|שבת ש׳ ש'.split(
-                '|'
-            ),
+        var expected =
+                'ראשון א׳ א|שני ב׳ ב|שלישי ג׳ ג|רביעי ד׳ ד|חמישי ה׳ ה|שישי ו׳ ו|שבת ש׳ ש'.split(
+                    '|'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -50814,12 +51006,14 @@
     localeModule('hi');
 
     test('parse', function (assert) {
-        var testsFormat = 'जनवरी जन._फ़रवरी फ़र._मार्च मार्च_अप्रैल अप्रै._मई मई_जून जून_जुलाई जुल._अगस्त अग._सितम्बर सित._अक्टूबर अक्टू._नवम्बर नव._दिसम्बर दिस.'.split(
-                '_'
-            ),
-            testsStandalone = 'जनवरी जन._फरवरी फ़र._मार्च मार्च_अप्रैल अप्रै._मई मई_जून जून_जुलाई जुल._अगस्त अग._सितंबर सित._अक्टूबर अक्टू._नवंबर नव._दिसंबर दिस.'.split(
-                '_'
-            ),
+        var testsFormat =
+                'जनवरी जन._फ़रवरी फ़र._मार्च मार्च_अप्रैल अप्रै._मई मई_जून जून_जुलाई जुल._अगस्त अग._सितम्बर सित._अक्टूबर अक्टू._नवम्बर नव._दिसम्बर दिस.'.split(
+                    '_'
+                ),
+            testsStandalone =
+                'जनवरी जन._फरवरी फ़र._मार्च मार्च_अप्रैल अप्रै._मई मई_जून जून_जुलाई जुल._अगस्त अग._सितंबर सित._अक्टूबर अक्टू._नवंबर नव._दिसंबर दिस.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -50948,9 +51142,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'जनवरी जन._फरवरी फ़र._मार्च मार्च_अप्रैल अप्रै._मई मई_जून जून_जुलाई जुल._अगस्त अग._सितंबर सित._अक्टूबर अक्टू._नवंबर नव._दिसंबर दिस.'.split(
-                '_'
-            ),
+        var expected =
+                'जनवरी जन._फरवरी फ़र._मार्च मार्च_अप्रैल अप्रै._मई मई_जून जून_जुलाई जुल._अगस्त अग._सितंबर सित._अक्टूबर अक्टू._नवंबर नव._दिसंबर दिस.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -50963,12 +51158,14 @@
 
     test('format month case', function (assert) {
         var months = {
-                nominative: 'जनवरी_फरवरी_मार्च_अप्रैल_मई_जून_जुलाई_अगस्त_सितंबर_अक्टूबर_नवंबर_दिसंबर'.split(
-                    '_'
-                ),
-                accusative: 'जनवरी_फ़रवरी_मार्च_अप्रैल_मई_जून_जुलाई_अगस्त_सितम्बर_अक्टूबर_नवम्बर_दिसम्बर'.split(
-                    '_'
-                ),
+                nominative:
+                    'जनवरी_फरवरी_मार्च_अप्रैल_मई_जून_जुलाई_अगस्त_सितंबर_अक्टूबर_नवंबर_दिसंबर'.split(
+                        '_'
+                    ),
+                accusative:
+                    'जनवरी_फ़रवरी_मार्च_अप्रैल_मई_जून_जुलाई_अगस्त_सितम्बर_अक्टूबर_नवम्बर_दिसम्बर'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -50986,9 +51183,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'रविवार रवि र_सोमवार सोम सो_मंगलवार मंगल मं_बुधवार बुध बु_गुरूवार गुरू गु_शुक्रवार शुक्र शु_शनिवार शनि श'.split(
-                '_'
-            ),
+        var expected =
+                'रविवार रवि र_सोमवार सोम सो_मंगलवार मंगल मं_बुधवार बुध बु_गुरूवार गुरू गु_शुक्रवार शुक्र शु_शनिवार शनि श'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -51737,9 +51935,10 @@
     localeModule('hr');
 
     test('parse', function (assert) {
-        var tests = 'siječanj sij._veljača velj._ožujak ožu._travanj tra._svibanj svi._lipanj lip._srpanj srp._kolovoz kol._rujan ruj._listopad lis._studeni stu._prosinac pro.'.split(
-                '_'
-            ),
+        var tests =
+                'siječanj sij._veljača velj._ožujak ožu._travanj tra._svibanj svi._lipanj lip._srpanj srp._kolovoz kol._rujan ruj._listopad lis._studeni stu._prosinac pro.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -51850,9 +52049,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'siječanj sij._veljača velj._ožujak ožu._travanj tra._svibanj svi._lipanj lip._srpanj srp._kolovoz kol._rujan ruj._listopad lis._studeni stu._prosinac pro.'.split(
-                '_'
-            ),
+        var expected =
+                'siječanj sij._veljača velj._ožujak ožu._travanj tra._svibanj svi._lipanj lip._srpanj srp._kolovoz kol._rujan ruj._listopad lis._studeni stu._prosinac pro.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -51864,9 +52064,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'nedjelja ned. ne_ponedjeljak pon. po_utorak uto. ut_srijeda sri. sr_četvrtak čet. če_petak pet. pe_subota sub. su'.split(
-                '_'
-            ),
+        var expected =
+                'nedjelja ned. ne_ponedjeljak pon. po_utorak uto. ut_srijeda sri. sr_četvrtak čet. če_petak pet. pe_subota sub. su'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -52608,9 +52809,10 @@
     localeModule('hu');
 
     test('parse', function (assert) {
-        var tests = 'január jan._február feb._március márc._április ápr._május máj._június jún._július júl._augusztus aug._szeptember szept._október okt._november nov._december dec.'.split(
-                '_'
-            ),
+        var tests =
+                'január jan._február feb._március márc._április ápr._május máj._június jún._július júl._augusztus aug._szeptember szept._október okt._november nov._december dec.'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -52732,9 +52934,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'január jan._február feb._március márc._április ápr._május máj._június jún._július júl._augusztus aug._szeptember szept._október okt._november nov._december dec.'.split(
-                '_'
-            ),
+        var expected =
+                'január jan._február feb._március márc._április ápr._május máj._június jún._július júl._augusztus aug._szeptember szept._október okt._november nov._december dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -52746,9 +52949,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'vasárnap vas_hétfő hét_kedd kedd_szerda sze_csütörtök csüt_péntek pén_szombat szo'.split(
-                '_'
-            ),
+        var expected =
+                'vasárnap vas_hétfő hét_kedd kedd_szerda sze_csütörtök csüt_péntek pén_szombat szo'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -52967,9 +53171,10 @@
     test('calendar next week', function (assert) {
         var i,
             m,
-            days = 'vasárnap_hétfőn_kedden_szerdán_csütörtökön_pénteken_szombaton'.split(
-                '_'
-            );
+            days =
+                'vasárnap_hétfőn_kedden_szerdán_csütörtökön_pénteken_szombaton'.split(
+                    '_'
+                );
         for (i = 2; i < 7; i++) {
             m = moment().add({ d: i });
             assert.equal(
@@ -52995,9 +53200,10 @@
     test('calendar last week', function (assert) {
         var i,
             m,
-            days = 'vasárnap_hétfőn_kedden_szerdán_csütörtökön_pénteken_szombaton'.split(
-                '_'
-            );
+            days =
+                'vasárnap_hétfőn_kedden_szerdán_csütörtökön_pénteken_szombaton'.split(
+                    '_'
+                );
 
         for (i = 2; i < 7; i++) {
             m = moment().subtract({ d: i });
@@ -53469,9 +53675,10 @@
     localeModule('hy-am');
 
     test('parse', function (assert) {
-        var tests = 'հունվար հնվ_փետրվար փտր_մարտ մրտ_ապրիլ ապր_մայիս մյս_հունիս հնս_հուլիս հլս_օգոստոս օգս_սեպտեմբեր սպտ_հոկտեմբեր հկտ_նոյեմբեր նմբ_դեկտեմբեր դկտ'.split(
-                '_'
-            ),
+        var tests =
+                'հունվար հնվ_փետրվար փտր_մարտ մրտ_ապրիլ ապր_մայիս մյս_հունիս հնս_հուլիս հլս_օգոստոս օգս_սեպտեմբեր սպտ_հոկտեմբեր հկտ_նոյեմբեր նմբ_դեկտեմբեր դկտ'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -53624,9 +53831,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'հունվար հնվ_փետրվար փտր_մարտ մրտ_ապրիլ ապր_մայիս մյս_հունիս հնս_հուլիս հլս_օգոստոս օգս_սեպտեմբեր սպտ_հոկտեմբեր հկտ_նոյեմբեր նմբ_դեկտեմբեր դկտ'.split(
-                '_'
-            ),
+        var expected =
+                'հունվար հնվ_փետրվար փտր_մարտ մրտ_ապրիլ ապր_մայիս մյս_հունիս հնս_հուլիս հլս_օգոստոս օգս_սեպտեմբեր սպտ_հոկտեմբեր հկտ_նոյեմբեր նմբ_դեկտեմբեր դկտ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -53639,12 +53847,14 @@
 
     test('format month case', function (assert) {
         var months = {
-                nominative: 'հունվար_փետրվար_մարտ_ապրիլ_մայիս_հունիս_հուլիս_օգոստոս_սեպտեմբեր_հոկտեմբեր_նոյեմբեր_դեկտեմբեր'.split(
-                    '_'
-                ),
-                accusative: 'հունվարի_փետրվարի_մարտի_ապրիլի_մայիսի_հունիսի_հուլիսի_օգոստոսի_սեպտեմբերի_հոկտեմբերի_նոյեմբերի_դեկտեմբերի'.split(
-                    '_'
-                ),
+                nominative:
+                    'հունվար_փետրվար_մարտ_ապրիլ_մայիս_հունիս_հուլիս_օգոստոս_սեպտեմբեր_հոկտեմբեր_նոյեմբեր_դեկտեմբեր'.split(
+                        '_'
+                    ),
+                accusative:
+                    'հունվարի_փետրվարի_մարտի_ապրիլի_մայիսի_հունիսի_հուլիսի_օգոստոսի_սեպտեմբերի_հոկտեմբերի_նոյեմբերի_դեկտեմբերի'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -53687,12 +53897,14 @@
 
     test('format month case with escaped symbols', function (assert) {
         var months = {
-                nominative: 'հունվար_փետրվար_մարտ_ապրիլ_մայիս_հունիս_հուլիս_օգոստոս_սեպտեմբեր_հոկտեմբեր_նոյեմբեր_դեկտեմբեր'.split(
-                    '_'
-                ),
-                accusative: 'հունվարի_փետրվարի_մարտի_ապրիլի_մայիսի_հունիսի_հուլիսի_օգոստոսի_սեպտեմբերի_հոկտեմբերի_նոյեմբերի_դեկտեմբերի'.split(
-                    '_'
-                ),
+                nominative:
+                    'հունվար_փետրվար_մարտ_ապրիլ_մայիս_հունիս_հուլիս_օգոստոս_սեպտեմբեր_հոկտեմբեր_նոյեմբեր_դեկտեմբեր'.split(
+                        '_'
+                    ),
+                accusative:
+                    'հունվարի_փետրվարի_մարտի_ապրիլի_մայիսի_հունիսի_հուլիսի_օգոստոսի_սեպտեմբերի_հոկտեմբերի_նոյեմբերի_դեկտեմբերի'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -53754,9 +53966,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'կիրակի կրկ կրկ_երկուշաբթի երկ երկ_երեքշաբթի երք երք_չորեքշաբթի չրք չրք_հինգշաբթի հնգ հնգ_ուրբաթ ուրբ ուրբ_շաբաթ շբթ շբթ'.split(
-                '_'
-            ),
+        var expected =
+                'կիրակի կրկ կրկ_երկուշաբթի երկ երկ_երեքշաբթի երք երք_չորեքշաբթի չրք չրք_հինգշաբթի հնգ հնգ_ուրբաթ ուրբ ուրբ_շաբաթ շբթ շբթ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -54471,9 +54684,10 @@
     localeModule('id');
 
     test('parse', function (assert) {
-        var tests = 'Januari Jan_Februari Feb_Maret Mar_April Apr_Mei Mei_Juni Jun_Juli Jul_Agustus Agt_September Sep_Oktober Okt_November Nov_Desember Des'.split(
-                '_'
-            ),
+        var tests =
+                'Januari Jan_Februari Feb_Maret Mar_April Apr_Mei Mei_Juni Jun_Juli Jul_Agustus Agt_September Sep_Oktober Okt_November Nov_Desember Des'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -54547,9 +54761,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Januari Jan_Februari Feb_Maret Mar_April Apr_Mei Mei_Juni Jun_Juli Jul_Agustus Agt_September Sep_Oktober Okt_November Nov_Desember Des'.split(
-                '_'
-            ),
+        var expected =
+                'Januari Jan_Februari Feb_Maret Mar_April Apr_Mei Mei_Juni Jun_Juli Jul_Agustus Agt_September Sep_Oktober Okt_November Nov_Desember Des'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -54561,9 +54776,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Minggu Min Mg_Senin Sen Sn_Selasa Sel Sl_Rabu Rab Rb_Kamis Kam Km_Jumat Jum Jm_Sabtu Sab Sb'.split(
-                '_'
-            ),
+        var expected =
+                'Minggu Min Mg_Senin Sen Sn_Selasa Sel Sl_Rabu Rab Rb_Kamis Kam Km_Jumat Jum Jm_Sabtu Sab Sb'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -55271,9 +55487,10 @@
     localeModule('is');
 
     test('parse', function (assert) {
-        var tests = 'janúar jan_febrúar feb_mars mar_apríl apr_maí maí_júní jún_júlí júl_ágúst ágú_september sep_október okt_nóvember nóv_desember des'.split(
-                '_'
-            ),
+        var tests =
+                'janúar jan_febrúar feb_mars mar_apríl apr_maí maí_júní jún_júlí júl_ágúst ágú_september sep_október okt_nóvember nóv_desember des'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -55384,9 +55601,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'janúar jan_febrúar feb_mars mar_apríl apr_maí maí_júní jún_júlí júl_ágúst ágú_september sep_október okt_nóvember nóv_desember des'.split(
-                '_'
-            ),
+        var expected =
+                'janúar jan_febrúar feb_mars mar_apríl apr_maí maí_júní jún_júlí júl_ágúst ágú_september sep_október okt_nóvember nóv_desember des'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -55398,9 +55616,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'sunnudagur sun Su_mánudagur mán Má_þriðjudagur þri Þr_miðvikudagur mið Mi_fimmtudagur fim Fi_föstudagur fös Fö_laugardagur lau La'.split(
-                '_'
-            ),
+        var expected =
+                'sunnudagur sun Su_mánudagur mán Má_þriðjudagur þri Þr_miðvikudagur mið Mi_fimmtudagur fim Fi_föstudagur fös Fö_laugardagur lau La'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -56143,9 +56362,10 @@
     localeModule('it-ch');
 
     test('parse', function (assert) {
-        var tests = 'gennaio gen_febbraio feb_marzo mar_aprile apr_maggio mag_giugno giu_luglio lug_agosto ago_settembre set_ottobre ott_novembre nov_dicembre dic'.split(
-                '_'
-            ),
+        var tests =
+                'gennaio gen_febbraio feb_marzo mar_aprile apr_maggio mag_giugno giu_luglio lug_agosto ago_settembre set_ottobre ott_novembre nov_dicembre dic'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -56241,9 +56461,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'gennaio gen_febbraio feb_marzo mar_aprile apr_maggio mag_giugno giu_luglio lug_agosto ago_settembre set_ottobre ott_novembre nov_dicembre dic'.split(
-                '_'
-            ),
+        var expected =
+                'gennaio gen_febbraio feb_marzo mar_aprile apr_maggio mag_giugno giu_luglio lug_agosto ago_settembre set_ottobre ott_novembre nov_dicembre dic'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -56255,9 +56476,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'domenica dom do_lunedì lun lu_martedì mar ma_mercoledì mer me_giovedì gio gi_venerdì ven ve_sabato sab sa'.split(
-                '_'
-            ),
+        var expected =
+                'domenica dom do_lunedì lun lu_martedì mar ma_mercoledì mer me_giovedì gio gi_venerdì ven ve_sabato sab sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -56963,9 +57185,10 @@
     localeModule('it');
 
     test('parse', function (assert) {
-        var tests = 'gennaio gen_febbraio feb_marzo mar_aprile apr_maggio mag_giugno giu_luglio lug_agosto ago_settembre set_ottobre ott_novembre nov_dicembre dic'.split(
-                '_'
-            ),
+        var tests =
+                'gennaio gen_febbraio feb_marzo mar_aprile apr_maggio mag_giugno giu_luglio lug_agosto ago_settembre set_ottobre ott_novembre nov_dicembre dic'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -57076,9 +57299,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'gennaio gen_febbraio feb_marzo mar_aprile apr_maggio mag_giugno giu_luglio lug_agosto ago_settembre set_ottobre ott_novembre nov_dicembre dic'.split(
-                '_'
-            ),
+        var expected =
+                'gennaio gen_febbraio feb_marzo mar_aprile apr_maggio mag_giugno giu_luglio lug_agosto ago_settembre set_ottobre ott_novembre nov_dicembre dic'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -57090,9 +57314,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'domenica dom do_lunedì lun lu_martedì mar ma_mercoledì mer me_giovedì gio gi_venerdì ven ve_sabato sab sa'.split(
-                '_'
-            ),
+        var expected =
+                'domenica dom do_lunedì lun lu_martedì mar ma_mercoledì mer me_giovedì gio gi_venerdì ven ve_sabato sab sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -57835,9 +58060,10 @@
     localeModule('ja');
 
     test('parse', function (assert) {
-        var tests = '1月 1月_2月 2月_3月 3月_4月 4月_5月 5月_6月 6月_7月 7月_8月 8月_9月 9月_10月 10月_11月 11月_12月 12月'.split(
-                '_'
-            ),
+        var tests =
+                '1月 1月_2月 2月_3月 3月_4月 4月_5月 5月_6月 6月_7月 7月_8月 8月_9月 9月_10月 10月_11月 11月_12月 12月'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -58048,9 +58274,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = '1月 1月_2月 2月_3月 3月_4月 4月_5月 5月_6月 6月_7月 7月_8月 8月_9月 9月_10月 10月_11月 11月_12月 12月'.split(
-                '_'
-            ),
+        var expected =
+                '1月 1月_2月 2月_3月 3月_4月 4月_5月 5月_6月 6月_7月 7月_8月 8月_9月 9月_10月 10月_11月 11月_12月 12月'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -58062,9 +58289,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = '日曜日 日 日_月曜日 月 月_火曜日 火 火_水曜日 水 水_木曜日 木 木_金曜日 金 金_土曜日 土 土'.split(
-                '_'
-            ),
+        var expected =
+                '日曜日 日 日_月曜日 月 月_火曜日 火 火_水曜日 水 水_木曜日 木 木_金曜日 金 金_土曜日 土 土'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -58819,9 +59047,10 @@
     localeModule('jv');
 
     test('parse', function (assert) {
-        var tests = 'Januari Jan_Februari Feb_Maret Mar_April Apr_Mei Mei_Juni Jun_Juli Jul_Agustus Ags_September Sep_Oktober Okt_Nopember Nop_Desember Des'.split(
-                '_'
-            ),
+        var tests =
+                'Januari Jan_Februari Feb_Maret Mar_April Apr_Mei Mei_Juni Jun_Juli Jul_Agustus Ags_September Sep_Oktober Okt_Nopember Nop_Desember Des'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -58895,9 +59124,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Januari Jan_Februari Feb_Maret Mar_April Apr_Mei Mei_Juni Jun_Juli Jul_Agustus Ags_September Sep_Oktober Okt_Nopember Nop_Desember Des'.split(
-                '_'
-            ),
+        var expected =
+                'Januari Jan_Februari Feb_Maret Mar_April Apr_Mei Mei_Juni Jun_Juli Jul_Agustus Ags_September Sep_Oktober Okt_Nopember Nop_Desember Des'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -58909,9 +59139,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Minggu Min Mg_Senen Sen Sn_Seloso Sel Sl_Rebu Reb Rb_Kemis Kem Km_Jemuwah Jem Jm_Septu Sep Sp'.split(
-                '_'
-            ),
+        var expected =
+                'Minggu Min Mg_Senen Sen Sn_Seloso Sel Sl_Rebu Reb Rb_Kemis Kem Km_Jemuwah Jem Jm_Septu Sep Sp'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -59631,9 +59862,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'იანვარი იან_თებერვალი თებ_მარტი მარ_აპრილი აპრ_მაისი მაი_ივნისი ივნ_ივლისი ივლ_აგვისტო აგვ_სექტემბერი სექ_ოქტომბერი ოქტ_ნოემბერი ნოე_დეკემბერი დეკ'.split(
-                '_'
-            );
+            tests =
+                'იანვარი იან_თებერვალი თებ_მარტი მარ_აპრილი აპრ_მაისი მაი_ივნისი ივნ_ივლისი ივლ_აგვისტო აგვ_სექტემბერი სექ_ოქტომბერი ოქტ_ნოემბერი ნოე_დეკემბერი დეკ'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -59753,9 +59985,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'იანვარი იან_თებერვალი თებ_მარტი მარ_აპრილი აპრ_მაისი მაი_ივნისი ივნ_ივლისი ივლ_აგვისტო აგვ_სექტემბერი სექ_ოქტომბერი ოქტ_ნოემბერი ნოე_დეკემბერი დეკ'.split(
-                '_'
-            );
+            expected =
+                'იანვარი იან_თებერვალი თებ_მარტი მარ_აპრილი აპრ_მაისი მაი_ივნისი ივნ_ივლისი ივლ_აგვისტო აგვ_სექტემბერი სექ_ოქტომბერი ოქტ_ნოემბერი ნოე_დეკემბერი დეკ'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -59768,9 +60001,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'კვირა კვი კვ_ორშაბათი ორშ ორ_სამშაბათი სამ სა_ოთხშაბათი ოთხ ოთ_ხუთშაბათი ხუთ ხუ_პარასკევი პარ პა_შაბათი შაბ შა'.split(
-                '_'
-            );
+            expected =
+                'კვირა კვი კვ_ორშაბათი ორშ ორ_სამშაბათი სამ სა_ოთხშაბათი ოთხ ოთ_ხუთშაბათი ხუთ ხუ_პარასკევი პარ პა_შაბათი შაბ შა'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -60475,9 +60709,10 @@
     localeModule('kk');
 
     test('parse', function (assert) {
-        var tests = 'қаңтар қаң_ақпан ақп_наурыз нау_сәуір сәу_мамыр мам_маусым мау_шілде шіл_тамыз там_қыркүйек қыр_қазан қаз_қараша қар_желтоқсан жел'.split(
-                '_'
-            ),
+        var tests =
+                'қаңтар қаң_ақпан ақп_наурыз нау_сәуір сәу_мамыр мам_маусым мау_шілде шіл_тамыз там_қыркүйек қыр_қазан қаз_қараша қар_желтоқсан жел'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -60588,9 +60823,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'қаңтар қаң_ақпан ақп_наурыз нау_сәуір сәу_мамыр мам_маусым мау_шілде шіл_тамыз там_қыркүйек қыр_қазан қаз_қараша қар_желтоқсан жел'.split(
-                '_'
-            ),
+        var expected =
+                'қаңтар қаң_ақпан ақп_наурыз нау_сәуір сәу_мамыр мам_маусым мау_шілде шіл_тамыз там_қыркүйек қыр_қазан қаз_қараша қар_желтоқсан жел'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -60602,9 +60838,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'жексенбі жек жк_дүйсенбі дүй дй_сейсенбі сей сй_сәрсенбі сәр ср_бейсенбі бей бй_жұма жұм жм_сенбі сен сн'.split(
-                '_'
-            ),
+        var expected =
+                'жексенбі жек жк_дүйсенбі дүй дй_сейсенбі сей сй_сәрсенбі сәр ср_бейсенбі бей бй_жұма жұм жм_сенбі сен сн'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -61313,9 +61550,10 @@
     localeModule('km');
 
     test('parse', function (assert) {
-        var tests = 'មករា មករា_កុម្ភៈ កុម្ភៈ_មីនា មីនា_មេសា មេសា_ឧសភា ឧសភា_មិថុនា មិថុនា_កក្កដា កក្កដា_សីហា សីហា_កញ្ញា កញ្ញា_តុលា តុលា_វិច្ឆិកា វិច្ឆិកា_ធ្នូ ធ្នូ'.split(
-                '_'
-            ),
+        var tests =
+                'មករា មករា_កុម្ភៈ កុម្ភៈ_មីនា មីនា_មេសា មេសា_ឧសភា ឧសភា_មិថុនា មិថុនា_កក្កដា កក្កដា_សីហា សីហា_កញ្ញា កញ្ញា_តុលា តុលា_វិច្ឆិកា វិច្ឆិកា_ធ្នូ ធ្នូ'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -61428,9 +61666,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'មករា មករា_កុម្ភៈ កុម្ភៈ_មីនា មីនា_មេសា មេសា_ឧសភា ឧសភា_មិថុនា មិថុនា_កក្កដា កក្កដា_សីហា សីហា_កញ្ញា កញ្ញា_តុលា តុលា_វិច្ឆិកា វិច្ឆិកា_ធ្នូ ធ្នូ'.split(
-                '_'
-            ),
+        var expected =
+                'មករា មករា_កុម្ភៈ កុម្ភៈ_មីនា មីនា_មេសា មេសា_ឧសភា ឧសភា_មិថុនា មិថុនា_កក្កដា កក្កដា_សីហា សីហា_កញ្ញា កញ្ញា_តុលា តុលា_វិច្ឆិកា វិច្ឆិកា_ធ្នូ ធ្នូ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -61442,9 +61681,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'អាទិត្យ អា អា_ច័ន្ទ ច ច_អង្គារ អ អ_ពុធ ព ព_ព្រហស្បតិ៍ ព្រ ព្រ_សុក្រ សុ សុ_សៅរ៍ ស ស'.split(
-                '_'
-            ),
+        var expected =
+                'អាទិត្យ អា អា_ច័ន្ទ ច ច_អង្គារ អ អ_ពុធ ព ព_ព្រហស្បតិ៍ ព្រ ព្រ_សុក្រ សុ សុ_សៅរ៍ ស ស'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -62177,9 +62417,10 @@
     localeModule('kn');
 
     test('parse', function (assert) {
-        var tests = 'ಜನವರಿ ಜನ_ಫೆಬ್ರವರಿ ಫೆಬ್ರ_ಮಾರ್ಚ್ ಮಾರ್ಚ್_ಏಪ್ರಿಲ್ ಏಪ್ರಿಲ್_ಮೇ ಮೇ_ಜೂನ್ ಜೂನ್_ಜುಲೈ ಜುಲೈ_ಆಗಸ್ಟ್ ಆಗಸ್ಟ್_ಸೆಪ್ಟೆಂ ಸೆಪ್ಟೆಂಬ_ಅಕ್ಟೋಬರ್ ಅಕ್ಟೋ_ನವೆಂಬರ್ ನವೆಂ_ಡಿಸೆಂಬರ್ ಡಿಸೆಂ'.split(
-                '_'
-            ),
+        var tests =
+                'ಜನವರಿ ಜನ_ಫೆಬ್ರವರಿ ಫೆಬ್ರ_ಮಾರ್ಚ್ ಮಾರ್ಚ್_ಏಪ್ರಿಲ್ ಏಪ್ರಿಲ್_ಮೇ ಮೇ_ಜೂನ್ ಜೂನ್_ಜುಲೈ ಜುಲೈ_ಆಗಸ್ಟ್ ಆಗಸ್ಟ್_ಸೆಪ್ಟೆಂ ಸೆಪ್ಟೆಂಬ_ಅಕ್ಟೋಬರ್ ಅಕ್ಟೋ_ನವೆಂಬರ್ ನವೆಂ_ಡಿಸೆಂಬರ್ ಡಿಸೆಂ'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -62290,9 +62531,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ಜನವರಿ ಜನ_ಫೆಬ್ರವರಿ ಫೆಬ್ರ_ಮಾರ್ಚ್ ಮಾರ್ಚ್_ಏಪ್ರಿಲ್ ಏಪ್ರಿಲ್_ಮೇ ಮೇ_ಜೂನ್ ಜೂನ್_ಜುಲೈ ಜುಲೈ_ಆಗಸ್ಟ್ ಆಗಸ್ಟ್_ಸೆಪ್ಟೆಂಬರ್ ಸೆಪ್ಟೆಂ_ಅಕ್ಟೋಬರ್ ಅಕ್ಟೋ_ನವೆಂಬರ್ ನವೆಂ_ಡಿಸೆಂಬರ್ ಡಿಸೆಂ'.split(
-                '_'
-            ),
+        var expected =
+                'ಜನವರಿ ಜನ_ಫೆಬ್ರವರಿ ಫೆಬ್ರ_ಮಾರ್ಚ್ ಮಾರ್ಚ್_ಏಪ್ರಿಲ್ ಏಪ್ರಿಲ್_ಮೇ ಮೇ_ಜೂನ್ ಜೂನ್_ಜುಲೈ ಜುಲೈ_ಆಗಸ್ಟ್ ಆಗಸ್ಟ್_ಸೆಪ್ಟೆಂಬರ್ ಸೆಪ್ಟೆಂ_ಅಕ್ಟೋಬರ್ ಅಕ್ಟೋ_ನವೆಂಬರ್ ನವೆಂ_ಡಿಸೆಂಬರ್ ಡಿಸೆಂ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -62304,9 +62546,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'ಭಾನುವಾರ ಭಾನು ಭಾ_ಸೋಮವಾರ ಸೋಮ ಸೋ_ಮಂಗಳವಾರ ಮಂಗಳ ಮಂ_ಬುಧವಾರ ಬುಧ ಬು_ಗುರುವಾರ ಗುರು ಗು_ಶುಕ್ರವಾರ ಶುಕ್ರ ಶು_ಶನಿವಾರ ಶನಿ ಶ'.split(
-                '_'
-            ),
+        var expected =
+                'ಭಾನುವಾರ ಭಾನು ಭಾ_ಸೋಮವಾರ ಸೋಮ ಸೋ_ಮಂಗಳವಾರ ಮಂಗಳ ಮಂ_ಬುಧವಾರ ಬುಧ ಬು_ಗುರುವಾರ ಗುರು ಗು_ಶುಕ್ರವಾರ ಶುಕ್ರ ಶು_ಶನಿವಾರ ಶನಿ ಶ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -63063,9 +63306,10 @@
     localeModule('ko');
 
     test('parse', function (assert) {
-        var tests = '1월 1월_2월 2월_3월 3월_4월 4월_5월 5월_6월 6월_7월 7월_8월 8월_9월 9월_10월 10월_11월 11월_12월 12월'.split(
-                '_'
-            ),
+        var tests =
+                '1월 1월_2월 2월_3월 3월_4월 4월_5월 5월_6월 6월_7월 7월_8월 8월_9월 9월_10월 10월_11월 11월_12월 12월'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -63228,9 +63472,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = '1월 1월_2월 2월_3월 3월_4월 4월_5월 5월_6월 6월_7월 7월_8월 8월_9월 9월_10월 10월_11월 11월_12월 12월'.split(
-                '_'
-            ),
+        var expected =
+                '1월 1월_2월 2월_3월 3월_4월 4월_5월 5월_6월 6월_7월 7월_8월 8월_9월 9월_10월 10월_11월 11월_12월 12월'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -63242,9 +63487,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = '일요일 일 일_월요일 월 월_화요일 화 화_수요일 수 수_목요일 목 목_금요일 금 금_토요일 토 토'.split(
-                '_'
-            ),
+        var expected =
+                '일요일 일 일_월요일 월 월_화요일 화 화_수요일 수 수_목요일 목 목_금요일 금 금_토요일 토 토'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -64082,9 +64328,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'یه‌كشه‌ممه‌ یه‌كشه‌م ی_دووشه‌ممه‌ دووشه‌م د_سێشه‌ممه‌ سێشه‌م س_چوارشه‌ممه‌ چوارشه‌م چ_پێنجشه‌ممه‌ پێنجشه‌م پ_هه‌ینی هه‌ینی ه_شه‌ممه‌ شه‌ممه‌ ش'.split(
-                '_'
-            ),
+        var expected =
+                'یه‌كشه‌ممه‌ یه‌كشه‌م ی_دووشه‌ممه‌ دووشه‌م د_سێشه‌ممه‌ سێشه‌م س_چوارشه‌ممه‌ چوارشه‌م چ_پێنجشه‌ممه‌ پێنجشه‌م پ_هه‌ینی هه‌ینی ه_شه‌ممه‌ شه‌ممه‌ ش'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -64810,9 +65057,10 @@
     localeModule('ky');
 
     test('parse', function (assert) {
-        var tests = 'январь янв_февраль фев_март март_апрель апр_май май_июнь июнь_июль июль_август авг_сентябрь сен_октябрь окт_ноябрь ноя_декабрь дек'.split(
-                '_'
-            ),
+        var tests =
+                'январь янв_февраль фев_март март_апрель апр_май май_июнь июнь_июль июль_август авг_сентябрь сен_октябрь окт_ноябрь ноя_декабрь дек'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -64923,9 +65171,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'январь янв_февраль фев_март март_апрель апр_май май_июнь июнь_июль июль_август авг_сентябрь сен_октябрь окт_ноябрь ноя_декабрь дек'.split(
-                '_'
-            ),
+        var expected =
+                'январь янв_февраль фев_март март_апрель апр_май май_июнь июнь_июль июль_август авг_сентябрь сен_октябрь окт_ноябрь ноя_декабрь дек'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -64937,9 +65186,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Жекшемби Жек Жк_Дүйшөмбү Дүй Дй_Шейшемби Шей Шй_Шаршемби Шар Шр_Бейшемби Бей Бй_Жума Жум Жм_Ишемби Ише Иш'.split(
-                '_'
-            ),
+        var expected =
+                'Жекшемби Жек Жк_Дүйшөмбү Дүй Дй_Шейшемби Шей Шй_Шаршемби Шар Шр_Бейшемби Бей Бй_Жума Жум Жм_Ишемби Ише Иш'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -65648,9 +65898,10 @@
     localeModule('lb');
 
     test('parse', function (assert) {
-        var tests = 'Januar Jan._Februar Febr._Mäerz Mrz._Abrëll Abr._Mee Mee_Juni Jun._Juli Jul._August Aug._September Sept._Oktober Okt._November Nov._Dezember Dez.'.split(
-                '_'
-            ),
+        var tests =
+                'Januar Jan._Februar Febr._Mäerz Mrz._Abrëll Abr._Mee Mee_Juni Jun._Juli Jul._August Aug._September Sept._Oktober Okt._November Nov._Dezember Dez.'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -65725,9 +65976,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Januar Jan._Februar Febr._Mäerz Mrz._Abrëll Abr._Mee Mee_Juni Jun._Juli Jul._August Aug._September Sept._Oktober Okt._November Nov._Dezember Dez.'.split(
-                '_'
-            ),
+        var expected =
+                'Januar Jan._Februar Febr._Mäerz Mrz._Abrëll Abr._Mee Mee_Juni Jun._Juli Jul._August Aug._September Sept._Oktober Okt._November Nov._Dezember Dez.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -65739,9 +65991,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Sonndeg So. So_Méindeg Mé. Mé_Dënschdeg Dë. Dë_Mëttwoch Më. Më_Donneschdeg Do. Do_Freideg Fr. Fr_Samschdeg Sa. Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Sonndeg So. So_Méindeg Mé. Mé_Dënschdeg Dë. Dë_Mëttwoch Më. Më_Donneschdeg Do. Do_Freideg Fr. Fr_Samschdeg Sa. Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -66473,9 +66726,10 @@
     localeModule('lo');
 
     test('parse', function (assert) {
-        var tests = 'ມັງກອນ ມັງກອນ_ກຸມພາ ກຸມພາ_ມີນາ ມີນາ_ເມສາ ເມສາ_ພຶດສະພາ ພຶດສະພາ_ມິຖຸນາ ມິຖຸນາ_ກໍລະກົດ ກໍລະກົດ_ສິງຫາ ສິງຫາ_ກັນຍາ ກັນຍາ_ຕຸລາ ຕຸລາ_ພະຈິກ ພະຈິກ_ທັນວາ ທັນວາ'.split(
-                '_'
-            ),
+        var tests =
+                'ມັງກອນ ມັງກອນ_ກຸມພາ ກຸມພາ_ມີນາ ມີນາ_ເມສາ ເມສາ_ພຶດສະພາ ພຶດສະພາ_ມິຖຸນາ ມິຖຸນາ_ກໍລະກົດ ກໍລະກົດ_ສິງຫາ ສິງຫາ_ກັນຍາ ກັນຍາ_ຕຸລາ ຕຸລາ_ພະຈິກ ພະຈິກ_ທັນວາ ທັນວາ'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -66586,9 +66840,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ມັງກອນ ມັງກອນ_ກຸມພາ ກຸມພາ_ມີນາ ມີນາ_ເມສາ ເມສາ_ພຶດສະພາ ພຶດສະພາ_ມິຖຸນາ ມິຖຸນາ_ກໍລະກົດ ກໍລະກົດ_ສິງຫາ ສິງຫາ_ກັນຍາ ກັນຍາ_ຕຸລາ ຕຸລາ_ພະຈິກ ພະຈິກ_ທັນວາ ທັນວາ'.split(
-                '_'
-            ),
+        var expected =
+                'ມັງກອນ ມັງກອນ_ກຸມພາ ກຸມພາ_ມີນາ ມີນາ_ເມສາ ເມສາ_ພຶດສະພາ ພຶດສະພາ_ມິຖຸນາ ມິຖຸນາ_ກໍລະກົດ ກໍລະກົດ_ສິງຫາ ສິງຫາ_ກັນຍາ ກັນຍາ_ຕຸລາ ຕຸລາ_ພະຈິກ ພະຈິກ_ທັນວາ ທັນວາ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -66600,9 +66855,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'ອາທິດ ທິດ ທ_ຈັນ ຈັນ ຈ_ອັງຄານ ອັງຄານ ອຄ_ພຸດ ພຸດ ພ_ພະຫັດ ພະຫັດ ພຫ_ສຸກ ສຸກ ສກ_ເສົາ ເສົາ ສ'.split(
-                '_'
-            ),
+        var expected =
+                'ອາທິດ ທິດ ທ_ຈັນ ຈັນ ຈ_ອັງຄານ ອັງຄານ ອຄ_ພຸດ ພຸດ ພ_ພະຫັດ ພະຫັດ ພຫ_ສຸກ ສຸກ ສກ_ເສົາ ເສົາ ສ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -67311,9 +67567,10 @@
     localeModule('lt');
 
     test('parse', function (assert) {
-        var tests = 'sausis sau_vasaris vas_kovas kov_balandis bal_gegužė geg_birželis bir_liepa lie_rugpjūtis rgp_rugsėjis rgs_spalis spa_lapkritis lap_gruodis grd'.split(
-                '_'
-            ),
+        var tests =
+                'sausis sau_vasaris vas_kovas kov_balandis bal_gegužė geg_birželis bir_liepa lie_rugpjūtis rgp_rugsėjis rgs_spalis spa_lapkritis lap_gruodis grd'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -67424,9 +67681,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'sausis sau_vasaris vas_kovas kov_balandis bal_gegužė geg_birželis bir_liepa lie_rugpjūtis rgp_rugsėjis rgs_spalis spa_lapkritis lap_gruodis grd'.split(
-                '_'
-            ),
+        var expected =
+                'sausis sau_vasaris vas_kovas kov_balandis bal_gegužė geg_birželis bir_liepa lie_rugpjūtis rgp_rugsėjis rgs_spalis spa_lapkritis lap_gruodis grd'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -67438,9 +67696,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'sekmadienis Sek S_pirmadienis Pir P_antradienis Ant A_trečiadienis Tre T_ketvirtadienis Ket K_penktadienis Pen Pn_šeštadienis Šeš Š'.split(
-                '_'
-            ),
+        var expected =
+                'sekmadienis Sek S_pirmadienis Pir P_antradienis Ant A_trečiadienis Tre T_ketvirtadienis Ket K_penktadienis Pen Pn_šeštadienis Šeš Š'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -67454,9 +67713,10 @@
     test('format week on US calendar', function (assert) {
         // Tests, whether the weekday names are correct, even if the week does not start on Monday
         moment.updateLocale('lt', { week: { dow: 0, doy: 6 } });
-        var expected = 'sekmadienis Sek S_pirmadienis Pir P_antradienis Ant A_trečiadienis Tre T_ketvirtadienis Ket K_penktadienis Pen Pn_šeštadienis Šeš Š'.split(
-                '_'
-            ),
+        var expected =
+                'sekmadienis Sek S_pirmadienis Pir P_antradienis Ant A_trečiadienis Tre T_ketvirtadienis Ket K_penktadienis Pen Pn_šeštadienis Šeš Š'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -68208,9 +68468,10 @@
     localeModule('lv');
 
     test('parse', function (assert) {
-        var tests = 'janvāris jan_februāris feb_marts mar_aprīlis apr_maijs mai_jūnijs jūn_jūlijs jūl_augusts aug_septembris sep_oktobris okt_novembris nov_decembris dec'.split(
-                '_'
-            ),
+        var tests =
+                'janvāris jan_februāris feb_marts mar_aprīlis apr_maijs mai_jūnijs jūn_jūlijs jūl_augusts aug_septembris sep_oktobris okt_novembris nov_decembris dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -68321,9 +68582,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'janvāris jan_februāris feb_marts mar_aprīlis apr_maijs mai_jūnijs jūn_jūlijs jūl_augusts aug_septembris sep_oktobris okt_novembris nov_decembris dec'.split(
-                '_'
-            ),
+        var expected =
+                'janvāris jan_februāris feb_marts mar_aprīlis apr_maijs mai_jūnijs jūn_jūlijs jūl_augusts aug_septembris sep_oktobris okt_novembris nov_decembris dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -68335,9 +68597,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'svētdiena Sv Sv_pirmdiena P P_otrdiena O O_trešdiena T T_ceturtdiena C C_piektdiena Pk Pk_sestdiena S S'.split(
-                '_'
-            ),
+        var expected =
+                'svētdiena Sv Sv_pirmdiena P P_otrdiena O O_trešdiena T T_ceturtdiena C C_piektdiena Pk Pk_sestdiena S S'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -69168,9 +69431,10 @@
     localeModule('me');
 
     test('parse', function (assert) {
-        var tests = 'januar jan._februar feb._mart mar._april apr._maj maj_jun jun_jul jul_avgust avg._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
-                '_'
-            ),
+        var tests =
+                'januar jan._februar feb._mart mar._april apr._maj maj_jun jun_jul jul_avgust avg._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -69283,9 +69547,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januar jan._februar feb._mart mar._april apr._maj maj_jun jun_jul jul_avgust avg._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
-                '_'
-            ),
+        var expected =
+                'januar jan._februar feb._mart mar._april apr._maj maj_jun jun_jul jul_avgust avg._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -69297,9 +69562,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'nedjelja ned. ne_ponedjeljak pon. po_utorak uto. ut_srijeda sri. sr_četvrtak čet. če_petak pet. pe_subota sub. su'.split(
-                '_'
-            ),
+        var expected =
+                'nedjelja ned. ne_ponedjeljak pon. po_utorak uto. ut_srijeda sri. sr_četvrtak čet. če_petak pet. pe_subota sub. su'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -70042,9 +70308,10 @@
     localeModule('mi');
 
     test('parse', function (assert) {
-        var tests = 'Kohi-tāte Kohi_Hui-tanguru Hui_Poutū-te-rangi Pou_Paenga-whāwhā Pae_Haratua Hara_Pipiri Pipi_Hōngoingoi Hōngoi_Here-turi-kōkā Here_Mahuru Mahu_Whiringa-ā-nuku Whi-nu_Whiringa-ā-rangi Whi-ra_Hakihea Haki'.split(
-                '_'
-            ),
+        var tests =
+                'Kohi-tāte Kohi_Hui-tanguru Hui_Poutū-te-rangi Pou_Paenga-whāwhā Pae_Haratua Hara_Pipiri Pipi_Hōngoingoi Hōngoi_Here-turi-kōkā Here_Mahuru Mahu_Whiringa-ā-nuku Whi-nu_Whiringa-ā-rangi Whi-ra_Hakihea Haki'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -70156,9 +70423,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Kohi-tāte Kohi_Hui-tanguru Hui_Poutū-te-rangi Pou_Paenga-whāwhā Pae_Haratua Hara_Pipiri Pipi_Hōngoingoi Hōngoi_Here-turi-kōkā Here_Mahuru Mahu_Whiringa-ā-nuku Whi-nu_Whiringa-ā-rangi Whi-ra_Hakihea Haki'.split(
-                '_'
-            ),
+        var expected =
+                'Kohi-tāte Kohi_Hui-tanguru Hui_Poutū-te-rangi Pou_Paenga-whāwhā Pae_Haratua Hara_Pipiri Pipi_Hōngoingoi Hōngoi_Here-turi-kōkā Here_Mahuru Mahu_Whiringa-ā-nuku Whi-nu_Whiringa-ā-rangi Whi-ra_Hakihea Haki'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -70170,9 +70438,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Rātapu Ta Ta_Mane Ma Ma_Tūrei Tū Tū_Wenerei We We_Tāite Tāi Tāi_Paraire Pa Pa_Hātarei Hā Hā'.split(
-                '_'
-            ),
+        var expected =
+                'Rātapu Ta Ta_Mane Ma Ma_Tūrei Tū Tū_Wenerei We We_Tāite Tāi Tāi_Paraire Pa Pa_Hātarei Hā Hā'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -70885,9 +71154,10 @@
     localeModule('mk');
 
     test('parse', function (assert) {
-        var tests = 'јануари јан_февруари фев_март мар_април апр_мај мај_јуни јун_јули јул_август авг_септември сеп_октомври окт_ноември ное_декември дек'.split(
-                '_'
-            ),
+        var tests =
+                'јануари јан_февруари фев_март мар_април апр_мај мај_јуни јун_јули јул_август авг_септември сеп_октомври окт_ноември ное_декември дек'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -70999,9 +71269,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'јануари јан_февруари фев_март мар_април апр_мај мај_јуни јун_јули јул_август авг_септември сеп_октомври окт_ноември ное_декември дек'.split(
-                '_'
-            ),
+        var expected =
+                'јануари јан_февруари фев_март мар_април апр_мај мај_јуни јун_јули јул_август авг_септември сеп_октомври окт_ноември ное_декември дек'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -71013,9 +71284,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'недела нед нe_понеделник пон пo_вторник вто вт_среда сре ср_четврток чет че_петок пет пе_сабота саб сa'.split(
-                '_'
-            ),
+        var expected =
+                'недела нед нe_понеделник пон пo_вторник вто вт_среда сре ср_четврток чет че_петок пет пе_сабота саб сa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -71738,9 +72010,10 @@
     localeModule('ml');
 
     test('parse', function (assert) {
-        var tests = 'ജനുവരി ജനു._ഫെബ്രുവരി ഫെബ്രു._മാർച്ച് മാർ._ഏപ്രിൽ ഏപ്രി._മേയ് മേയ്_ജൂൺ ജൂൺ_ജൂലൈ ജൂലൈ._ഓഗസ്റ്റ് ഓഗ._സെപ്റ്റംബർ സെപ്റ്റ._ഒക്ടോബർ ഒക്ടോ._നവംബർ നവം._ഡിസംബർ ഡിസം.'.split(
-                '_'
-            ),
+        var tests =
+                'ജനുവരി ജനു._ഫെബ്രുവരി ഫെബ്രു._മാർച്ച് മാർ._ഏപ്രിൽ ഏപ്രി._മേയ് മേയ്_ജൂൺ ജൂൺ_ജൂലൈ ജൂലൈ._ഓഗസ്റ്റ് ഓഗ._സെപ്റ്റംബർ സെപ്റ്റ._ഒക്ടോബർ ഒക്ടോ._നവംബർ നവം._ഡിസംബർ ഡിസം.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -71851,9 +72124,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ജനുവരി ജനു._ഫെബ്രുവരി ഫെബ്രു._മാർച്ച് മാർ._ഏപ്രിൽ ഏപ്രി._മേയ് മേയ്_ജൂൺ ജൂൺ_ജൂലൈ ജൂലൈ._ഓഗസ്റ്റ് ഓഗ._സെപ്റ്റംബർ സെപ്റ്റ._ഒക്ടോബർ ഒക്ടോ._നവംബർ നവം._ഡിസംബർ ഡിസം.'.split(
-                '_'
-            ),
+        var expected =
+                'ജനുവരി ജനു._ഫെബ്രുവരി ഫെബ്രു._മാർച്ച് മാർ._ഏപ്രിൽ ഏപ്രി._മേയ് മേയ്_ജൂൺ ജൂൺ_ജൂലൈ ജൂലൈ._ഓഗസ്റ്റ് ഓഗ._സെപ്റ്റംബർ സെപ്റ്റ._ഒക്ടോബർ ഒക്ടോ._നവംബർ നവം._ഡിസംബർ ഡിസം.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -71865,9 +72139,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'ഞായറാഴ്ച ഞായർ ഞാ_തിങ്കളാഴ്ച തിങ്കൾ തി_ചൊവ്വാഴ്ച ചൊവ്വ ചൊ_ബുധനാഴ്ച ബുധൻ ബു_വ്യാഴാഴ്ച വ്യാഴം വ്യാ_വെള്ളിയാഴ്ച വെള്ളി വെ_ശനിയാഴ്ച ശനി ശ'.split(
-                '_'
-            ),
+        var expected =
+                'ഞായറാഴ്ച ഞായർ ഞാ_തിങ്കളാഴ്ച തിങ്കൾ തി_ചൊവ്വാഴ്ച ചൊവ്വ ചൊ_ബുധനാഴ്ച ബുധൻ ബു_വ്യാഴാഴ്ച വ്യാഴം വ്യാ_വെള്ളിയാഴ്ച വെള്ളി വെ_ശനിയാഴ്ച ശനി ശ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -72629,9 +72904,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'Нэгдүгээр сар-1 сар_Хоёрдугаар сар-2 сар_Гуравдугаар сар-3 сар_Дөрөвдүгээр сар-4 сар_Тавдугаар сар-5 сар_Зургадугаар сар-6 сар_Долдугаар сар-7 сар_Наймдугаар сар-8 сар_Есдүгээр сар-9 сар_Аравдугаар сар-10 сар_Арван нэгдүгээр сар-11 сар_Арван хоёрдугаар сар-12 сар'.split(
-                '_'
-            );
+            tests =
+                'Нэгдүгээр сар-1 сар_Хоёрдугаар сар-2 сар_Гуравдугаар сар-3 сар_Дөрөвдүгээр сар-4 сар_Тавдугаар сар-5 сар_Зургадугаар сар-6 сар_Долдугаар сар-7 сар_Наймдугаар сар-8 сар_Есдүгээр сар-9 сар_Аравдугаар сар-10 сар_Арван нэгдүгээр сар-11 сар_Арван хоёрдугаар сар-12 сар'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -72754,9 +73030,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'Нэгдүгээр сар 1 сар_Хоёрдугаар сар 2 сар_Гуравдугаар сар 3 сар_Дөрөвдүгээр сар 4 сар_Тавдугаар сар 5 сар_Зургадугаар сар 6 сар_Долдугаар сар 7 сар_Наймдугаар сар 8 сар_Есдүгээр сар 9 сар_Аравдугаар сар 10 сар_Арван нэгдүгээр сар 11 сар_Арван хоёрдугаар сар 12 сар'.split(
-                '_'
-            );
+            expected =
+                'Нэгдүгээр сар 1 сар_Хоёрдугаар сар 2 сар_Гуравдугаар сар 3 сар_Дөрөвдүгээр сар 4 сар_Тавдугаар сар 5 сар_Зургадугаар сар 6 сар_Долдугаар сар 7 сар_Наймдугаар сар 8 сар_Есдүгээр сар 9 сар_Аравдугаар сар 10 сар_Арван нэгдүгээр сар 11 сар_Арван хоёрдугаар сар 12 сар'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -72769,9 +73046,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'Ням Ням Ня_Даваа Дав Да_Мягмар Мяг Мя_Лхагва Лха Лх_Пүрэв Пүр Пү_Баасан Баа Ба_Бямба Бям Бя'.split(
-                '_'
-            );
+            expected =
+                'Ням Ням Ня_Даваа Дав Да_Мягмар Мяг Мя_Лхагва Лха Лх_Пүрэв Пүр Пү_Баасан Баа Ба_Бямба Бям Бя'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -73576,9 +73854,10 @@
     localeModule('mr');
 
     test('parse', function (assert) {
-        var tests = 'जानेवारी जाने._फेब्रुवारी फेब्रु._मार्च मार्च._एप्रिल एप्रि._मे मे._जून जून._जुलै जुलै._ऑगस्ट ऑग._सप्टेंबर सप्टें._ऑक्टोबर ऑक्टो._नोव्हेंबर नोव्हें._डिसेंबर डिसें.'.split(
-                '_'
-            ),
+        var tests =
+                'जानेवारी जाने._फेब्रुवारी फेब्रु._मार्च मार्च._एप्रिल एप्रि._मे मे._जून जून._जुलै जुलै._ऑगस्ट ऑग._सप्टेंबर सप्टें._ऑक्टोबर ऑक्टो._नोव्हेंबर नोव्हें._डिसेंबर डिसें.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -73689,9 +73968,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'जानेवारी जाने._फेब्रुवारी फेब्रु._मार्च मार्च._एप्रिल एप्रि._मे मे._जून जून._जुलै जुलै._ऑगस्ट ऑग._सप्टेंबर सप्टें._ऑक्टोबर ऑक्टो._नोव्हेंबर नोव्हें._डिसेंबर डिसें.'.split(
-                '_'
-            ),
+        var expected =
+                'जानेवारी जाने._फेब्रुवारी फेब्रु._मार्च मार्च._एप्रिल एप्रि._मे मे._जून जून._जुलै जुलै._ऑगस्ट ऑग._सप्टेंबर सप्टें._ऑक्टोबर ऑक्टो._नोव्हेंबर नोव्हें._डिसेंबर डिसें.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -73703,9 +73983,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'रविवार रवि र_सोमवार सोम सो_मंगळवार मंगळ मं_बुधवार बुध बु_गुरूवार गुरू गु_शुक्रवार शुक्र शु_शनिवार शनि श'.split(
-                '_'
-            ),
+        var expected =
+                'रविवार रवि र_सोमवार सोम सो_मंगळवार मंगळ मं_बुधवार बुध बु_गुरूवार गुरू गु_शुक्रवार शुक्र शु_शनिवार शनि श'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -74467,9 +74748,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'Januari Jan_Februari Feb_Mac Mac_April Apr_Mei Mei_Jun Jun_Julai Jul_Ogos Ogs_September Sep_Oktober Okt_November Nov_Disember Dis'.split(
-                '_'
-            );
+            tests =
+                'Januari Jan_Februari Feb_Mac Mac_April Apr_Mei Mei_Jun Jun_Julai Jul_Ogos Ogs_September Sep_Oktober Okt_November Nov_Disember Dis'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -74583,9 +74865,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'Januari Jan_Februari Feb_Mac Mac_April Apr_Mei Mei_Jun Jun_Julai Jul_Ogos Ogs_September Sep_Oktober Okt_November Nov_Disember Dis'.split(
-                '_'
-            );
+            expected =
+                'Januari Jan_Februari Feb_Mac Mac_April Apr_Mei Mei_Jun Jun_Julai Jul_Ogos Ogs_September Sep_Oktober Okt_November Nov_Disember Dis'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -74598,9 +74881,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'Ahad Ahd Ah_Isnin Isn Is_Selasa Sel Sl_Rabu Rab Rb_Khamis Kha Km_Jumaat Jum Jm_Sabtu Sab Sb'.split(
-                '_'
-            );
+            expected =
+                'Ahad Ahd Ah_Isnin Isn Is_Selasa Sel Sl_Rabu Rab Rb_Khamis Kha Km_Jumaat Jum Jm_Sabtu Sab Sb'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -75314,9 +75598,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'Januari Jan_Februari Feb_Mac Mac_April Apr_Mei Mei_Jun Jun_Julai Jul_Ogos Ogs_September Sep_Oktober Okt_November Nov_Disember Dis'.split(
-                '_'
-            );
+            tests =
+                'Januari Jan_Februari Feb_Mac Mac_April Apr_Mei Mei_Jun Jun_Julai Jul_Ogos Ogs_September Sep_Oktober Okt_November Nov_Disember Dis'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -75430,9 +75715,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'Januari Jan_Februari Feb_Mac Mac_April Apr_Mei Mei_Jun Jun_Julai Jul_Ogos Ogs_September Sep_Oktober Okt_November Nov_Disember Dis'.split(
-                '_'
-            );
+            expected =
+                'Januari Jan_Februari Feb_Mac Mac_April Apr_Mei Mei_Jun Jun_Julai Jul_Ogos Ogs_September Sep_Oktober Okt_November Nov_Disember Dis'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -75445,9 +75731,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'Ahad Ahd Ah_Isnin Isn Is_Selasa Sel Sl_Rabu Rab Rb_Khamis Kha Km_Jumaat Jum Jm_Sabtu Sab Sb'.split(
-                '_'
-            );
+            expected =
+                'Ahad Ahd Ah_Isnin Isn Is_Selasa Sel Sl_Rabu Rab Rb_Khamis Kha Km_Jumaat Jum Jm_Sabtu Sab Sb'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -76160,9 +76447,10 @@
     localeModule('mt');
 
     test('parse', function (assert) {
-        var tests = 'Jannar Jan_Frar Fra_Marzu Mar_April Apr_Mejju Mej_Ġunju Ġun_Lulju Lul_Awwissu Aww_Settembru Set_Ottubru Ott_Novembru Nov_Diċembru Diċ'.split(
-                '_'
-            ),
+        var tests =
+                'Jannar Jan_Frar Fra_Marzu Mar_April Apr_Mejju Mej_Ġunju Ġun_Lulju Lul_Awwissu Aww_Settembru Set_Ottubru Ott_Novembru Nov_Diċembru Diċ'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -76274,9 +76562,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Jannar Jan_Frar Fra_Marzu Mar_April Apr_Mejju Mej_Ġunju Ġun_Lulju Lul_Awwissu Aww_Settembru Set_Ottubru Ott_Novembru Nov_Diċembru Diċ'.split(
-                '_'
-            ),
+        var expected =
+                'Jannar Jan_Frar Fra_Marzu Mar_April Apr_Mejju Mej_Ġunju Ġun_Lulju Lul_Awwissu Aww_Settembru Set_Ottubru Ott_Novembru Nov_Diċembru Diċ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -76288,9 +76577,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Il-Ħadd Ħad Ħa_It-Tnejn Tne Tn_It-Tlieta Tli Tl_L-Erbgħa Erb Er_Il-Ħamis Ħam Ħa_Il-Ġimgħa Ġim Ġi_Is-Sibt Sib Si'.split(
-                '_'
-            ),
+        var expected =
+                'Il-Ħadd Ħad Ħa_It-Tnejn Tne Tn_It-Tlieta Tli Tl_L-Erbgħa Erb Er_Il-Ħamis Ħam Ħa_Il-Ġimgħa Ġim Ġi_Is-Sibt Sib Si'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -76999,9 +77289,10 @@
     localeModule('my');
 
     test('parse', function (assert) {
-        var tests = 'ဇန်နဝါရီ ဇန်_ဖေဖော်ဝါရီ ဖေ_မတ် မတ်_ဧပြီ ပြီ_မေ မေ_ဇွန် ဇွန်_ဇူလိုင် လိုင်_သြဂုတ် သြ_စက်တင်ဘာ စက်_အောက်တိုဘာ အောက်_နိုဝင်ဘာ နို_ဒီဇင်ဘာ ဒီ'.split(
-                '_'
-            ),
+        var tests =
+                'ဇန်နဝါရီ ဇန်_ဖေဖော်ဝါရီ ဖေ_မတ် မတ်_ဧပြီ ပြီ_မေ မေ_ဇွန် ဇွန်_ဇူလိုင် လိုင်_သြဂုတ် သြ_စက်တင်ဘာ စက်_အောက်တိုဘာ အောက်_နိုဝင်ဘာ နို_ဒီဇင်ဘာ ဒီ'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -77114,9 +77405,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ဇန်နဝါရီ ဇန်_ဖေဖော်ဝါရီ ဖေ_မတ် မတ်_ဧပြီ ပြီ_မေ မေ_ဇွန် ဇွန်_ဇူလိုင် လိုင်_သြဂုတ် သြ_စက်တင်ဘာ စက်_အောက်တိုဘာ အောက်_နိုဝင်ဘာ နို_ဒီဇင်ဘာ ဒီ'.split(
-                '_'
-            ),
+        var expected =
+                'ဇန်နဝါရီ ဇန်_ဖေဖော်ဝါရီ ဖေ_မတ် မတ်_ဧပြီ ပြီ_မေ မေ_ဇွန် ဇွန်_ဇူလိုင် လိုင်_သြဂုတ် သြ_စက်တင်ဘာ စက်_အောက်တိုဘာ အောက်_နိုဝင်ဘာ နို_ဒီဇင်ဘာ ဒီ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -77128,9 +77420,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'တနင်္ဂနွေ နွေ နွေ_တနင်္လာ လာ လာ_အင်္ဂါ ဂါ ဂါ_ဗုဒ္ဓဟူး ဟူး ဟူး_ကြာသပတေး ကြာ ကြာ_သောကြာ သော သော_စနေ နေ နေ'.split(
-                '_'
-            ),
+        var expected =
+                'တနင်္ဂနွေ နွေ နွေ_တနင်္လာ လာ လာ_အင်္ဂါ ဂါ ဂါ_ဗုဒ္ဓဟူး ဟူး ဟူး_ကြာသပတေး ကြာ ကြာ_သောကြာ သော သော_စနေ နေ နေ'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -78008,9 +78301,10 @@
     localeModule('nb');
 
     test('parse', function (assert) {
-        var tests = 'januar jan._februar feb._mars mars_april apr._mai mai_juni juni_juli juli_august aug._september sep._oktober okt._november nov._desember des.'.split(
-                '_'
-            ),
+        var tests =
+                'januar jan._februar feb._mars mars_april apr._mai mai_juni juni_juli juli_august aug._september sep._oktober okt._november nov._desember des.'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -78123,9 +78417,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januar jan._februar feb._mars mars_april apr._mai mai_juni juni_juli juli_august aug._september sep._oktober okt._november nov._desember des.'.split(
-                '_'
-            ),
+        var expected =
+                'januar jan._februar feb._mars mars_april apr._mai mai_juni juni_juli juli_august aug._september sep._oktober okt._november nov._desember des.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -78137,9 +78432,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'søndag sø. sø_mandag ma. ma_tirsdag ti. ti_onsdag on. on_torsdag to. to_fredag fr. fr_lørdag lø. lø'.split(
-                '_'
-            ),
+        var expected =
+                'søndag sø. sø_mandag ma. ma_tirsdag ti. ti_onsdag on. on_torsdag to. to_fredag fr. fr_lørdag lø. lø'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -78847,9 +79143,10 @@
     localeModule('ne');
 
     test('parse', function (assert) {
-        var tests = 'जनवरी जन._फेब्रुवरी फेब्रु._मार्च मार्च_अप्रिल अप्रि._मई मई_जुन जुन_जुलाई जुलाई._अगष्ट अग._सेप्टेम्बर सेप्ट._अक्टोबर अक्टो._नोभेम्बर नोभे._डिसेम्बर डिसे.'.split(
-                '_'
-            ),
+        var tests =
+                'जनवरी जन._फेब्रुवरी फेब्रु._मार्च मार्च_अप्रिल अप्रि._मई मई_जुन जुन_जुलाई जुलाई._अगष्ट अग._सेप्टेम्बर सेप्ट._अक्टोबर अक्टो._नोभेम्बर नोभे._डिसेम्बर डिसे.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -78960,9 +79257,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'जनवरी जन._फेब्रुवरी फेब्रु._मार्च मार्च_अप्रिल अप्रि._मई मई_जुन जुन_जुलाई जुलाई._अगष्ट अग._सेप्टेम्बर सेप्ट._अक्टोबर अक्टो._नोभेम्बर नोभे._डिसेम्बर डिसे.'.split(
-                '_'
-            ),
+        var expected =
+                'जनवरी जन._फेब्रुवरी फेब्रु._मार्च मार्च_अप्रिल अप्रि._मई मई_जुन जुन_जुलाई जुलाई._अगष्ट अग._सेप्टेम्बर सेप्ट._अक्टोबर अक्टो._नोभेम्बर नोभे._डिसेम्बर डिसे.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -78974,9 +79272,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'आइतबार आइत. आ._सोमबार सोम. सो._मङ्गलबार मङ्गल. मं._बुधबार बुध. बु._बिहिबार बिहि. बि._शुक्रबार शुक्र. शु._शनिबार शनि. श.'.split(
-                '_'
-            ),
+        var expected =
+                'आइतबार आइत. आ._सोमबार सोम. सो._मङ्गलबार मङ्गल. मं._बुधबार बुध. बु._बिहिबार बिहि. बि._शुक्रबार शुक्र. शु._शनिबार शनि. श.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -79724,9 +80023,10 @@
     localeModule('nl-be');
 
     test('parse', function (assert) {
-        var tests = 'januari jan._februari feb._maart mrt._april apr._mei mei._juni jun._juli jul._augustus aug._september sep._oktober okt._november nov._december dec.'.split(
-                '_'
-            ),
+        var tests =
+                'januari jan._februari feb._maart mrt._april apr._mei mei._juni jun._juli jul._augustus aug._september sep._oktober okt._november nov._december dec.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -79841,9 +80141,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januari jan._februari feb._maart mrt._april apr._mei mei_juni jun._juli jul._augustus aug._september sep._oktober okt._november nov._december dec.'.split(
-                '_'
-            ),
+        var expected =
+                'januari jan._februari feb._maart mrt._april apr._mei mei_juni jun._juli jul._augustus aug._september sep._oktober okt._november nov._december dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -79855,9 +80156,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'zondag zo. zo_maandag ma. ma_dinsdag di. di_woensdag wo. wo_donderdag do. do_vrijdag vr. vr_zaterdag za. za'.split(
-                '_'
-            ),
+        var expected =
+                'zondag zo. zo_maandag ma. ma_dinsdag di. di_woensdag wo. wo_donderdag do. do_vrijdag vr. vr_zaterdag za. za'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -80588,9 +80890,10 @@
     localeModule('nl');
 
     test('parse', function (assert) {
-        var tests = 'januari jan._februari feb._maart mrt._april apr._mei mei._juni jun._juli jul._augustus aug._september sep._oktober okt._november nov._december dec.'.split(
-                '_'
-            ),
+        var tests =
+                'januari jan._februari feb._maart mrt._april apr._mei mei._juni jun._juli jul._augustus aug._september sep._oktober okt._november nov._december dec.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -80705,9 +81008,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januari jan._februari feb._maart mrt._april apr._mei mei_juni jun._juli jul._augustus aug._september sep._oktober okt._november nov._december dec.'.split(
-                '_'
-            ),
+        var expected =
+                'januari jan._februari feb._maart mrt._april apr._mei mei_juni jun._juli jul._augustus aug._september sep._oktober okt._november nov._december dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -80719,9 +81023,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'zondag zo. zo_maandag ma. ma_dinsdag di. di_woensdag wo. wo_donderdag do. do_vrijdag vr. vr_zaterdag za. za'.split(
-                '_'
-            ),
+        var expected =
+                'zondag zo. zo_maandag ma. ma_dinsdag di. di_woensdag wo. wo_donderdag do. do_vrijdag vr. vr_zaterdag za. za'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -81452,9 +81757,10 @@
     localeModule('nn');
 
     test('parse', function (assert) {
-        var tests = 'januar jan._februar feb._mars mars_april apr._mai mai_juni juni_juli juli_august aug._september sep._oktober okt._november nov._desember des.'.split(
-                '_'
-            ),
+        var tests =
+                'januar jan._februar feb._mars mars_april apr._mai mai_juni juni_juli juli_august aug._september sep._oktober okt._november nov._desember des.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -81566,9 +81872,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januar jan._februar feb._mars mars_april apr._mai mai_juni juni_juli juli_august aug._september sep._oktober okt._november nov._desember des.'.split(
-                '_'
-            ),
+        var expected =
+                'januar jan._februar feb._mars mars_april apr._mai mai_juni juni_juli juli_august aug._september sep._oktober okt._november nov._desember des.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -81580,9 +81887,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'sundag su. su_måndag må. må_tysdag ty. ty_onsdag on. on_torsdag to. to_fredag fr. fr_laurdag lau. la'.split(
-                '_'
-            ),
+        var expected =
+                'sundag su. su_måndag må. må_tysdag ty. ty_onsdag on. on_torsdag to. to_fredag fr. fr_laurdag lau. la'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -82290,9 +82598,10 @@
     localeModule('oc-lnc');
 
     test('parse', function (assert) {
-        var tests = 'genièr gen._febrièr febr._març març_abril abr._mai mai_junh junh_julhet julh._agost ago._setembre set._octòbre oct._novembre nov._decembre dec.'.split(
-                '_'
-            ),
+        var tests =
+                'genièr gen._febrièr febr._març març_abril abr._mai mai_junh junh_julhet julh._agost ago._setembre set._octòbre oct._novembre nov._decembre dec.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -82388,9 +82697,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'genièr gen._febrièr febr._març març_abril abr._mai mai_junh junh_julhet julh._agost ago._setembre set._octòbre oct._novembre nov._decembre dec.'.split(
-                '_'
-            ),
+        var expected =
+                'genièr gen._febrièr febr._març març_abril abr._mai mai_junh junh_julhet julh._agost ago._setembre set._octòbre oct._novembre nov._decembre dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -82402,9 +82712,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'dimenge dg. dg_diluns dl. dl_dimars dm. dm_dimècres dc. dc_dijòus dj. dj_divendres dv. dv_dissabte ds. ds'.split(
-                '_'
-            ),
+        var expected =
+                'dimenge dg. dg_diluns dl. dl_dimars dm. dm_dimècres dc. dc_dijòus dj. dj_divendres dv. dv_dissabte ds. ds'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -83123,9 +83434,10 @@
     localeModule('pa-in');
 
     test('parse', function (assert) {
-        var tests = 'ਜਨਵਰੀ ਜਨਵਰੀ_ਫ਼ਰਵਰੀ ਫ਼ਰਵਰੀ_ਮਾਰਚ ਮਾਰਚ_ਅਪ੍ਰੈਲ ਅਪ੍ਰੈਲ_ਮਈ ਮਈ_ਜੂਨ ਜੂਨ_ਜੁਲਾਈ ਜੁਲਾਈ_ਅਗਸਤ ਅਗਸਤ_ਸਤੰਬਰ ਸਤੰਬਰ_ਅਕਤੂਬਰ ਅਕਤੂਬਰ_ਨਵੰਬਰ ਨਵੰਬਰ_ਦਸੰਬਰ ਦਸੰਬਰ'.split(
-                '_'
-            ),
+        var tests =
+                'ਜਨਵਰੀ ਜਨਵਰੀ_ਫ਼ਰਵਰੀ ਫ਼ਰਵਰੀ_ਮਾਰਚ ਮਾਰਚ_ਅਪ੍ਰੈਲ ਅਪ੍ਰੈਲ_ਮਈ ਮਈ_ਜੂਨ ਜੂਨ_ਜੁਲਾਈ ਜੁਲਾਈ_ਅਗਸਤ ਅਗਸਤ_ਸਤੰਬਰ ਸਤੰਬਰ_ਅਕਤੂਬਰ ਅਕਤੂਬਰ_ਨਵੰਬਰ ਨਵੰਬਰ_ਦਸੰਬਰ ਦਸੰਬਰ'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -83236,9 +83548,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ਜਨਵਰੀ ਜਨਵਰੀ_ਫ਼ਰਵਰੀ ਫ਼ਰਵਰੀ_ਮਾਰਚ ਮਾਰਚ_ਅਪ੍ਰੈਲ ਅਪ੍ਰੈਲ_ਮਈ ਮਈ_ਜੂਨ ਜੂਨ_ਜੁਲਾਈ ਜੁਲਾਈ_ਅਗਸਤ ਅਗਸਤ_ਸਤੰਬਰ ਸਤੰਬਰ_ਅਕਤੂਬਰ ਅਕਤੂਬਰ_ਨਵੰਬਰ ਨਵੰਬਰ_ਦਸੰਬਰ ਦਸੰਬਰ'.split(
-                '_'
-            ),
+        var expected =
+                'ਜਨਵਰੀ ਜਨਵਰੀ_ਫ਼ਰਵਰੀ ਫ਼ਰਵਰੀ_ਮਾਰਚ ਮਾਰਚ_ਅਪ੍ਰੈਲ ਅਪ੍ਰੈਲ_ਮਈ ਮਈ_ਜੂਨ ਜੂਨ_ਜੁਲਾਈ ਜੁਲਾਈ_ਅਗਸਤ ਅਗਸਤ_ਸਤੰਬਰ ਸਤੰਬਰ_ਅਕਤੂਬਰ ਅਕਤੂਬਰ_ਨਵੰਬਰ ਨਵੰਬਰ_ਦਸੰਬਰ ਦਸੰਬਰ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -83250,9 +83563,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'ਐਤਵਾਰ ਐਤ ਐਤ_ਸੋਮਵਾਰ ਸੋਮ ਸੋਮ_ਮੰਗਲਵਾਰ ਮੰਗਲ ਮੰਗਲ_ਬੁਧਵਾਰ ਬੁਧ ਬੁਧ_ਵੀਰਵਾਰ ਵੀਰ ਵੀਰ_ਸ਼ੁੱਕਰਵਾਰ ਸ਼ੁਕਰ ਸ਼ੁਕਰ_ਸ਼ਨੀਚਰਵਾਰ ਸ਼ਨੀ ਸ਼ਨੀ'.split(
-                '_'
-            ),
+        var expected =
+                'ਐਤਵਾਰ ਐਤ ਐਤ_ਸੋਮਵਾਰ ਸੋਮ ਸੋਮ_ਮੰਗਲਵਾਰ ਮੰਗਲ ਮੰਗਲ_ਬੁਧਵਾਰ ਬੁਧ ਬੁਧ_ਵੀਰਵਾਰ ਵੀਰ ਵੀਰ_ਸ਼ੁੱਕਰਵਾਰ ਸ਼ੁਕਰ ਸ਼ੁਕਰ_ਸ਼ਨੀਚਰਵਾਰ ਸ਼ਨੀ ਸ਼ਨੀ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -84302,9 +84616,10 @@
     });
 
     test('parse', function (assert) {
-        var tests = 'styczeń stycznia sty_luty lutego lut_marzec marca mar_kwiecień kwietnia kwi_maj maja maj_czerwiec czerwca cze_lipiec lipca lip_sierpień sierpnia sie_wrzesień września wrz_październik października paź_listopad listopada lis_grudzień grudnia gru'.split(
-                '_'
-            ),
+        var tests =
+                'styczeń stycznia sty_luty lutego lut_marzec marca mar_kwiecień kwietnia kwi_maj maja maj_czerwiec czerwca cze_lipiec lipca lip_sierpień sierpnia sie_wrzesień września wrz_październik października paź_listopad listopada lis_grudzień grudnia gru'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -84353,9 +84668,10 @@
     });
 
     test('parse strict', function (assert) {
-        var tests = 'styczeń stycznia sty_luty lutego lut_marzec marca mar_kwiecień kwietnia kwi_maj maja maj_czerwiec czerwca cze_lipiec lipca lip_sierpień sierpnia sie_wrzesień września wrz_październik października paź_listopad listopada lis_grudzień grudnia gru'.split(
-                '_'
-            ),
+        var tests =
+                'styczeń stycznia sty_luty lutego lut_marzec marca mar_kwiecień kwietnia kwi_maj maja maj_czerwiec czerwca cze_lipiec lipca lip_sierpień sierpnia sie_wrzesień września wrz_październik października paź_listopad listopada lis_grudzień grudnia gru'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -84452,9 +84768,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'styczeń sty_luty lut_marzec mar_kwiecień kwi_maj maj_czerwiec cze_lipiec lip_sierpień sie_wrzesień wrz_październik paź_listopad lis_grudzień gru'.split(
-                '_'
-            ),
+        var expected =
+                'styczeń sty_luty lut_marzec mar_kwiecień kwi_maj maj_czerwiec cze_lipiec lip_sierpień sie_wrzesień wrz_październik paź_listopad lis_grudzień gru'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -84466,9 +84783,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'niedziela ndz Nd_poniedziałek pon Pn_wtorek wt Wt_środa śr Śr_czwartek czw Cz_piątek pt Pt_sobota sob So'.split(
-                '_'
-            ),
+        var expected =
+                'niedziela ndz Nd_poniedziałek pon Pn_wtorek wt Wt_środa śr Śr_czwartek czw Cz_piątek pt Pt_sobota sob So'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -85235,9 +85553,10 @@
     localeModule('pt-br');
 
     test('parse', function (assert) {
-        var tests = 'janeiro jan_fevereiro fev_março mar_abril abr_maio mai_junho jun_julho jul_agosto ago_setembro set_outubro out_novembro nov_dezembro dez'.split(
-                '_'
-            ),
+        var tests =
+                'janeiro jan_fevereiro fev_março mar_abril abr_maio mai_junho jun_julho jul_agosto ago_setembro set_outubro out_novembro nov_dezembro dez'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -85350,9 +85669,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'janeiro jan_fevereiro fev_março mar_abril abr_maio mai_junho jun_julho jul_agosto ago_setembro set_outubro out_novembro nov_dezembro dez'.split(
-                '_'
-            ),
+        var expected =
+                'janeiro jan_fevereiro fev_março mar_abril abr_maio mai_junho jun_julho jul_agosto ago_setembro set_outubro out_novembro nov_dezembro dez'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -85364,9 +85684,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'domingo dom do_segunda-feira seg 2ª_terça-feira ter 3ª_quarta-feira qua 4ª_quinta-feira qui 5ª_sexta-feira sex 6ª_sábado sáb sá'.split(
-                '_'
-            ),
+        var expected =
+                'domingo dom do_segunda-feira seg 2ª_terça-feira ter 3ª_quarta-feira qua 4ª_quinta-feira qui 5ª_sexta-feira sex 6ª_sábado sáb sá'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -86100,9 +86421,10 @@
     localeModule('pt');
 
     test('parse', function (assert) {
-        var tests = 'janeiro jan_fevereiro fev_março mar_abril abr_maio mai_junho jun_julho jul_agosto ago_setembro set_outubro out_novembro nov_dezembro dez'.split(
-                '_'
-            ),
+        var tests =
+                'janeiro jan_fevereiro fev_março mar_abril abr_maio mai_junho jun_julho jul_agosto ago_setembro set_outubro out_novembro nov_dezembro dez'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -86214,9 +86536,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'janeiro jan_fevereiro fev_março mar_abril abr_maio mai_junho jun_julho jul_agosto ago_setembro set_outubro out_novembro nov_dezembro dez'.split(
-                '_'
-            ),
+        var expected =
+                'janeiro jan_fevereiro fev_março mar_abril abr_maio mai_junho jun_julho jul_agosto ago_setembro set_outubro out_novembro nov_dezembro dez'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -86228,9 +86551,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Domingo Dom Do_Segunda-feira Seg 2ª_Terça-feira Ter 3ª_Quarta-feira Qua 4ª_Quinta-feira Qui 5ª_Sexta-feira Sex 6ª_Sábado Sáb Sá'.split(
-                '_'
-            ),
+        var expected =
+                'Domingo Dom Do_Segunda-feira Seg 2ª_Terça-feira Ter 3ª_Quarta-feira Qua 4ª_Quinta-feira Qui 5ª_Sexta-feira Sex 6ª_Sábado Sáb Sá'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -86942,9 +87266,10 @@
     localeModule('ro');
 
     test('parse', function (assert) {
-        var tests = 'ianuarie ian._februarie feb._martie mart._aprilie apr._mai mai_iunie iun._iulie iul._august aug._septembrie sept._octombrie oct._noiembrie nov._decembrie dec.'.split(
-                '_'
-            ),
+        var tests =
+                'ianuarie ian._februarie feb._martie mart._aprilie apr._mai mai_iunie iun._iulie iul._august aug._septembrie sept._octombrie oct._noiembrie nov._decembrie dec.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -87056,9 +87381,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ianuarie ian._februarie feb._martie mart._aprilie apr._mai mai_iunie iun._iulie iul._august aug._septembrie sept._octombrie oct._noiembrie nov._decembrie dec.'.split(
-                '_'
-            ),
+        var expected =
+                'ianuarie ian._februarie feb._martie mart._aprilie apr._mai mai_iunie iun._iulie iul._august aug._septembrie sept._octombrie oct._noiembrie nov._decembrie dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -87070,9 +87396,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'duminică Dum Du_luni Lun Lu_marți Mar Ma_miercuri Mie Mi_joi Joi Jo_vineri Vin Vi_sâmbătă Sâm Sâ'.split(
-                '_'
-            ),
+        var expected =
+                'duminică Dum Du_luni Lun Lu_marți Mar Ma_miercuri Mie Mi_joi Joi Jo_vineri Vin Vi_sâmbătă Sâm Sâ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -87820,9 +88147,10 @@
     localeModule('ru');
 
     test('parse', function (assert) {
-        var tests = 'январь янв._февраль февр._март март_апрель апр._май май_июнь июнь_июль июль_август авг._сентябрь сент._октябрь окт._ноябрь нояб._декабрь дек.'.split(
-                '_'
-            ),
+        var tests =
+                'январь янв._февраль февр._март март_апрель апр._май май_июнь июнь_июль июль_август авг._сентябрь сент._октябрь окт._ноябрь нояб._декабрь дек.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -87963,9 +88291,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'январь янв._февраль февр._март март_апрель апр._май май_июнь июнь_июль июль_август авг._сентябрь сент._октябрь окт._ноябрь нояб._декабрь дек.'.split(
-                '_'
-            ),
+        var expected =
+                'январь янв._февраль февр._март март_апрель апр._май май_июнь июнь_июль июль_август авг._сентябрь сент._октябрь окт._ноябрь нояб._декабрь дек.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -87978,12 +88307,14 @@
 
     test('format month case', function (assert) {
         var months = {
-                nominative: 'январь_февраль_март_апрель_май_июнь_июль_август_сентябрь_октябрь_ноябрь_декабрь'.split(
-                    '_'
-                ),
-                accusative: 'января_февраля_марта_апреля_мая_июня_июля_августа_сентября_октября_ноября_декабря'.split(
-                    '_'
-                ),
+                nominative:
+                    'январь_февраль_март_апрель_май_июнь_июль_август_сентябрь_октябрь_ноябрь_декабрь'.split(
+                        '_'
+                    ),
+                accusative:
+                    'января_февраля_марта_апреля_мая_июня_июля_августа_сентября_октября_ноября_декабря'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -88002,12 +88333,14 @@
 
     test('format month short case', function (assert) {
         var monthsShort = {
-                nominative: 'янв._февр._март_апр._май_июнь_июль_авг._сент._окт._нояб._дек.'.split(
-                    '_'
-                ),
-                accusative: 'янв._февр._мар._апр._мая_июня_июля_авг._сент._окт._нояб._дек.'.split(
-                    '_'
-                ),
+                nominative:
+                    'янв._февр._март_апр._май_июнь_июль_авг._сент._окт._нояб._дек.'.split(
+                        '_'
+                    ),
+                accusative:
+                    'янв._февр._мар._апр._мая_июня_июля_авг._сент._окт._нояб._дек.'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -88026,12 +88359,14 @@
 
     test('format month case with escaped symbols', function (assert) {
         var months = {
-                nominative: 'январь_февраль_март_апрель_май_июнь_июль_август_сентябрь_октябрь_ноябрь_декабрь'.split(
-                    '_'
-                ),
-                accusative: 'января_февраля_марта_апреля_мая_июня_июля_августа_сентября_октября_ноября_декабря'.split(
-                    '_'
-                ),
+                nominative:
+                    'январь_февраль_март_апрель_май_июнь_июль_август_сентябрь_октябрь_ноябрь_декабрь'.split(
+                        '_'
+                    ),
+                accusative:
+                    'января_февраля_марта_апреля_мая_июня_июля_августа_сентября_октября_ноября_декабря'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -88060,12 +88395,14 @@
 
     test('format month short case with escaped symbols', function (assert) {
         var monthsShort = {
-                nominative: 'янв._февр._март_апр._май_июнь_июль_авг._сент._окт._нояб._дек.'.split(
-                    '_'
-                ),
-                accusative: 'янв._февр._мар._апр._мая_июня_июля_авг._сент._окт._нояб._дек.'.split(
-                    '_'
-                ),
+                nominative:
+                    'янв._февр._март_апр._май_июнь_июль_авг._сент._окт._нояб._дек.'.split(
+                        '_'
+                    ),
+                accusative:
+                    'янв._февр._мар._апр._мая_июня_июля_авг._сент._окт._нояб._дек.'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -88093,9 +88430,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'воскресенье вс вс_понедельник пн пн_вторник вт вт_среда ср ср_четверг чт чт_пятница пт пт_суббота сб сб'.split(
-                '_'
-            ),
+        var expected =
+                'воскресенье вс вс_понедельник пн пн_вторник вт вт_среда ср ср_четверг чт чт_пятница пт пт_суббота сб сб'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -89747,9 +90085,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'ođđajagemánnu ođđj_guovvamánnu guov_njukčamánnu njuk_cuoŋománnu cuo_miessemánnu mies_geassemánnu geas_suoidnemánnu suoi_borgemánnu borg_čakčamánnu čakč_golggotmánnu golg_skábmamánnu skáb_juovlamánnu juov'.split(
-                '_'
-            );
+            tests =
+                'ođđajagemánnu ođđj_guovvamánnu guov_njukčamánnu njuk_cuoŋománnu cuo_miessemánnu mies_geassemánnu geas_suoidnemánnu suoi_borgemánnu borg_čakčamánnu čakč_golggotmánnu golg_skábmamánnu skáb_juovlamánnu juov'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -89863,9 +90202,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'ođđajagemánnu ođđj_guovvamánnu guov_njukčamánnu njuk_cuoŋománnu cuo_miessemánnu mies_geassemánnu geas_suoidnemánnu suoi_borgemánnu borg_čakčamánnu čakč_golggotmánnu golg_skábmamánnu skáb_juovlamánnu juov'.split(
-                '_'
-            );
+            expected =
+                'ođđajagemánnu ođđj_guovvamánnu guov_njukčamánnu njuk_cuoŋománnu cuo_miessemánnu mies_geassemánnu geas_suoidnemánnu suoi_borgemánnu borg_čakčamánnu čakč_golggotmánnu golg_skábmamánnu skáb_juovlamánnu juov'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -89878,9 +90218,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'sotnabeaivi sotn s_vuossárga vuos v_maŋŋebárga maŋ m_gaskavahkku gask g_duorastat duor d_bearjadat bear b_lávvardat láv L'.split(
-                '_'
-            );
+            expected =
+                'sotnabeaivi sotn s_vuossárga vuos v_maŋŋebárga maŋ m_gaskavahkku gask g_duorastat duor d_bearjadat bear b_lávvardat láv L'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -90595,9 +90936,10 @@
     localeModule('si');
 
     test('parse', function (assert) {
-        var tests = 'ජනවාරි ජන_පෙබරවාරි පෙබ_මාර්තු මාර්_අප්‍රේල් අප්_මැයි මැයි_ජූනි ජූනි_ජූලි ජූලි_අගෝස්තු අගෝ_සැප්තැම්බර් සැප්_ඔක්තෝබර් ඔක්_නොවැම්බර් නොවැ_දෙසැම්බර් දෙසැ'.split(
-                '_'
-            ),
+        var tests =
+                'ජනවාරි ජන_පෙබරවාරි පෙබ_මාර්තු මාර්_අප්‍රේල් අප්_මැයි මැයි_ජූනි ජූනි_ජූලි ජූලි_අගෝස්තු අගෝ_සැප්තැම්බර් සැප්_ඔක්තෝබර් ඔක්_නොවැම්බර් නොවැ_දෙසැම්බර් දෙසැ'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -90713,9 +91055,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ජනවාරි ජන_පෙබරවාරි පෙබ_මාර්තු මාර්_අප්‍රේල් අප්_මැයි මැයි_ජූනි ජූනි_ජූලි ජූලි_අගෝස්තු අගෝ_සැප්තැම්බර් සැප්_ඔක්තෝබර් ඔක්_නොවැම්බර් නොවැ_දෙසැම්බර් දෙසැ'.split(
-                '_'
-            ),
+        var expected =
+                'ජනවාරි ජන_පෙබරවාරි පෙබ_මාර්තු මාර්_අප්‍රේල් අප්_මැයි මැයි_ජූනි ජූනි_ජූලි ජූලි_අගෝස්තු අගෝ_සැප්තැම්බර් සැප්_ඔක්තෝබර් ඔක්_නොවැම්බර් නොවැ_දෙසැම්බර් දෙසැ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -90727,9 +91070,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'ඉරිදා ඉරි ඉ_සඳුදා සඳු ස_අඟහරුවාදා අඟ අ_බදාදා බදා බ_බ්‍රහස්පතින්දා බ්‍රහ බ්‍ර_සිකුරාදා සිකු සි_සෙනසුරාදා සෙන සෙ'.split(
-                '_'
-            ),
+        var expected =
+                'ඉරිදා ඉරි ඉ_සඳුදා සඳු ස_අඟහරුවාදා අඟ අ_බදාදා බදා බ_බ්‍රහස්පතින්දා බ්‍රහ බ්‍ර_සිකුරාදා සිකු සි_සෙනසුරාදා සෙන සෙ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -91410,9 +91754,10 @@
     localeModule('sk');
 
     test('parse', function (assert) {
-        var tests = 'január jan._február feb._marec mar._apríl apr._máj máj_jún jún._júl júl._august aug._september sep._október okt._november nov._december dec.'.split(
-                '_'
-            ),
+        var tests =
+                'január jan._február feb._marec mar._apríl apr._máj máj_jún jún._júl júl._august aug._september sep._október okt._november nov._december dec.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, monthIndex) {
             assert.equal(
@@ -91527,9 +91872,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'január jan_február feb_marec mar_apríl apr_máj máj_jún jún_júl júl_august aug_september sep_október okt_november nov_december dec'.split(
-                '_'
-            ),
+        var expected =
+                'január jan_február feb_marec mar_apríl apr_máj máj_jún jún_júl júl_august aug_september sep_október okt_november nov_december dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -91541,9 +91887,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'nedeľa ne ne_pondelok po po_utorok ut ut_streda st st_štvrtok št št_piatok pi pi_sobota so so'.split(
-                '_'
-            ),
+        var expected =
+                'nedeľa ne ne_pondelok po po_utorok ut ut_streda st st_štvrtok št št_piatok pi pi_sobota so so'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -92443,9 +92790,10 @@
     localeModule('sl');
 
     test('parse', function (assert) {
-        var tests = 'januar jan._februar feb._marec mar._april apr._maj maj_junij jun._julij jul._avgust avg._september sep._oktober okt._november nov._december dec.'.split(
-                '_'
-            ),
+        var tests =
+                'januar jan._februar feb._marec mar._april apr._maj maj_junij jun._julij jul._avgust avg._september sep._oktober okt._november nov._december dec.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -92560,9 +92908,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januar jan._februar feb._marec mar._april apr._maj maj._junij jun._julij jul._avgust avg._september sep._oktober okt._november nov._december dec.'.split(
-                '_'
-            ),
+        var expected =
+                'januar jan._februar feb._marec mar._april apr._maj maj._junij jun._julij jul._avgust avg._september sep._oktober okt._november nov._december dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -92574,9 +92923,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'nedelja ned. ne_ponedeljek pon. po_torek tor. to_sreda sre. sr_četrtek čet. če_petek pet. pe_sobota sob. so'.split(
-                '_'
-            ),
+        var expected =
+                'nedelja ned. ne_ponedeljek pon. po_torek tor. to_sreda sre. sr_četrtek čet. če_petek pet. pe_sobota sob. so'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -93653,9 +94003,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'Janar Jan_Shkurt Shk_Mars Mar_Prill Pri_Maj Maj_Qershor Qer_Korrik Kor_Gusht Gus_Shtator Sht_Tetor Tet_Nëntor Nën_Dhjetor Dhj'.split(
-                '_'
-            );
+            tests =
+                'Janar Jan_Shkurt Shk_Mars Mar_Prill Pri_Maj Maj_Qershor Qer_Korrik Kor_Gusht Gus_Shtator Sht_Tetor Tet_Nëntor Nën_Dhjetor Dhj'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -93774,9 +94125,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'Janar Jan_Shkurt Shk_Mars Mar_Prill Pri_Maj Maj_Qershor Qer_Korrik Kor_Gusht Gus_Shtator Sht_Tetor Tet_Nëntor Nën_Dhjetor Dhj'.split(
-                '_'
-            );
+            expected =
+                'Janar Jan_Shkurt Shk_Mars Mar_Prill Pri_Maj Maj_Qershor Qer_Korrik Kor_Gusht Gus_Shtator Sht_Tetor Tet_Nëntor Nën_Dhjetor Dhj'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -93789,9 +94141,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'E Diel Die D_E Hënë Hën H_E Martë Mar Ma_E Mërkurë Mër Më_E Enjte Enj E_E Premte Pre P_E Shtunë Sht Sh'.split(
-                '_'
-            );
+            expected =
+                'E Diel Die D_E Hënë Hën H_E Martë Mar Ma_E Mërkurë Mër Më_E Enjte Enj E_E Premte Pre P_E Shtunë Sht Sh'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -94502,9 +94855,10 @@
     localeModule('sr-cyrl');
 
     test('parse', function (assert) {
-        var tests = 'јануар јан._фебруар феб._март мар._април апр._мај мај_јун јун_јул јул_август авг._септембар сеп._октобар окт._новембар нов._децембар дец.'.split(
-                '_'
-            ),
+        var tests =
+                'јануар јан._фебруар феб._март мар._април апр._мај мај_јун јун_јул јул_август авг._септембар сеп._октобар окт._новембар нов._децембар дец.'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -94617,9 +94971,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'јануар јан._фебруар феб._март мар._април апр._мај мај_јун јун_јул јул_август авг._септембар сеп._октобар окт._новембар нов._децембар дец.'.split(
-                '_'
-            ),
+        var expected =
+                'јануар јан._фебруар феб._март мар._април апр._мај мај_јун јун_јул јул_август авг._септембар сеп._октобар окт._новембар нов._децембар дец.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -94631,9 +94986,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'недеља нед. не_понедељак пон. по_уторак уто. ут_среда сре. ср_четвртак чет. че_петак пет. пе_субота суб. су'.split(
-                '_'
-            ),
+        var expected =
+                'недеља нед. не_понедељак пон. по_уторак уто. ут_среда сре. ср_четвртак чет. че_петак пет. пе_субота суб. су'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -94663,7 +95019,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ s: 90 }), true),
-            '2 минуте',
+            '2 минута',
             '90 seconds = 2 minutes'
         );
         assert.equal(
@@ -94693,17 +95049,17 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ h: 21 }), true),
-            '21 сати',
+            '21 сат',
             '21 hours = 21 hours'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ h: 22 }), true),
-            'дан',
+            'један дан',
             '22 hours = a day'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ h: 35 }), true),
-            'дан',
+            'један дан',
             '35 hours = a day'
         );
         assert.equal(
@@ -94713,7 +95069,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 1 }), true),
-            'дан',
+            'један дан',
             '1 day = a day'
         );
         assert.equal(
@@ -94728,17 +95084,17 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 26 }), true),
-            'месец',
+            'један месец',
             '26 days = a month'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 30 }), true),
-            'месец',
+            'један месец',
             '30 days = a month'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 43 }), true),
-            'месец',
+            'један месец',
             '43 days = a month'
         );
         assert.equal(
@@ -94758,7 +95114,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ M: 1 }), true),
-            'месец',
+            'један месец',
             '1 month = a month'
         );
         assert.equal(
@@ -94768,7 +95124,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 345 }), true),
-            'годину',
+            'једна година',
             '345 days = a year'
         );
         assert.equal(
@@ -94778,7 +95134,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ y: 1 }), true),
-            'годину',
+            'једна година',
             '1 year = a year'
         );
         assert.equal(
@@ -95373,9 +95729,10 @@
     localeModule('sr');
 
     test('parse', function (assert) {
-        var tests = 'januar jan._februar feb._mart mar._april apr._maj maj_jun jun_jul jul_avgust avg._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
-                '_'
-            ),
+        var tests =
+                'januar jan._februar feb._mart mar._april apr._maj maj_jun jun_jul jul_avgust avg._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -95488,9 +95845,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januar jan._februar feb._mart mar._april apr._maj maj_jun jun_jul jul_avgust avg._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
-                '_'
-            ),
+        var expected =
+                'januar jan._februar feb._mart mar._april apr._maj maj_jun jun_jul jul_avgust avg._septembar sep._oktobar okt._novembar nov._decembar dec.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -95502,9 +95860,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'nedelja ned. ne_ponedeljak pon. po_utorak uto. ut_sreda sre. sr_četvrtak čet. če_petak pet. pe_subota sub. su'.split(
-                '_'
-            ),
+        var expected =
+                'nedelja ned. ne_ponedeljak pon. po_utorak uto. ut_sreda sre. sr_četvrtak čet. če_petak pet. pe_subota sub. su'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -95534,7 +95893,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ s: 90 }), true),
-            '2 minute',
+            '2 minuta',
             '90 seconds = 2 minutes'
         );
         assert.equal(
@@ -95564,17 +95923,17 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ h: 21 }), true),
-            '21 sati',
+            '21 sat',
             '21 hours = 21 hours'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ h: 22 }), true),
-            'dan',
+            'jedan dan',
             '22 hours = a day'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ h: 35 }), true),
-            'dan',
+            'jedan dan',
             '35 hours = a day'
         );
         assert.equal(
@@ -95584,7 +95943,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 1 }), true),
-            'dan',
+            'jedan dan',
             '1 day = a day'
         );
         assert.equal(
@@ -95599,17 +95958,17 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 26 }), true),
-            'mesec',
+            'jedan mesec',
             '26 days = a month'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 30 }), true),
-            'mesec',
+            'jedan mesec',
             '30 days = a month'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 43 }), true),
-            'mesec',
+            'jedan mesec',
             '43 days = a month'
         );
         assert.equal(
@@ -95629,7 +95988,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ M: 1 }), true),
-            'mesec',
+            'jedan mesec',
             '1 month = a month'
         );
         assert.equal(
@@ -95639,7 +95998,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 345 }), true),
-            'godinu',
+            'jedna godina',
             '345 days = a year'
         );
         assert.equal(
@@ -95649,7 +96008,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ y: 1 }), true),
-            'godinu',
+            'jedna godina',
             '1 year = a year'
         );
         assert.equal(
@@ -96244,9 +96603,10 @@
     localeModule('ss');
 
     test('parse', function (assert) {
-        var tests = "Bhimbidvwane Bhi_Indlovana Ina_Indlov'lenkhulu Inu_Mabasa Mab_Inkhwekhweti Ink_Inhlaba Inh_Kholwane Kho_Ingci Igc_Inyoni Iny_Imphala Imp_Lweti lwe_Ingongoni Igo".split(
-                '_'
-            ),
+        var tests =
+                "Bhimbidvwane Bhi_Indlovana Ina_Indlov'lenkhulu Inu_Mabasa Mab_Inkhwekhweti Ink_Inhlaba Inh_Kholwane Kho_Ingci Igc_Inyoni Iny_Imphala Imp_Lweti lwe_Ingongoni Igo".split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -96414,9 +96774,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = "Bhimbidvwane Bhi_Indlovana Ina_Indlov'lenkhulu Inu_Mabasa Mab_Inkhwekhweti Ink_Inhlaba Inh_Kholwane Kho_Ingci Igc_Inyoni Iny_Imphala Imp_Lweti Lwe_Ingongoni Igo".split(
-                '_'
-            ),
+        var expected =
+                "Bhimbidvwane Bhi_Indlovana Ina_Indlov'lenkhulu Inu_Mabasa Mab_Inkhwekhweti Ink_Inhlaba Inh_Kholwane Kho_Ingci Igc_Inyoni Iny_Imphala Imp_Lweti Lwe_Ingongoni Igo".split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -96428,9 +96789,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Lisontfo Lis Li_Umsombuluko Umb Us_Lesibili Lsb Lb_Lesitsatfu Les Lt_Lesine Lsi Ls_Lesihlanu Lsh Lh_Umgcibelo Umg Ug'.split(
-                '_'
-            ),
+        var expected =
+                'Lisontfo Lis Li_Umsombuluko Umb Us_Lesibili Lsb Lb_Lesitsatfu Les Lt_Lesine Lsi Ls_Lesihlanu Lsh Lh_Umgcibelo Umg Ug'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -97147,9 +97509,10 @@
     localeModule('sv');
 
     test('parse', function (assert) {
-        var tests = 'januari jan_februari feb_mars mar_april apr_maj maj_juni jun_juli jul_augusti aug_september sep_oktober okt_november nov_december dec'.split(
-                '_'
-            ),
+        var tests =
+                'januari jan_februari feb_mars mar_april apr_maj maj_juni jun_juli jul_augusti aug_september sep_oktober okt_november nov_december dec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -97261,9 +97624,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'januari jan_februari feb_mars mar_april apr_maj maj_juni jun_juli jul_augusti aug_september sep_oktober okt_november nov_december dec'.split(
-                '_'
-            ),
+        var expected =
+                'januari jan_februari feb_mars mar_april apr_maj maj_juni jun_juli jul_augusti aug_september sep_oktober okt_november nov_december dec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -97275,9 +97639,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'söndag sön sö_måndag mån må_tisdag tis ti_onsdag ons on_torsdag tor to_fredag fre fr_lördag lör lö'.split(
-                '_'
-            ),
+        var expected =
+                'söndag sön sö_måndag mån må_tisdag tis ti_onsdag ons on_torsdag tor to_fredag fre fr_lördag lör lö'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -97981,9 +98346,10 @@
     localeModule('sw');
 
     test('parse', function (assert) {
-        var tests = 'Januari Jan_Februari Feb_Machi Mac_Aprili Apr_Mei Mei_Juni Jun_Julai Jul_Agosti Ago_Septemba Sep_Oktoba Okt_Novemba Nov_Desemba Des'.split(
-                '_'
-            ),
+        var tests =
+                'Januari Jan_Februari Feb_Machi Mac_Aprili Apr_Mei Mei_Juni Jun_Julai Jul_Agosti Ago_Septemba Sep_Oktoba Okt_Novemba Nov_Desemba Des'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -98095,9 +98461,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Januari Jan_Februari Feb_Machi Mac_Aprili Apr_Mei Mei_Juni Jun_Julai Jul_Agosti Ago_Septemba Sep_Oktoba Okt_Novemba Nov_Desemba Des'.split(
-                '_'
-            ),
+        var expected =
+                'Januari Jan_Februari Feb_Machi Mac_Aprili Apr_Mei Mei_Juni Jun_Julai Jul_Agosti Ago_Septemba Sep_Oktoba Okt_Novemba Nov_Desemba Des'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -98109,9 +98476,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Jumapili Jpl J2_Jumatatu Jtat J3_Jumanne Jnne J4_Jumatano Jtan J5_Alhamisi Alh Al_Ijumaa Ijm Ij_Jumamosi Jmos J1'.split(
-                '_'
-            ),
+        var expected =
+                'Jumapili Jpl J2_Jumatatu Jtat J3_Jumanne Jnne J4_Jumatano Jtan J5_Alhamisi Alh Al_Ijumaa Ijm Ij_Jumamosi Jmos J1'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -98823,9 +99191,10 @@
     localeModule('ta');
 
     test('parse', function (assert) {
-        var tests = 'ஜனவரி ஜனவரி_பிப்ரவரி பிப்ரவரி_மார்ச் மார்ச்_ஏப்ரல் ஏப்ரல்_மே மே_ஜூன் ஜூன்_ஜூலை ஜூலை_ஆகஸ்ட் ஆகஸ்ட்_செப்டெம்பர் செப்டெம்பர்_அக்டோபர் அக்டோபர்_நவம்பர் நவம்பர்_டிசம்பர் டிசம்பர்'.split(
-                '_'
-            ),
+        var tests =
+                'ஜனவரி ஜனவரி_பிப்ரவரி பிப்ரவரி_மார்ச் மார்ச்_ஏப்ரல் ஏப்ரல்_மே மே_ஜூன் ஜூன்_ஜூலை ஜூலை_ஆகஸ்ட் ஆகஸ்ட்_செப்டெம்பர் செப்டெம்பர்_அக்டோபர் அக்டோபர்_நவம்பர் நவம்பர்_டிசம்பர் டிசம்பர்'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -98937,9 +99306,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ஜனவரி ஜனவரி_பிப்ரவரி பிப்ரவரி_மார்ச் மார்ச்_ஏப்ரல் ஏப்ரல்_மே மே_ஜூன் ஜூன்_ஜூலை ஜூலை_ஆகஸ்ட் ஆகஸ்ட்_செப்டெம்பர் செப்டெம்பர்_அக்டோபர் அக்டோபர்_நவம்பர் நவம்பர்_டிசம்பர் டிசம்பர்'.split(
-                '_'
-            ),
+        var expected =
+                'ஜனவரி ஜனவரி_பிப்ரவரி பிப்ரவரி_மார்ச் மார்ச்_ஏப்ரல் ஏப்ரல்_மே மே_ஜூன் ஜூன்_ஜூலை ஜூலை_ஆகஸ்ட் ஆகஸ்ட்_செப்டெம்பர் செப்டெம்பர்_அக்டோபர் அக்டோபர்_நவம்பர் நவம்பர்_டிசம்பர் டிசம்பர்'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -98951,9 +99321,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'ஞாயிற்றுக்கிழமை ஞாயிறு ஞா_திங்கட்கிழமை திங்கள் தி_செவ்வாய்கிழமை செவ்வாய் செ_புதன்கிழமை புதன் பு_வியாழக்கிழமை வியாழன் வி_வெள்ளிக்கிழமை வெள்ளி வெ_சனிக்கிழமை சனி ச'.split(
-                '_'
-            ),
+        var expected =
+                'ஞாயிற்றுக்கிழமை ஞாயிறு ஞா_திங்கட்கிழமை திங்கள் தி_செவ்வாய்கிழமை செவ்வாய் செ_புதன்கிழமை புதன் பு_வியாழக்கிழமை வியாழன் வி_வெள்ளிக்கிழமை வெள்ளி வெ_சனிக்கிழமை சனி ச'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -99668,9 +100039,10 @@
     localeModule('te');
 
     test('parse', function (assert) {
-        var tests = 'జనవరి జన._ఫిబ్రవరి ఫిబ్ర._మార్చి మార్చి_ఏప్రిల్ ఏప్రి._మే మే_జూన్ జూన్_జులై జులై_ఆగస్టు ఆగ._సెప్టెంబర్ సెప్._అక్టోబర్ అక్టో._నవంబర్ నవ._డిసెంబర్ డిసె.'.split(
-                '_'
-            ),
+        var tests =
+                'జనవరి జన._ఫిబ్రవరి ఫిబ్ర._మార్చి మార్చి_ఏప్రిల్ ఏప్రి._మే మే_జూన్ జూన్_జులై జులై_ఆగస్టు ఆగ._సెప్టెంబర్ సెప్._అక్టోబర్ అక్టో._నవంబర్ నవ._డిసెంబర్ డిసె.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -99781,9 +100153,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'జనవరి జన._ఫిబ్రవరి ఫిబ్ర._మార్చి మార్చి_ఏప్రిల్ ఏప్రి._మే మే_జూన్ జూన్_జులై జులై_ఆగస్టు ఆగ._సెప్టెంబర్ సెప్._అక్టోబర్ అక్టో._నవంబర్ నవ._డిసెంబర్ డిసె.'.split(
-                '_'
-            ),
+        var expected =
+                'జనవరి జన._ఫిబ్రవరి ఫిబ్ర._మార్చి మార్చి_ఏప్రిల్ ఏప్రి._మే మే_జూన్ జూన్_జులై జులై_ఆగస్టు ఆగ._సెప్టెంబర్ సెప్._అక్టోబర్ అక్టో._నవంబర్ నవ._డిసెంబర్ డిసె.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -99795,9 +100168,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'ఆదివారం ఆది ఆ_సోమవారం సోమ సో_మంగళవారం మంగళ మం_బుధవారం బుధ బు_గురువారం గురు గు_శుక్రవారం శుక్ర శు_శనివారం శని శ'.split(
-                '_'
-            ),
+        var expected =
+                'ఆదివారం ఆది ఆ_సోమవారం సోమ సో_మంగళవారం మంగళ మం_బుధవారం బుధ బు_గురువారం గురు గు_శుక్రవారం శుక్ర శు_శనివారం శని శ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -100558,9 +100932,10 @@
     localeModule('tet');
 
     test('parse', function (assert) {
-        var tests = 'Janeiru Jan_Fevereiru Fev_Marsu Mar_Abril Abr_Maiu Mai_Juñu Jun_Jullu Jul_Agustu Ago_Setembru Set_Outubru Out_Novembru Nov_Dezembru Dez'.split(
-                '_'
-            ),
+        var tests =
+                'Janeiru Jan_Fevereiru Fev_Marsu Mar_Abril Abr_Maiu Mai_Juñu Jun_Jullu Jul_Agustu Ago_Setembru Set_Outubru Out_Novembru Nov_Dezembru Dez'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -100672,9 +101047,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Janeiru Jan_Fevereiru Fev_Marsu Mar_Abril Abr_Maiu Mai_Juñu Jun_Jullu Jul_Agustu Ago_Setembru Set_Outubru Out_Novembru Nov_Dezembru Dez'.split(
-                '_'
-            ),
+        var expected =
+                'Janeiru Jan_Fevereiru Fev_Marsu Mar_Abril Abr_Maiu Mai_Juñu Jun_Jullu Jul_Agustu Ago_Setembru Set_Outubru Out_Novembru Nov_Dezembru Dez'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -100686,9 +101062,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Domingu Dom Do_Segunda Seg Seg_Tersa Ters Te_Kuarta Kua Ku_Kinta Kint Ki_Sesta Sest Ses_Sabadu Sab Sa'.split(
-                '_'
-            ),
+        var expected =
+                'Domingu Dom Do_Segunda Seg Seg_Tersa Ters Te_Kuarta Kua Ku_Kinta Kint Ki_Sesta Sest Ses_Sabadu Sab Sa'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -101397,9 +101774,10 @@
     localeModule('tg');
 
     test('parse', function (assert) {
-        var tests = 'январ янв_феврал фев_март мар_апрел апр_май май_июн июн_июл июл_август авг_сентябр сен_октябр окт_ноябр ноя_декабр дек'.split(
-                '_'
-            ),
+        var tests =
+                'январ янв_феврал фев_март мар_апрел апр_май май_июн июн_июл июл_август авг_сентябр сен_октябр окт_ноябр ноя_декабр дек'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -101527,9 +101905,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'январ янв_феврал фев_март мар_апрел апр_май май_июн июн_июл июл_август авг_сентябр сен_октябр окт_ноябр ноя_декабр дек'.split(
-                '_'
-            ),
+        var expected =
+                'январ янв_феврал фев_март мар_апрел апр_май май_июн июн_июл июл_август авг_сентябр сен_октябр окт_ноябр ноя_декабр дек'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -101541,9 +101920,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'якшанбе яшб яш_душанбе дшб дш_сешанбе сшб сш_чоршанбе чшб чш_панҷшанбе пшб пш_ҷумъа ҷум ҷм_шанбе шнб шб'.split(
-                '_'
-            ),
+        var expected =
+                'якшанбе яшб яш_душанбе дшб дш_сешанбе сшб сш_чоршанбе чшб чш_панҷшанбе пшб пш_ҷумъа ҷум ҷм_шанбе шнб шб'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -102252,9 +102632,10 @@
     localeModule('th');
 
     test('parse', function (assert) {
-        var tests = 'มกราคม ม.ค._กุมภาพันธ์ ก.พ._มีนาคม มี.ค._เมษายน เม.ย._พฤษภาคม พ.ค._มิถุนายน มิ.ย._กรกฎาคม ก.ค._สิงหาคม ส.ค._กันยายน ก.ย._ตุลาคม ต.ค._พฤศจิกายน พ.ย._ธันวาคม ธ.ค.'.split(
-                '_'
-            ),
+        var tests =
+                'มกราคม ม.ค._กุมภาพันธ์ ก.พ._มีนาคม มี.ค._เมษายน เม.ย._พฤษภาคม พ.ค._มิถุนายน มิ.ย._กรกฎาคม ก.ค._สิงหาคม ส.ค._กันยายน ก.ย._ตุลาคม ต.ค._พฤศจิกายน พ.ย._ธันวาคม ธ.ค.'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -102329,9 +102710,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'มกราคม ม.ค._กุมภาพันธ์ ก.พ._มีนาคม มี.ค._เมษายน เม.ย._พฤษภาคม พ.ค._มิถุนายน มิ.ย._กรกฎาคม ก.ค._สิงหาคม ส.ค._กันยายน ก.ย._ตุลาคม ต.ค._พฤศจิกายน พ.ย._ธันวาคม ธ.ค.'.split(
-                '_'
-            ),
+        var expected =
+                'มกราคม ม.ค._กุมภาพันธ์ ก.พ._มีนาคม มี.ค._เมษายน เม.ย._พฤษภาคม พ.ค._มิถุนายน มิ.ย._กรกฎาคม ก.ค._สิงหาคม ส.ค._กันยายน ก.ย._ตุลาคม ต.ค._พฤศจิกายน พ.ย._ธันวาคม ธ.ค.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -102343,9 +102725,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'อาทิตย์ อาทิตย์ อา._จันทร์ จันทร์ จ._อังคาร อังคาร อ._พุธ พุธ พ._พฤหัสบดี พฤหัส พฤ._ศุกร์ ศุกร์ ศ._เสาร์ เสาร์ ส.'.split(
-                '_'
-            ),
+        var expected =
+                'อาทิตย์ อาทิตย์ อา._จันทร์ จันทร์ จ._อังคาร อังคาร อ._พุธ พุธ พ._พฤหัสบดี พฤหัส พฤ._ศุกร์ ศุกร์ ศ._เสาร์ เสาร์ ส.'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -103053,9 +103436,10 @@
     localeModule('tk');
 
     test('parse', function (assert) {
-        var tests = 'Ýanwar Ýan_Fewral Few_Mart Mar_Aprel Apr_Maý Maý_Iýun Iýn_Iýul Iýl_Awgust Awg_Sentýabr Sen_Oktýabr Okt_Noýabr Noý_Dekabr Dek'.split(
-                '_'
-            ),
+        var tests =
+                'Ýanwar Ýan_Fewral Few_Mart Mar_Aprel Apr_Maý Maý_Iýun Iýn_Iýul Iýl_Awgust Awg_Sentýabr Sen_Oktýabr Okt_Noýabr Noý_Dekabr Dek'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -103167,9 +103551,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Ýanwar Ýan_Fewral Few_Mart Mar_Aprel Apr_Maý Maý_Iýun Iýn_Iýul Iýl_Awgust Awg_Sentýabr Sen_Oktýabr Okt_Noýabr Noý_Dekabr Dek'.split(
-                '_'
-            ),
+        var expected =
+                'Ýanwar Ýan_Fewral Few_Mart Mar_Aprel Apr_Maý Maý_Iýun Iýn_Iýul Iýl_Awgust Awg_Sentýabr Sen_Oktýabr Okt_Noýabr Noý_Dekabr Dek'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -103181,9 +103566,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Ýekşenbe Ýek Ýk_Duşenbe Duş Dş_Sişenbe Siş Sş_Çarşenbe Çar Çr_Penşenbe Pen Pn_Anna Ann An_Şenbe Şen Şn'.split(
-                '_'
-            ),
+        var expected =
+                'Ýekşenbe Ýek Ýk_Duşenbe Duş Dş_Sişenbe Siş Sş_Çarşenbe Çar Çr_Penşenbe Pen Pn_Anna Ann An_Şenbe Şen Şn'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -103891,9 +104277,10 @@
     localeModule('tl-ph');
 
     test('parse', function (assert) {
-        var tests = 'Enero Ene_Pebrero Peb_Marso Mar_Abril Abr_Mayo May_Hunyo Hun_Hulyo Hul_Agosto Ago_Setyembre Set_Oktubre Okt_Nobyembre Nob_Disyembre Dis'.split(
-                '_'
-            ),
+        var tests =
+                'Enero Ene_Pebrero Peb_Marso Mar_Abril Abr_Mayo May_Hunyo Hun_Hulyo Hul_Agosto Ago_Setyembre Set_Oktubre Okt_Nobyembre Nob_Disyembre Dis'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -104006,9 +104393,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Enero Ene_Pebrero Peb_Marso Mar_Abril Abr_Mayo May_Hunyo Hun_Hulyo Hul_Agosto Ago_Setyembre Set_Oktubre Okt_Nobyembre Nob_Disyembre Dis'.split(
-                '_'
-            ),
+        var expected =
+                'Enero Ene_Pebrero Peb_Marso Mar_Abril Abr_Mayo May_Hunyo Hun_Hulyo Hul_Agosto Ago_Setyembre Set_Oktubre Okt_Nobyembre Nob_Disyembre Dis'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -104020,9 +104408,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Linggo Lin Li_Lunes Lun Lu_Martes Mar Ma_Miyerkules Miy Mi_Huwebes Huw Hu_Biyernes Biy Bi_Sabado Sab Sab'.split(
-                '_'
-            ),
+        var expected =
+                'Linggo Lin Li_Lunes Lun Lu_Martes Mar Ma_Miyerkules Miy Mi_Huwebes Huw Hu_Biyernes Biy Bi_Sabado Sab Sab'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -104732,9 +105121,10 @@
     localeModule('tlh');
 
     test('parse', function (assert) {
-        var tests = 'tera’ jar wa’.jar wa’_tera’ jar cha’.jar cha’_tera’ jar wej.jar wej_tera’ jar loS.jar loS_tera’ jar vagh.jar vagh_tera’ jar jav.jar jav_tera’ jar Soch.jar Soch_tera’ jar chorgh.jar chorgh_tera’ jar Hut.jar Hut_tera’ jar wa’maH.jar wa’maH_tera’ jar wa’maH wa’.jar wa’maH wa’_tera’ jar wa’maH cha’.jar wa’maH cha’'.split(
-                '_'
-            ),
+        var tests =
+                'tera’ jar wa’.jar wa’_tera’ jar cha’.jar cha’_tera’ jar wej.jar wej_tera’ jar loS.jar loS_tera’ jar vagh.jar vagh_tera’ jar jav.jar jav_tera’ jar Soch.jar Soch_tera’ jar chorgh.jar chorgh_tera’ jar Hut.jar Hut_tera’ jar wa’maH.jar wa’maH_tera’ jar wa’maH wa’.jar wa’maH wa’_tera’ jar wa’maH cha’.jar wa’maH cha’'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -104847,9 +105237,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'tera’ jar wa’ jar wa’_tera’ jar cha’ jar cha’_tera’ jar wej jar wej_tera’ jar loS jar loS_tera’ jar vagh jar vagh_tera’ jar jav jar jav_tera’ jar Soch jar Soch_tera’ jar chorgh jar chorgh_tera’ jar Hut jar Hut_tera’ jar wa’maH jar wa’maH_tera’ jar wa’maH wa’ jar wa’maH wa’_tera’ jar wa’maH cha’ jar wa’maH cha’'.split(
-                '_'
-            ),
+        var expected =
+                'tera’ jar wa’ jar wa’_tera’ jar cha’ jar cha’_tera’ jar wej jar wej_tera’ jar loS jar loS_tera’ jar vagh jar vagh_tera’ jar jav jar jav_tera’ jar Soch jar Soch_tera’ jar chorgh jar chorgh_tera’ jar Hut jar Hut_tera’ jar wa’maH jar wa’maH_tera’ jar wa’maH wa’ jar wa’maH wa’_tera’ jar wa’maH cha’ jar wa’maH cha’'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -104861,9 +105252,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'lojmItjaj lojmItjaj lojmItjaj_DaSjaj DaSjaj DaSjaj_povjaj povjaj povjaj_ghItlhjaj ghItlhjaj ghItlhjaj_loghjaj loghjaj loghjaj_buqjaj buqjaj buqjaj_ghInjaj ghInjaj ghInjaj'.split(
-                '_'
-            ),
+        var expected =
+                'lojmItjaj lojmItjaj lojmItjaj_DaSjaj DaSjaj DaSjaj_povjaj povjaj povjaj_ghItlhjaj ghItlhjaj ghItlhjaj_loghjaj loghjaj loghjaj_buqjaj buqjaj buqjaj_ghInjaj ghInjaj ghInjaj'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -105609,9 +106001,10 @@
     localeModule('tr');
 
     test('parse', function (assert) {
-        var tests = 'Ocak Oca_Şubat Şub_Mart Mar_Nisan Nis_Mayıs May_Haziran Haz_Temmuz Tem_Ağustos Ağu_Eylül Eyl_Ekim Eki_Kasım Kas_Aralık Ara'.split(
-                '_'
-            ),
+        var tests =
+                'Ocak Oca_Şubat Şub_Mart Mar_Nisan Nis_Mayıs May_Haziran Haz_Temmuz Tem_Ağustos Ağu_Eylül Eyl_Ekim Eki_Kasım Kas_Aralık Ara'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -105739,9 +106132,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Ocak Oca_Şubat Şub_Mart Mar_Nisan Nis_Mayıs May_Haziran Haz_Temmuz Tem_Ağustos Ağu_Eylül Eyl_Ekim Eki_Kasım Kas_Aralık Ara'.split(
-                '_'
-            ),
+        var expected =
+                'Ocak Oca_Şubat Şub_Mart Mar_Nisan Nis_Mayıs May_Haziran Haz_Temmuz Tem_Ağustos Ağu_Eylül Eyl_Ekim Eki_Kasım Kas_Aralık Ara'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -105753,9 +106147,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Pazar Paz Pz_Pazartesi Pts Pt_Salı Sal Sa_Çarşamba Çar Ça_Perşembe Per Pe_Cuma Cum Cu_Cumartesi Cts Ct'.split(
-                '_'
-            ),
+        var expected =
+                'Pazar Paz Pz_Pazartesi Pzt Pt_Salı Sal Sa_Çarşamba Çar Ça_Perşembe Per Pe_Cuma Cum Cu_Cumartesi Cmt Ct'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -106463,9 +106858,10 @@
     localeModule('tzl');
 
     test('parse', function (assert) {
-        var tests = 'Januar Jan_Fevraglh Fev_Març Mar_Avrïu Avr_Mai Mai_Gün Gün_Julia Jul_Guscht Gus_Setemvar Set_Listopäts Lis_Noemvar Noe_Zecemvar Zec'.split(
-                '_'
-            ),
+        var tests =
+                'Januar Jan_Fevraglh Fev_Març Mar_Avrïu Avr_Mai Mai_Gün Gün_Julia Jul_Guscht Gus_Setemvar Set_Listopäts Lis_Noemvar Noe_Zecemvar Zec'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -106577,9 +106973,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Januar Jan_Fevraglh Fev_Març Mar_Avrïu Avr_Mai Mai_Gün Gün_Julia Jul_Guscht Gus_Setemvar Set_Listopäts Lis_Noemvar Noe_Zecemvar Zec'.split(
-                '_'
-            ),
+        var expected =
+                'Januar Jan_Fevraglh Fev_Març Mar_Avrïu Avr_Mai Mai_Gün Gün_Julia Jul_Guscht Gus_Setemvar Set_Listopäts Lis_Noemvar Noe_Zecemvar Zec'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -106591,9 +106988,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Súladi Súl Sú_Lúneçi Lún Lú_Maitzi Mai Ma_Márcuri Már Má_Xhúadi Xhú Xh_Viénerçi Vié Vi_Sáturi Sát Sá'.split(
-                '_'
-            ),
+        var expected =
+                'Súladi Súl Sú_Lúneçi Lún Lú_Maitzi Mai Ma_Márcuri Már Má_Xhúadi Xhú Xh_Viénerçi Vié Vi_Sáturi Sát Sá'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -107309,9 +107707,10 @@
     localeModule('tzm-latn');
 
     test('parse', function (assert) {
-        var tests = 'innayr innayr_brˤayrˤ brˤayrˤ_marˤsˤ marˤsˤ_ibrir ibrir_mayyw mayyw_ywnyw ywnyw_ywlywz ywlywz_ɣwšt ɣwšt_šwtanbir šwtanbir_ktˤwbrˤ ktˤwbrˤ_nwwanbir nwwanbir_dwjnbir dwjnbir'.split(
-                '_'
-            ),
+        var tests =
+                'innayr innayr_brˤayrˤ brˤayrˤ_marˤsˤ marˤsˤ_ibrir ibrir_mayyw mayyw_ywnyw ywnyw_ywlywz ywlywz_ɣwšt ɣwšt_šwtanbir šwtanbir_ktˤwbrˤ ktˤwbrˤ_nwwanbir nwwanbir_dwjnbir dwjnbir'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -107423,9 +107822,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'innayr innayr_brˤayrˤ brˤayrˤ_marˤsˤ marˤsˤ_ibrir ibrir_mayyw mayyw_ywnyw ywnyw_ywlywz ywlywz_ɣwšt ɣwšt_šwtanbir šwtanbir_ktˤwbrˤ ktˤwbrˤ_nwwanbir nwwanbir_dwjnbir dwjnbir'.split(
-                '_'
-            ),
+        var expected =
+                'innayr innayr_brˤayrˤ brˤayrˤ_marˤsˤ marˤsˤ_ibrir ibrir_mayyw mayyw_ywnyw ywnyw_ywlywz ywlywz_ɣwšt ɣwšt_šwtanbir šwtanbir_ktˤwbrˤ ktˤwbrˤ_nwwanbir nwwanbir_dwjnbir dwjnbir'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -107437,9 +107837,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'asamas asamas asamas_aynas aynas aynas_asinas asinas asinas_akras akras akras_akwas akwas akwas_asimwas asimwas asimwas_asiḍyas asiḍyas asiḍyas'.split(
-                '_'
-            ),
+        var expected =
+                'asamas asamas asamas_aynas aynas aynas_asinas asinas asinas_akras akras akras_akwas akwas akwas_asimwas asimwas asimwas_asiḍyas asiḍyas asiḍyas'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -108151,9 +108552,10 @@
     localeModule('tzm');
 
     test('parse', function (assert) {
-        var tests = 'ⵉⵏⵏⴰⵢⵔ ⵉⵏⵏⴰⵢⵔ_ⴱⵕⴰⵢⵕ ⴱⵕⴰⵢⵕ_ⵎⴰⵕⵚ ⵎⴰⵕⵚ_ⵉⴱⵔⵉⵔ ⵉⴱⵔⵉⵔ_ⵎⴰⵢⵢⵓ ⵎⴰⵢⵢⵓ_ⵢⵓⵏⵢⵓ ⵢⵓⵏⵢⵓ_ⵢⵓⵍⵢⵓⵣ ⵢⵓⵍⵢⵓⵣ_ⵖⵓⵛⵜ ⵖⵓⵛⵜ_ⵛⵓⵜⴰⵏⴱⵉⵔ ⵛⵓⵜⴰⵏⴱⵉⵔ_ⴽⵟⵓⴱⵕ ⴽⵟⵓⴱⵕ_ⵏⵓⵡⴰⵏⴱⵉⵔ ⵏⵓⵡⴰⵏⴱⵉⵔ_ⴷⵓⵊⵏⴱⵉⵔ ⴷⵓⵊⵏⴱⵉⵔ'.split(
-                '_'
-            ),
+        var tests =
+                'ⵉⵏⵏⴰⵢⵔ ⵉⵏⵏⴰⵢⵔ_ⴱⵕⴰⵢⵕ ⴱⵕⴰⵢⵕ_ⵎⴰⵕⵚ ⵎⴰⵕⵚ_ⵉⴱⵔⵉⵔ ⵉⴱⵔⵉⵔ_ⵎⴰⵢⵢⵓ ⵎⴰⵢⵢⵓ_ⵢⵓⵏⵢⵓ ⵢⵓⵏⵢⵓ_ⵢⵓⵍⵢⵓⵣ ⵢⵓⵍⵢⵓⵣ_ⵖⵓⵛⵜ ⵖⵓⵛⵜ_ⵛⵓⵜⴰⵏⴱⵉⵔ ⵛⵓⵜⴰⵏⴱⵉⵔ_ⴽⵟⵓⴱⵕ ⴽⵟⵓⴱⵕ_ⵏⵓⵡⴰⵏⴱⵉⵔ ⵏⵓⵡⴰⵏⴱⵉⵔ_ⴷⵓⵊⵏⴱⵉⵔ ⴷⵓⵊⵏⴱⵉⵔ'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -108265,9 +108667,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'ⵉⵏⵏⴰⵢⵔ ⵉⵏⵏⴰⵢⵔ_ⴱⵕⴰⵢⵕ ⴱⵕⴰⵢⵕ_ⵎⴰⵕⵚ ⵎⴰⵕⵚ_ⵉⴱⵔⵉⵔ ⵉⴱⵔⵉⵔ_ⵎⴰⵢⵢⵓ ⵎⴰⵢⵢⵓ_ⵢⵓⵏⵢⵓ ⵢⵓⵏⵢⵓ_ⵢⵓⵍⵢⵓⵣ ⵢⵓⵍⵢⵓⵣ_ⵖⵓⵛⵜ ⵖⵓⵛⵜ_ⵛⵓⵜⴰⵏⴱⵉⵔ ⵛⵓⵜⴰⵏⴱⵉⵔ_ⴽⵟⵓⴱⵕ ⴽⵟⵓⴱⵕ_ⵏⵓⵡⴰⵏⴱⵉⵔ ⵏⵓⵡⴰⵏⴱⵉⵔ_ⴷⵓⵊⵏⴱⵉⵔ ⴷⵓⵊⵏⴱⵉⵔ'.split(
-                '_'
-            ),
+        var expected =
+                'ⵉⵏⵏⴰⵢⵔ ⵉⵏⵏⴰⵢⵔ_ⴱⵕⴰⵢⵕ ⴱⵕⴰⵢⵕ_ⵎⴰⵕⵚ ⵎⴰⵕⵚ_ⵉⴱⵔⵉⵔ ⵉⴱⵔⵉⵔ_ⵎⴰⵢⵢⵓ ⵎⴰⵢⵢⵓ_ⵢⵓⵏⵢⵓ ⵢⵓⵏⵢⵓ_ⵢⵓⵍⵢⵓⵣ ⵢⵓⵍⵢⵓⵣ_ⵖⵓⵛⵜ ⵖⵓⵛⵜ_ⵛⵓⵜⴰⵏⴱⵉⵔ ⵛⵓⵜⴰⵏⴱⵉⵔ_ⴽⵟⵓⴱⵕ ⴽⵟⵓⴱⵕ_ⵏⵓⵡⴰⵏⴱⵉⵔ ⵏⵓⵡⴰⵏⴱⵉⵔ_ⴷⵓⵊⵏⴱⵉⵔ ⴷⵓⵊⵏⴱⵉⵔ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -108279,9 +108682,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'ⴰⵙⴰⵎⴰⵙ ⴰⵙⴰⵎⴰⵙ ⴰⵙⴰⵎⴰⵙ_ⴰⵢⵏⴰⵙ ⴰⵢⵏⴰⵙ ⴰⵢⵏⴰⵙ_ⴰⵙⵉⵏⴰⵙ ⴰⵙⵉⵏⴰⵙ ⴰⵙⵉⵏⴰⵙ_ⴰⴽⵔⴰⵙ ⴰⴽⵔⴰⵙ ⴰⴽⵔⴰⵙ_ⴰⴽⵡⴰⵙ ⴰⴽⵡⴰⵙ ⴰⴽⵡⴰⵙ_ⴰⵙⵉⵎⵡⴰⵙ ⴰⵙⵉⵎⵡⴰⵙ ⴰⵙⵉⵎⵡⴰⵙ_ⴰⵙⵉⴹⵢⴰⵙ ⴰⵙⵉⴹⵢⴰⵙ ⴰⵙⵉⴹⵢⴰⵙ'.split(
-                '_'
-            ),
+        var expected =
+                'ⴰⵙⴰⵎⴰⵙ ⴰⵙⴰⵎⴰⵙ ⴰⵙⴰⵎⴰⵙ_ⴰⵢⵏⴰⵙ ⴰⵢⵏⴰⵙ ⴰⵢⵏⴰⵙ_ⴰⵙⵉⵏⴰⵙ ⴰⵙⵉⵏⴰⵙ ⴰⵙⵉⵏⴰⵙ_ⴰⴽⵔⴰⵙ ⴰⴽⵔⴰⵙ ⴰⴽⵔⴰⵙ_ⴰⴽⵡⴰⵙ ⴰⴽⵡⴰⵙ ⴰⴽⵡⴰⵙ_ⴰⵙⵉⵎⵡⴰⵙ ⴰⵙⵉⵎⵡⴰⵙ ⴰⵙⵉⵎⵡⴰⵙ_ⴰⵙⵉⴹⵢⴰⵙ ⴰⵙⵉⴹⵢⴰⵙ ⴰⵙⵉⴹⵢⴰⵙ'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -108993,9 +109397,10 @@
     localeModule('ug-cn');
 
     test('parse', function (assert) {
-        var tests = 'يانۋار يانۋار_فېۋرال فېۋرال_مارت مارت_ئاپرېل ئاپرېل_ماي ماي_ئىيۇن ئىيۇن_ئىيۇل ئىيۇل_ئاۋغۇست ئاۋغۇست_سېنتەبىر سېنتەبىر_ئۆكتەبىر ئۆكتەبىر_نويابىر نويابىر_دېكابىر دېكابىر'.split(
-                '_'
-            ),
+        var tests =
+                'يانۋار يانۋار_فېۋرال فېۋرال_مارت مارت_ئاپرېل ئاپرېل_ماي ماي_ئىيۇن ئىيۇن_ئىيۇل ئىيۇل_ئاۋغۇست ئاۋغۇست_سېنتەبىر سېنتەبىر_ئۆكتەبىر ئۆكتەبىر_نويابىر نويابىر_دېكابىر دېكابىر'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -109067,9 +109472,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'يانۋار يانۋار_فېۋرال فېۋرال_مارت مارت_ئاپرېل ئاپرېل_ماي ماي_ئىيۇن ئىيۇن_ئىيۇل ئىيۇل_ئاۋغۇست ئاۋغۇست_سېنتەبىر سېنتەبىر_ئۆكتەبىر ئۆكتەبىر_نويابىر نويابىر_دېكابىر دېكابىر'.split(
-                '_'
-            ),
+        var expected =
+                'يانۋار يانۋار_فېۋرال فېۋرال_مارت مارت_ئاپرېل ئاپرېل_ماي ماي_ئىيۇن ئىيۇن_ئىيۇل ئىيۇل_ئاۋغۇست ئاۋغۇست_سېنتەبىر سېنتەبىر_ئۆكتەبىر ئۆكتەبىر_نويابىر نويابىر_دېكابىر دېكابىر'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -109081,9 +109487,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'يەكشەنبە يە يە_دۈشەنبە دۈ دۈ_سەيشەنبە سە سە_چارشەنبە چا چا_پەيشەنبە پە پە_جۈمە جۈ جۈ_شەنبە شە شە'.split(
-                '_'
-            ),
+        var expected =
+                'يەكشەنبە يە يە_دۈشەنبە دۈ دۈ_سەيشەنبە سە سە_چارشەنبە چا چا_پەيشەنبە پە پە_جۈمە جۈ جۈ_شەنبە شە شە'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -109813,9 +110220,10 @@
     localeModule('uk');
 
     test('parse', function (assert) {
-        var tests = 'січень січ_лютий лют_березень бер_квітень квіт_травень трав_червень черв_липень лип_серпень серп_вересень вер_жовтень жовт_листопад лист_грудень груд'.split(
-                '_'
-            ),
+        var tests =
+                'січень січ_лютий лют_березень бер_квітень квіт_травень трав_червень черв_липень лип_серпень серп_вересень вер_жовтень жовт_листопад лист_грудень груд'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -109950,9 +110358,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'січень січ_лютий лют_березень бер_квітень квіт_травень трав_червень черв_липень лип_серпень серп_вересень вер_жовтень жовт_листопад лист_грудень груд'.split(
-                '_'
-            ),
+        var expected =
+                'січень січ_лютий лют_березень бер_квітень квіт_травень трав_червень черв_липень лип_серпень серп_вересень вер_жовтень жовт_листопад лист_грудень груд'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -109965,12 +110374,14 @@
 
     test('format month case', function (assert) {
         var months = {
-                nominative: 'січень_лютий_березень_квітень_травень_червень_липень_серпень_вересень_жовтень_листопад_грудень'.split(
-                    '_'
-                ),
-                accusative: 'січня_лютого_березня_квітня_травня_червня_липня_серпня_вересня_жовтня_листопада_грудня'.split(
-                    '_'
-                ),
+                nominative:
+                    'січень_лютий_березень_квітень_травень_червень_липень_серпень_вересень_жовтень_листопад_грудень'.split(
+                        '_'
+                    ),
+                accusative:
+                    'січня_лютого_березня_квітня_травня_червня_липня_серпня_вересня_жовтня_листопада_грудня'.split(
+                        '_'
+                    ),
             },
             i;
         for (i = 0; i < 12; i++) {
@@ -109988,9 +110399,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'неділя нд нд_понеділок пн пн_вівторок вт вт_середа ср ср_четвер чт чт_п’ятниця пт пт_субота сб сб'.split(
-                '_'
-            ),
+        var expected =
+                'неділя нд нд_понеділок пн пн_вівторок вт вт_середа ср ср_четвер чт чт_п’ятниця пт пт_субота сб сб'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -111559,9 +111971,10 @@
     localeModule('uz-latn');
 
     test('parse', function (assert) {
-        var tests = 'Yanvar Yan_Fevral Fev_Mart Mar_Aprel Apr_May May_Iyun Iyun_Iyul Iyul_Avgust Avg_Sentabr Sen_Oktabr Okt_Noyabr Noy_Dekabr Dek'.split(
-                '_'
-            ),
+        var tests =
+                'Yanvar Yan_Fevral Fev_Mart Mar_Aprel Apr_May May_Iyun Iyun_Iyul Iyul_Avgust Avg_Sentabr Sen_Oktabr Okt_Noyabr Noy_Dekabr Dek'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -111673,9 +112086,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Yanvar Yan_Fevral Fev_Mart Mar_Aprel Apr_May May_Iyun Iyun_Iyul Iyul_Avgust Avg_Sentabr Sen_Oktabr Okt_Noyabr Noy_Dekabr Dek'.split(
-                '_'
-            ),
+        var expected =
+                'Yanvar Yan_Fevral Fev_Mart Mar_Aprel Apr_May May_Iyun Iyun_Iyul Iyul_Avgust Avg_Sentabr Sen_Oktabr Okt_Noyabr Noy_Dekabr Dek'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -111687,9 +112101,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Yakshanba Yak Ya_Dushanba Dush Du_Seshanba Sesh Se_Chorshanba Chor Cho_Payshanba Pay Pa_Juma Jum Ju_Shanba Shan Sha'.split(
-                '_'
-            ),
+        var expected =
+                'Yakshanba Yak Ya_Dushanba Dush Du_Seshanba Sesh Se_Chorshanba Chor Cho_Payshanba Pay Pa_Juma Jum Ju_Shanba Shan Sha'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -112402,9 +112817,10 @@
     localeModule('uz');
 
     test('parse', function (assert) {
-        var tests = 'январ янв_феврал фев_март мар_апрел апр_май май_июн июн_июл июл_август авг_сентябр сен_октябр окт_ноябр ноя_декабр дек'.split(
-                '_'
-            ),
+        var tests =
+                'январ янв_феврал фев_март мар_апрел апр_май май_июн июн_июл июл_август авг_сентябр сен_октябр окт_ноябр ноя_декабр дек'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -112513,9 +112929,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'январ янв_феврал фев_март мар_апрел апр_май май_июн июн_июл июл_август авг_сентябр сен_октябр окт_ноябр ноя_декабр дек'.split(
-                '_'
-            ),
+        var expected =
+                'январ янв_феврал фев_март мар_апрел апр_май май_июн июн_июл июл_август авг_сентябр сен_октябр окт_ноябр ноя_декабр дек'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -112527,9 +112944,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Якшанба Якш Як_Душанба Душ Ду_Сешанба Сеш Се_Чоршанба Чор Чо_Пайшанба Пай Па_Жума Жум Жу_Шанба Шан Ша'.split(
-                '_'
-            ),
+        var expected =
+                'Якшанба Якш Як_Душанба Душ Ду_Сешанба Сеш Се_Чоршанба Чор Чо_Пайшанба Пай Па_Жума Жум Жу_Шанба Шан Ша'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -113243,9 +113661,10 @@
 
     test('parse', function (assert) {
         var i,
-            tests = 'tháng 1,Thg 01_tháng 2,Thg 02_tháng 3,Thg 03_tháng 4,Thg 04_tháng 5,Thg 05_tháng 6,Thg 06_tháng 7,Thg 07_tháng 8,Thg 08_tháng 9,Thg 09_tháng 10,Thg 10_tháng 11,Thg 11_tháng 12,Thg 12'.split(
-                '_'
-            );
+            tests =
+                'tháng 1,Thg 01_tháng 2,Thg 02_tháng 3,Thg 03_tháng 4,Thg 04_tháng 5,Thg 05_tháng 6,Thg 06_tháng 7,Thg 07_tháng 8,Thg 08_tháng 9,Thg 09_tháng 10,Thg 10_tháng 11,Thg 11_tháng 12,Thg 12'.split(
+                    '_'
+                );
 
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -113359,9 +113778,10 @@
 
     test('format month', function (assert) {
         var i,
-            expected = 'tháng 1,Thg 01_tháng 2,Thg 02_tháng 3,Thg 03_tháng 4,Thg 04_tháng 5,Thg 05_tháng 6,Thg 06_tháng 7,Thg 07_tháng 8,Thg 08_tháng 9,Thg 09_tháng 10,Thg 10_tháng 11,Thg 11_tháng 12,Thg 12'.split(
-                '_'
-            );
+            expected =
+                'tháng 1,Thg 01_tháng 2,Thg 02_tháng 3,Thg 03_tháng 4,Thg 04_tháng 5,Thg 05_tháng 6,Thg 06_tháng 7,Thg 07_tháng 8,Thg 08_tháng 9,Thg 09_tháng 10,Thg 10_tháng 11,Thg 11_tháng 12,Thg 12'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -113374,9 +113794,10 @@
 
     test('format week', function (assert) {
         var i,
-            expected = 'chủ nhật CN CN_thứ hai T2 T2_thứ ba T3 T3_thứ tư T4 T4_thứ năm T5 T5_thứ sáu T6 T6_thứ bảy T7 T7'.split(
-                '_'
-            );
+            expected =
+                'chủ nhật CN CN_thứ hai T2 T2_thứ ba T3 T3_thứ tư T4 T4_thứ năm T5 T5_thứ sáu T6 T6_thứ bảy T7 T7'.split(
+                    '_'
+                );
 
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -114087,9 +114508,10 @@
     localeModule('x-pseudo');
 
     test('parse', function (assert) {
-        var tests = 'J~áñúá~rý J~áñ_F~ébrú~árý ~Féb_~Márc~h ~Már_Áp~ríl ~Ápr_~Máý ~Máý_~Júñé~ ~Júñ_Júl~ý ~Júl_Áú~gúst~ ~Áúg_Sép~témb~ér ~Sép_Ó~ctób~ér ~Óct_Ñ~óvém~bér ~Ñóv_~Décé~mbér ~Déc'.split(
-                '_'
-            ),
+        var tests =
+                'J~áñúá~rý J~áñ_F~ébrú~árý ~Féb_~Márc~h ~Már_Áp~ríl ~Ápr_~Máý ~Máý_~Júñé~ ~Júñ_Júl~ý ~Júl_Áú~gúst~ ~Áúg_Sép~témb~ér ~Sép_Ó~ctób~ér ~Óct_Ñ~óvém~bér ~Ñóv_~Décé~mbér ~Déc'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -114201,9 +114623,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'J~áñúá~rý J~áñ_F~ébrú~árý ~Féb_~Márc~h ~Már_Áp~ríl ~Ápr_~Máý ~Máý_~Júñé~ ~Júñ_Júl~ý ~Júl_Áú~gúst~ ~Áúg_Sép~témb~ér ~Sép_Ó~ctób~ér ~Óct_Ñ~óvém~bér ~Ñóv_~Décé~mbér ~Déc'.split(
-                '_'
-            ),
+        var expected =
+                'J~áñúá~rý J~áñ_F~ébrú~árý ~Féb_~Márc~h ~Már_Áp~ríl ~Ápr_~Máý ~Máý_~Júñé~ ~Júñ_Júl~ý ~Júl_Áú~gúst~ ~Áúg_Sép~témb~ér ~Sép_Ó~ctób~ér ~Óct_Ñ~óvém~bér ~Ñóv_~Décé~mbér ~Déc'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -114215,9 +114638,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'S~úñdá~ý S~úñ S~ú_Mó~ñdáý~ ~Móñ Mó~_Túé~sdáý~ ~Túé Tú_Wéd~ñésd~áý ~Wéd ~Wé_T~húrs~dáý ~Thú T~h_~Fríd~áý ~Frí Fr~_S~átúr~dáý ~Sát Sá'.split(
-                '_'
-            ),
+        var expected =
+                'S~úñdá~ý S~úñ S~ú_Mó~ñdáý~ ~Móñ Mó~_Túé~sdáý~ ~Túé Tú_Wéd~ñésd~áý ~Wéd ~Wé_T~húrs~dáý ~Thú T~h_~Fríd~áý ~Frí Fr~_S~átúr~dáý ~Sát Sá'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -114395,36 +114819,36 @@
     });
 
     test('calendar day', function (assert) {
-        var a = moment().hours(2).minutes(0).seconds(0);
+        var a = moment().hours(12).minutes(0).seconds(0);
 
         assert.equal(
             moment(a).calendar(),
-            'T~ódá~ý át 02:00',
+            'T~ódá~ý át 12:00',
             'today at the same time'
         );
         assert.equal(
             moment(a).add({ m: 25 }).calendar(),
-            'T~ódá~ý át 02:25',
+            'T~ódá~ý át 12:25',
             'Now plus 25 min'
         );
         assert.equal(
             moment(a).add({ h: 1 }).calendar(),
-            'T~ódá~ý át 03:00',
+            'T~ódá~ý át 13:00',
             'Now plus 1 hour'
         );
         assert.equal(
             moment(a).add({ d: 1 }).calendar(),
-            'T~ómó~rró~w át 02:00',
+            'T~ómó~rró~w át 12:00',
             'tomorrow at the same time'
         );
         assert.equal(
             moment(a).subtract({ h: 1 }).calendar(),
-            'T~ódá~ý át 01:00',
+            'T~ódá~ý át 11:00',
             'Now minus 1 hour'
         );
         assert.equal(
             moment(a).subtract({ d: 1 }).calendar(),
-            'Ý~ést~érdá~ý át 02:00',
+            'Ý~ést~érdá~ý át 12:00',
             'yesterday at the same time'
         );
     });
@@ -114926,9 +115350,10 @@
     localeModule('yo');
 
     test('parse', function (assert) {
-        var tests = 'Sẹ́rẹ́ Sẹ́r_Èrèlè Èrl_Ẹrẹ̀nà Ẹrn_Ìgbé Ìgb_Èbibi Èbi_Òkùdu Òkù_Agẹmo Agẹ_Ògún Ògú_Owewe Owe_Ọ̀wàrà Ọ̀wà_Bélú Bél_Ọ̀pẹ̀̀ Ọ̀pẹ̀̀'.split(
-                '_'
-            ),
+        var tests =
+                'Sẹ́rẹ́ Sẹ́r_Èrèlè Èrl_Ẹrẹ̀nà Ẹrn_Ìgbé Ìgb_Èbibi Èbi_Òkùdu Òkù_Agẹmo Agẹ_Ògún Ògú_Owewe Owe_Ọ̀wàrà Ọ̀wà_Bélú Bél_Ọ̀pẹ̀̀ Ọ̀pẹ̀̀'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -115040,9 +115465,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = 'Sẹ́rẹ́ Sẹ́r_Èrèlè Èrl_Ẹrẹ̀nà Ẹrn_Ìgbé Ìgb_Èbibi Èbi_Òkùdu Òkù_Agẹmo Agẹ_Ògún Ògú_Owewe Owe_Ọ̀wàrà Ọ̀wà_Bélú Bél_Ọ̀pẹ̀̀ Ọ̀pẹ̀̀'.split(
-                '_'
-            ),
+        var expected =
+                'Sẹ́rẹ́ Sẹ́r_Èrèlè Èrl_Ẹrẹ̀nà Ẹrn_Ìgbé Ìgb_Èbibi Èbi_Òkùdu Òkù_Agẹmo Agẹ_Ògún Ògú_Owewe Owe_Ọ̀wàrà Ọ̀wà_Bélú Bél_Ọ̀pẹ̀̀ Ọ̀pẹ̀̀'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -115054,9 +115480,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = 'Àìkú Àìk Àì_Ajé Ajé Aj_Ìsẹ́gun Ìsẹ́ Ìs_Ọjọ́rú Ọjr Ọr_Ọjọ́bọ Ọjb Ọb_Ẹtì Ẹtì Ẹt_Àbámẹ́ta Àbá Àb'.split(
-                '_'
-            ),
+        var expected =
+                'Àìkú Àìk Àì_Ajé Ajé Aj_Ìsẹ́gun Ìsẹ́ Ìs_Ọjọ́rú Ọjr Ọr_Ọjọ́bọ Ọjb Ọb_Ẹtì Ẹtì Ẹt_Àbámẹ́ta Àbá Àb'.split(
+                    '_'
+                ),
             i;
         for (i = 0; i < expected.length; i++) {
             assert.equal(
@@ -115766,9 +116193,10 @@
     localeModule('zh-cn');
 
     test('parse', function (assert) {
-        var tests = '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
-                '_'
-            ),
+        var tests =
+                '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
+                    '_'
+                ),
             i;
 
         function equalTest(input, mmm, i) {
@@ -115845,9 +116273,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
-                '_'
-            ),
+        var expected =
+                '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -115860,9 +116289,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = '星期日 周日 日_星期一 周一 一_星期二 周二 二_星期三 周三 三_星期四 周四 四_星期五 周五 五_星期六 周六 六'.split(
-                '_'
-            ),
+        var expected =
+                '星期日 周日 日_星期一 周一 一_星期二 周二 二_星期三 周三 三_星期四 周四 四_星期五 周五 五_星期六 周六 六'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -116618,9 +117048,10 @@
     localeModule('zh-hk');
 
     test('parse', function (assert) {
-        var tests = '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
-                '_'
-            ),
+        var tests =
+                '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -116696,9 +117127,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
-                '_'
-            ),
+        var expected =
+                '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -116711,9 +117143,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = '星期日 週日 日_星期一 週一 一_星期二 週二 二_星期三 週三 三_星期四 週四 四_星期五 週五 五_星期六 週六 六'.split(
-                '_'
-            ),
+        var expected =
+                '星期日 週日 日_星期一 週一 一_星期二 週二 二_星期三 週三 三_星期四 週四 四_星期五 週五 五_星期六 週六 六'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -117454,9 +117887,10 @@
     localeModule('zh-mo');
 
     test('parse', function (assert) {
-        var tests = '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
-                '_'
-            ),
+        var tests =
+                '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -117516,9 +117950,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
-                '_'
-            ),
+        var expected =
+                '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -117531,9 +117966,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = '星期日 週日 日_星期一 週一 一_星期二 週二 二_星期三 週三 三_星期四 週四 四_星期五 週五 五_星期六 週六 六'.split(
-                '_'
-            ),
+        var expected =
+                '星期日 週日 日_星期一 週一 一_星期二 週二 二_星期三 週三 三_星期四 週四 四_星期五 週五 五_星期六 週六 六'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -118274,9 +118710,10 @@
     localeModule('zh-tw');
 
     test('parse', function (assert) {
-        var tests = '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
-                '_'
-            ),
+        var tests =
+                '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
+                    '_'
+                ),
             i;
         function equalTest(input, mmm, i) {
             assert.equal(
@@ -118352,9 +118789,10 @@
     });
 
     test('format month', function (assert) {
-        var expected = '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
-                '_'
-            ),
+        var expected =
+                '一月 1月_二月 2月_三月 3月_四月 4月_五月 5月_六月 6月_七月 7月_八月 8月_九月 9月_十月 10月_十一月 11月_十二月 12月'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -118367,9 +118805,10 @@
     });
 
     test('format week', function (assert) {
-        var expected = '星期日 週日 日_星期一 週一 一_星期二 週二 二_星期三 週三 三_星期四 週四 四_星期五 週五 五_星期六 週六 六'.split(
-                '_'
-            ),
+        var expected =
+                '星期日 週日 日_星期一 週一 一_星期二 週二 二_星期三 週三 三_星期四 週四 四_星期五 週五 五_星期六 週六 六'.split(
+                    '_'
+                ),
             i;
 
         for (i = 0; i < expected.length; i++) {
@@ -120920,15 +121359,8 @@
             'Tue, 01 Nov 2016 01:23:45 +0000': [2016, 10, 1, 1, 23, 45, 0],
             'Tue, 01 Nov 16 04:23:45 Z': [2016, 10, 1, 4, 23, 45, 0],
             '01 Nov 2016 05:23:45 z': [2016, 10, 1, 5, 23, 45, 0],
-            '(Init Comment) Tue,\n 1 Nov              2016 (Split\n Comment)  07:23:45 +0000 (GMT)': [
-                2016,
-                10,
-                1,
-                7,
-                23,
-                45,
-                0,
-            ],
+            '(Init Comment) Tue,\n 1 Nov              2016 (Split\n Comment)  07:23:45 +0000 (GMT)':
+                [2016, 10, 1, 7, 23, 45, 0],
             'Mon, 02 Jan 2017 06:00:00 -0800': [2017, 0, 2, 6, 0, 0, -8 * 60],
             'Mon, 02 Jan 2017 06:00:00 +0800': [2017, 0, 2, 6, 0, 0, +8 * 60],
             'Mon, 02 Jan 2017 06:00:00 +0330': [
@@ -122132,9 +122564,10 @@
             months: 'one_two_three_four_five_six_seven_eight_nine_ten_eleven_twelve'.split(
                 '_'
             ),
-            monthsShort: 'one_two_three_four_five_six_seven_eight_nine_ten_eleven_twelve'.split(
-                '_'
-            ),
+            monthsShort:
+                'one_two_three_four_five_six_seven_eight_nine_ten_eleven_twelve'.split(
+                    '_'
+                ),
         });
 
         moment.locale('en');
@@ -122274,9 +122707,10 @@
         var ver = getVerifier(assert);
         try {
             moment.locale('dow:1,doy:4', {
-                weekdays: 'dimanche_lundi_mardi_mercredi_jeudi_vendredi_samedi'.split(
-                    '_'
-                ),
+                weekdays:
+                    'dimanche_lundi_mardi_mercredi_jeudi_vendredi_samedi'.split(
+                        '_'
+                    ),
                 weekdaysShort: 'dim._lun._mar._mer._jeu._ven._sam.'.split('_'),
                 weekdaysMin: 'Di_Lu_Ma_Me_Je_Ve_Sa'.split('_'),
                 week: { dow: 1, doy: 4 },
@@ -122985,7 +123419,8 @@
 
     function addParseToken(token, callback) {
         var i,
-            func = callback;
+            func = callback,
+            tokenLen;
         if (typeof token === 'string') {
             token = [token];
         }
@@ -122994,7 +123429,8 @@
                 array[callback] = toInt(input);
             };
         }
-        for (i = 0; i < token.length; i++) {
+        tokenLen = token.length;
+        for (i = 0; i < tokenLen; i++) {
             tokens[token[i]] = func;
         }
     }
@@ -123088,8 +123524,9 @@
                 var args = [],
                     arg,
                     i,
-                    key;
-                for (i = 0; i < arguments.length; i++) {
+                    key,
+                    argLen = arguments.length;
+                for (i = 0; i < argLen; i++) {
                     arg = '';
                     if (typeof arguments[i] === 'object') {
                         arg += '\n[' + i + '] ';
@@ -123182,14 +123619,12 @@
     addRegexToken('W', match1to2);
     addRegexToken('WW', match1to2, match2);
 
-    addWeekParseToken(['w', 'ww', 'W', 'WW'], function (
-        input,
-        week,
-        config,
-        token
-    ) {
-        week[token.substr(0, 1)] = toInt(input);
-    });
+    addWeekParseToken(
+        ['w', 'ww', 'W', 'WW'],
+        function (input, week, config, token) {
+            week[token.substr(0, 1)] = toInt(input);
+        }
+    );
 
     // FORMATTING
 
@@ -123819,8 +124254,9 @@
                 var args = [],
                     arg,
                     i,
-                    key;
-                for (i = 0; i < arguments.length; i++) {
+                    key,
+                    argLen = arguments.length;
+                for (i = 0; i < argLen; i++) {
                     arg = '';
                     if (typeof arguments[i] === 'object') {
                         arg += '\n[' + i + '] ';
@@ -136202,9 +136638,10 @@
     });
 
     test('localized', function (assert) {
-        var months = 'one_two_three_four_five_six_seven_eight_nine_ten_eleven_twelve'.split(
-                '_'
-            ),
+        var months =
+                'one_two_three_four_five_six_seven_eight_nine_ten_eleven_twelve'.split(
+                    '_'
+                ),
             monthsShort = 'on_tw_th_fo_fi_si_se_ei_ni_te_el_tw'.split('_'),
             weekdays = 'one_two_three_four_five_six_seven'.split('_'),
             weekdaysShort = 'on_tw_th_fo_fi_si_se'.split('_'),
@@ -136258,12 +136695,14 @@
     });
 
     test('with functions', function (assert) {
-        var monthsShort = 'one_two_three_four_five_six_seven_eight_nine_ten_eleven_twelve'.split(
-                '_'
-            ),
-            monthsShortWeird = 'onesy_twosy_threesy_foursy_fivesy_sixsy_sevensy_eightsy_ninesy_tensy_elevensy_twelvesy'.split(
-                '_'
-            );
+        var monthsShort =
+                'one_two_three_four_five_six_seven_eight_nine_ten_eleven_twelve'.split(
+                    '_'
+                ),
+            monthsShortWeird =
+                'onesy_twosy_threesy_foursy_fivesy_sixsy_sevensy_eightsy_ninesy_tensy_elevensy_twelvesy'.split(
+                    '_'
+                );
 
         moment.locale('difficult', {
             monthsShort: function (m, format) {
@@ -136282,9 +136721,10 @@
     });
 
     test('with locale data', function (assert) {
-        var months = 'one_two_three_four_five_six_seven_eight_nine_ten_eleven_twelve'.split(
-                '_'
-            ),
+        var months =
+                'one_two_three_four_five_six_seven_eight_nine_ten_eleven_twelve'.split(
+                    '_'
+                ),
             monthsShort = 'on_tw_th_fo_fi_si_se_ei_ni_te_el_tw'.split('_'),
             weekdays = 'one_two_three_four_five_six_seven'.split('_'),
             weekdaysShort = 'on_tw_th_fo_fi_si_se'.split('_'),
@@ -138235,9 +138675,10 @@
 
     test('when in strict mode with inexact parsing, treat periods in short weekdays literally, not as the regex-period', function (assert) {
         moment.defineLocale('periods-in-short-weekdays', {
-            weekdays: 'Monday_Tuesday_Wednesday_Thursday_Friday_Saturday_Sunday'.split(
-                '_'
-            ),
+            weekdays:
+                'Monday_Tuesday_Wednesday_Thursday_Friday_Saturday_Sunday'.split(
+                    '_'
+                ),
             weekdaysShort: 'mon_t...s_wed_thurs_fri_sat_sun'.split('_'),
             weekdaysParseExact: false,
         });
@@ -138248,9 +138689,10 @@
 
     test('when in strict mode with inexact parsing, treat periods in full weekdays literally, not as the regex-period', function (assert) {
         moment.defineLocale('periods-in-full-weekdays', {
-            weekdays: 'Monday_T....day_Wednesday_Thursday_Friday_Saturday_Sunday'.split(
-                '_'
-            ),
+            weekdays:
+                'Monday_T....day_Wednesday_Thursday_Friday_Saturday_Sunday'.split(
+                    '_'
+                ),
             weekdaysShort: 'mon_tues_wed_thurs_fri_sat_sun'.split('_'),
             weekdaysParseExact: false,
         });
@@ -138261,9 +138703,10 @@
 
     test('when in strict mode with inexact parsing, treat periods in min-weekdays literally, not as the regex-period', function (assert) {
         moment.defineLocale('periods-in-min-weekdays', {
-            weekdays: 'Monday_Tuesday_Wednesday_Thursday_Friday_Saturday_Sunday'.split(
-                '_'
-            ),
+            weekdays:
+                'Monday_Tuesday_Wednesday_Thursday_Friday_Saturday_Sunday'.split(
+                    '_'
+                ),
             weekdaysMin: 'mon_t...s_wed_thurs_fri_sat_sun'.split('_'),
             weekdaysParseExact: false,
         });
