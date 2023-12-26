@@ -4710,6 +4710,850 @@
         defineCommonLocaleTests(name);
     }
 
+    localeModule('ar-ps');
+
+    test('parse', function (assert) {
+        var tests =
+                'كانون الثاني:كانون الثاني_شباط:شباط_آذار:آذار_نيسان:نيسان_أيّار:أيّار_حزيران:حزيران_تمّوز:تمّوز_آب:آب_أيلول:أيلول_تشري الأوّل:تشري الأوّل_تشرين الثاني:تشرين الثاني_كانون الأوّل:كانون الأوّل'.split(
+                    '_'
+                ),
+            i;
+        function equalTest(input, mmm, i) {
+            assert.equal(
+                moment(input, mmm).month(),
+                i,
+                input +
+                    ' should be month ' +
+                    (i + 1) +
+                    ' instead is month ' +
+                    moment(input, mmm).month()
+            );
+        }
+
+        for (i = 0; i < 12; i++) {
+            tests[i] = tests[i].split(':');
+            equalTest(tests[i][0], 'MMM', i);
+            equalTest(tests[i][1], 'MMM', i);
+            equalTest(tests[i][0], 'MMMM', i);
+            equalTest(tests[i][1], 'MMMM', i);
+            equalTest(tests[i][0].toLocaleLowerCase(), 'MMMM', i);
+            equalTest(tests[i][1].toLocaleLowerCase(), 'MMMM', i);
+            equalTest(tests[i][0].toLocaleUpperCase(), 'MMMM', i);
+            equalTest(tests[i][1].toLocaleUpperCase(), 'MMMM', i);
+        }
+    });
+
+    test('format', function (assert) {
+        var a = [
+                ['dddd, MMMM Do YYYY, h:mm:ss a', 'الأحد، شباط ١٤ ٢٠١٠، ٣:٢٥:٥٠ م'],
+                ['ddd, hA', 'أحد، ٣م'],
+                ['M Mo MM MMMM MMM', '٢ ٢ ٠٢ شباط شباط'],
+                ['YYYY YY', '٢٠١٠ ١٠'],
+                ['D Do DD', '١٤ ١٤ ١٤'],
+                ['d do dddd ddd dd', '٠ ٠ الأحد أحد ح'],
+                ['DDD DDDo DDDD', '٤٥ ٤٥ ٠٤٥'],
+                ['w wo ww', '٨ ٨ ٠٨'],
+                ['h hh', '٣ ٠٣'],
+                ['H HH', '١٥ ١٥'],
+                ['m mm', '٢٥ ٢٥'],
+                ['s ss', '٥٠ ٥٠'],
+                ['a A', 'م م'],
+                ['[the] DDDo [day of the year]', 'the ٤٥ day of the year'],
+                ['LT', '١٥:٢٥'],
+                ['LTS', '١٥:٢٥:٥٠'],
+                ['L', '١٤/٠٢/٢٠١٠'],
+                ['LL', '١٤ شباط ٢٠١٠'],
+                ['LLL', '١٤ شباط ٢٠١٠ ١٥:٢٥'],
+                ['LLLL', 'الأحد ١٤ شباط ٢٠١٠ ١٥:٢٥'],
+                ['l', '١٤/٢/٢٠١٠'],
+                ['ll', '١٤ شباط ٢٠١٠'],
+                ['lll', '١٤ شباط ٢٠١٠ ١٥:٢٥'],
+                ['llll', 'أحد ١٤ شباط ٢٠١٠ ١٥:٢٥'],
+            ],
+            b = moment(new Date(2010, 1, 14, 15, 25, 50, 125)),
+            i;
+
+        for (i = 0; i < a.length; i++) {
+            assert.equal(b.format(a[i][0]), a[i][1], a[i][0] + ' ---> ' + a[i][1]);
+        }
+    });
+
+    test('format ordinal', function (assert) {
+        assert.equal(moment([2011, 0, 1]).format('DDDo'), '١', '1');
+        assert.equal(moment([2011, 0, 2]).format('DDDo'), '٢', '2');
+        assert.equal(moment([2011, 0, 3]).format('DDDo'), '٣', '3');
+        assert.equal(moment([2011, 0, 4]).format('DDDo'), '٤', '4');
+        assert.equal(moment([2011, 0, 5]).format('DDDo'), '٥', '5');
+        assert.equal(moment([2011, 0, 6]).format('DDDo'), '٦', '6');
+        assert.equal(moment([2011, 0, 7]).format('DDDo'), '٧', '7');
+        assert.equal(moment([2011, 0, 8]).format('DDDo'), '٨', '8');
+        assert.equal(moment([2011, 0, 9]).format('DDDo'), '٩', '9');
+        assert.equal(moment([2011, 0, 10]).format('DDDo'), '١٠', '10');
+
+        assert.equal(moment([2011, 0, 11]).format('DDDo'), '١١', '11');
+        assert.equal(moment([2011, 0, 12]).format('DDDo'), '١٢', '12');
+        assert.equal(moment([2011, 0, 13]).format('DDDo'), '١٣', '13');
+        assert.equal(moment([2011, 0, 14]).format('DDDo'), '١٤', '14');
+        assert.equal(moment([2011, 0, 15]).format('DDDo'), '١٥', '15');
+        assert.equal(moment([2011, 0, 16]).format('DDDo'), '١٦', '16');
+        assert.equal(moment([2011, 0, 17]).format('DDDo'), '١٧', '17');
+        assert.equal(moment([2011, 0, 18]).format('DDDo'), '١٨', '18');
+        assert.equal(moment([2011, 0, 19]).format('DDDo'), '١٩', '19');
+        assert.equal(moment([2011, 0, 20]).format('DDDo'), '٢٠', '20');
+
+        assert.equal(moment([2011, 0, 21]).format('DDDo'), '٢١', '21');
+        assert.equal(moment([2011, 0, 22]).format('DDDo'), '٢٢', '22');
+        assert.equal(moment([2011, 0, 23]).format('DDDo'), '٢٣', '23');
+        assert.equal(moment([2011, 0, 24]).format('DDDo'), '٢٤', '24');
+        assert.equal(moment([2011, 0, 25]).format('DDDo'), '٢٥', '25');
+        assert.equal(moment([2011, 0, 26]).format('DDDo'), '٢٦', '26');
+        assert.equal(moment([2011, 0, 27]).format('DDDo'), '٢٧', '27');
+        assert.equal(moment([2011, 0, 28]).format('DDDo'), '٢٨', '28');
+        assert.equal(moment([2011, 0, 29]).format('DDDo'), '٢٩', '29');
+        assert.equal(moment([2011, 0, 30]).format('DDDo'), '٣٠', '30');
+
+        assert.equal(moment([2011, 0, 31]).format('DDDo'), '٣١', '31');
+    });
+
+    test('format month', function (assert) {
+        var expected =
+                'كانون الثاني ك٢_شباط شباط_آذار آذار_نيسان نيسان_أيّار أيّار_حزيران حزيران_تمّوز تمّوز_آب آب_أيلول أيلول_تشري الأوّل ت١_تشرين الثاني ت٢_كانون الأوّل ك١'.split(
+                    '_'
+                ),
+            i;
+        for (i = 0; i < expected.length; i++) {
+            assert.equal(
+                moment([2011, i, 1]).format('MMMM MMM'),
+                expected[i],
+                expected[i]
+            );
+        }
+    });
+
+    test('format week', function (assert) {
+        var expected =
+                'الأحد أحد ح_الإثنين إثنين ن_الثلاثاء ثلاثاء ث_الأربعاء أربعاء ر_الخميس خميس خ_الجمعة جمعة ج_السبت سبت س'.split(
+                    '_'
+                ),
+            i;
+        for (i = 0; i < expected.length; i++) {
+            assert.equal(
+                moment([2011, 0, 2 + i]).format('dddd ddd dd'),
+                expected[i],
+                expected[i]
+            );
+        }
+    });
+
+    test('from', function (assert) {
+        var start = moment([2007, 1, 28]);
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ s: 44 }), true),
+            'ثوان',
+            '44 seconds = a few seconds'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ s: 45 }), true),
+            'دقيقة',
+            '45 seconds = a minute'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ s: 89 }), true),
+            'دقيقة',
+            '89 seconds = a minute'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ s: 90 }), true),
+            '٢ دقائق',
+            '90 seconds = 2 minutes'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ m: 44 }), true),
+            '٤٤ دقائق',
+            '44 minutes = 44 minutes'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ m: 45 }), true),
+            'ساعة',
+            '45 minutes = an hour'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ m: 89 }), true),
+            'ساعة',
+            '89 minutes = an hour'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ m: 90 }), true),
+            '٢ ساعات',
+            '90 minutes = 2 hours'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 5 }), true),
+            '٥ ساعات',
+            '5 hours = 5 hours'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 21 }), true),
+            '٢١ ساعات',
+            '21 hours = 21 hours'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 22 }), true),
+            'يوم',
+            '22 hours = a day'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 35 }), true),
+            'يوم',
+            '35 hours = a day'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 36 }), true),
+            '٢ أيام',
+            '36 hours = 2 days'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 1 }), true),
+            'يوم',
+            '1 day = a day'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 5 }), true),
+            '٥ أيام',
+            '5 days = 5 days'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 25 }), true),
+            '٢٥ أيام',
+            '25 days = 25 days'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 26 }), true),
+            'شهر',
+            '26 days = a month'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 30 }), true),
+            'شهر',
+            '30 days = a month'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 43 }), true),
+            'شهر',
+            '43 days = a month'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 46 }), true),
+            '٢ أشهر',
+            '46 days = 2 months'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 74 }), true),
+            '٢ أشهر',
+            '75 days = 2 months'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 76 }), true),
+            '٣ أشهر',
+            '76 days = 3 months'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ M: 1 }), true),
+            'شهر',
+            '1 month = a month'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ M: 5 }), true),
+            '٥ أشهر',
+            '5 months = 5 months'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 345 }), true),
+            'سنة',
+            '345 days = a year'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 548 }), true),
+            '٢ سنوات',
+            '548 days = 2 years'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ y: 1 }), true),
+            'سنة',
+            '1 year = a year'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ y: 5 }), true),
+            '٥ سنوات',
+            '5 years = 5 years'
+        );
+    });
+
+    test('suffix', function (assert) {
+        assert.equal(moment(30000).from(0), 'في ثوان', 'prefix');
+        assert.equal(moment(0).from(30000), 'منذ ثوان', 'suffix');
+    });
+
+    test('now from now', function (assert) {
+        assert.equal(
+            moment().fromNow(),
+            'منذ ثوان',
+            'now from now should display as in the past'
+        );
+    });
+
+    test('fromNow', function (assert) {
+        assert.equal(
+            moment().add({ s: 30 }).fromNow(),
+            'في ثوان',
+            'in a few seconds'
+        );
+        assert.equal(moment().add({ d: 5 }).fromNow(), 'في ٥ أيام', 'in 5 days');
+    });
+
+    test('calendar day', function (assert) {
+        var a = moment().hours(12).minutes(0).seconds(0);
+
+        assert.equal(
+            moment(a).calendar(),
+            'اليوم على الساعة ١٢:٠٠',
+            'today at the same time'
+        );
+        assert.equal(
+            moment(a).add({ m: 25 }).calendar(),
+            'اليوم على الساعة ١٢:٢٥',
+            'Now plus 25 min'
+        );
+        assert.equal(
+            moment(a).add({ h: 1 }).calendar(),
+            'اليوم على الساعة ١٣:٠٠',
+            'Now plus 1 hour'
+        );
+        assert.equal(
+            moment(a).add({ d: 1 }).calendar(),
+            'غدا على الساعة ١٢:٠٠',
+            'tomorrow at the same time'
+        );
+        assert.equal(
+            moment(a).subtract({ h: 1 }).calendar(),
+            'اليوم على الساعة ١١:٠٠',
+            'Now minus 1 hour'
+        );
+        assert.equal(
+            moment(a).subtract({ d: 1 }).calendar(),
+            'أمس على الساعة ١٢:٠٠',
+            'yesterday at the same time'
+        );
+    });
+
+    test('calendar next week', function (assert) {
+        var i, m;
+        for (i = 2; i < 7; i++) {
+            m = moment().add({ d: i });
+            assert.equal(
+                m.calendar(),
+                m.format('dddd [على الساعة] LT'),
+                'Today + ' + i + ' days current time'
+            );
+            m.hours(0).minutes(0).seconds(0).milliseconds(0);
+            assert.equal(
+                m.calendar(),
+                m.format('dddd [على الساعة] LT'),
+                'Today + ' + i + ' days beginning of day'
+            );
+            m.hours(23).minutes(59).seconds(59).milliseconds(999);
+            assert.equal(
+                m.calendar(),
+                m.format('dddd [على الساعة] LT'),
+                'Today + ' + i + ' days end of day'
+            );
+        }
+    });
+
+    test('calendar last week', function (assert) {
+        var i, m;
+        for (i = 2; i < 7; i++) {
+            m = moment().subtract({ d: i });
+            assert.equal(
+                m.calendar(),
+                m.format('dddd [على الساعة] LT'),
+                'Today - ' + i + ' days current time'
+            );
+            m.hours(0).minutes(0).seconds(0).milliseconds(0);
+            assert.equal(
+                m.calendar(),
+                m.format('dddd [على الساعة] LT'),
+                'Today - ' + i + ' days beginning of day'
+            );
+            m.hours(23).minutes(59).seconds(59).milliseconds(999);
+            assert.equal(
+                m.calendar(),
+                m.format('dddd [على الساعة] LT'),
+                'Today - ' + i + ' days end of day'
+            );
+        }
+    });
+
+    test('calendar all else', function (assert) {
+        var weeksAgo = moment().subtract({ w: 1 }),
+            weeksFromNow = moment().add({ w: 1 });
+
+        assert.equal(weeksAgo.calendar(), weeksAgo.format('L'), '1 week ago');
+        assert.equal(
+            weeksFromNow.calendar(),
+            weeksFromNow.format('L'),
+            'in 1 week'
+        );
+
+        weeksAgo = moment().subtract({ w: 2 });
+        weeksFromNow = moment().add({ w: 2 });
+
+        assert.equal(weeksAgo.calendar(), weeksAgo.format('L'), '2 weeks ago');
+        assert.equal(
+            weeksFromNow.calendar(),
+            weeksFromNow.format('L'),
+            'in 2 weeks'
+        );
+    });
+
+    test('weeks year starting wednesday custom', function (assert) {
+        assert.equal(
+            moment('2003 1 6', 'gggg w d').format('YYYY-MM-DD'),
+            '٢٠٠٣-٠١-٠٤',
+            '2003 1 6 : gggg w d'
+        );
+        assert.equal(
+            moment('2003 1 0', 'gggg w e').format('YYYY-MM-DD'),
+            '٢٠٠٢-١٢-٢٩',
+            '2003 1 0 : gggg w e'
+        );
+        assert.equal(
+            moment('2003 1 6', 'gggg w d').format('gggg w d'),
+            '٢٠٠٣ ١ ٦',
+            '2003 1 6 : gggg w d'
+        );
+        assert.equal(
+            moment('2003 1 0', 'gggg w e').format('gggg w e'),
+            '٢٠٠٣ ١ ٠',
+            '2003 1 0 : gggg w e'
+        );
+    });
+
+    test('weeks year starting sunday formatted', function (assert) {
+        assert.equal(
+            moment([2011, 11, 31]).format('w ww wo'),
+            '٥٣ ٥٣ ٥٣',
+            '2011 11 31'
+        );
+        assert.equal(moment([2012, 0, 6]).format('w ww wo'), '١ ٠١ ١', '2012 0 6');
+        assert.equal(moment([2012, 0, 7]).format('w ww wo'), '١ ٠١ ١', '2012 0 7');
+        assert.equal(
+            moment([2012, 0, 13]).format('w ww wo'),
+            '٢ ٠٢ ٢',
+            '2012 0 13'
+        );
+        assert.equal(
+            moment([2012, 0, 14]).format('w ww wo'),
+            '٢ ٠٢ ٢',
+            '2012 0 14'
+        );
+    });
+
+})));
+
+
+
+;(function (global, factory) {
+   typeof exports === 'object' && typeof module !== 'undefined'
+       && typeof require === 'function' ? factory(require('../../moment')) :
+   typeof define === 'function' && define.amd ? define(['../../moment'], factory) :
+   factory(global.moment)
+}(this, (function (moment) { 'use strict';
+
+    function each(array, callback) {
+        var i;
+        for (i = 0; i < array.length; i++) {
+            callback(array[i], i, array);
+        }
+    }
+
+    function setupDeprecationHandler(test, moment, scope) {
+        test._expectedDeprecations = null;
+        test._observedDeprecations = null;
+        test._oldSupress = moment.suppressDeprecationWarnings;
+        moment.suppressDeprecationWarnings = true;
+        test.expectedDeprecations = function () {
+            test._expectedDeprecations = arguments;
+            test._observedDeprecations = [];
+        };
+        moment.deprecationHandler = function (name, msg) {
+            var deprecationId = matchedDeprecation(
+                name,
+                msg,
+                test._expectedDeprecations
+            );
+            if (deprecationId === -1) {
+                throw new Error(
+                    'Unexpected deprecation thrown name=' + name + ' msg=' + msg
+                );
+            }
+            test._observedDeprecations[deprecationId] = 1;
+        };
+    }
+
+    function teardownDeprecationHandler(test, moment, scope) {
+        moment.suppressDeprecationWarnings = test._oldSupress;
+
+        if (test._expectedDeprecations != null) {
+            var missedDeprecations = [];
+            each(test._expectedDeprecations, function (deprecationPattern, id) {
+                if (test._observedDeprecations[id] !== 1) {
+                    missedDeprecations.push(deprecationPattern);
+                }
+            });
+            if (missedDeprecations.length !== 0) {
+                throw new Error(
+                    'Expected deprecation warnings did not happen: ' +
+                        missedDeprecations.join(' ')
+                );
+            }
+        }
+    }
+
+    function matchedDeprecation(name, msg, deprecations) {
+        if (deprecations == null) {
+            return -1;
+        }
+        for (var i = 0; i < deprecations.length; ++i) {
+            if (name != null && name === deprecations[i]) {
+                return i;
+            }
+            if (
+                msg != null &&
+                msg.substring(0, deprecations[i].length) === deprecations[i]
+            ) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    /*global QUnit:false*/
+
+    var test = QUnit.test,
+        only = QUnit.only;
+
+    function hasOwnProp(a, b) {
+        return Object.prototype.hasOwnProperty.call(a, b);
+    }
+
+    function objectKeys(obj) {
+        if (Object.keys) {
+            return Object.keys(obj);
+        } else {
+            // IE8
+            var res = [],
+                i;
+            for (i in obj) {
+                if (hasOwnProp(obj, i)) {
+                    res.push(i);
+                }
+            }
+            return res;
+        }
+    }
+
+    function eachOwnProp(object, callback) {
+        each(objectKeys(object), callback);
+    }
+
+    function defineCommonLocaleTests(locale, options) {
+        test('lenient day of month ordinal parsing', function (assert) {
+            var i, ordinalStr, testMoment;
+            for (i = 1; i <= 31; ++i) {
+                ordinalStr = moment([2014, 0, i]).format('YYYY MM Do');
+                testMoment = moment(ordinalStr, 'YYYY MM Do');
+                assert.equal(
+                    testMoment.year(),
+                    2014,
+                    'lenient day of month ordinal parsing ' + i + ' year check'
+                );
+                assert.equal(
+                    testMoment.month(),
+                    0,
+                    'lenient day of month ordinal parsing ' + i + ' month check'
+                );
+                assert.equal(
+                    testMoment.date(),
+                    i,
+                    'lenient day of month ordinal parsing ' + i + ' date check'
+                );
+            }
+        });
+
+        test('lenient day of month ordinal parsing of number', function (assert) {
+            var i, testMoment;
+            for (i = 1; i <= 31; ++i) {
+                testMoment = moment('2014 01 ' + i, 'YYYY MM Do');
+                assert.equal(
+                    testMoment.year(),
+                    2014,
+                    'lenient day of month ordinal parsing of number ' +
+                        i +
+                        ' year check'
+                );
+                assert.equal(
+                    testMoment.month(),
+                    0,
+                    'lenient day of month ordinal parsing of number ' +
+                        i +
+                        ' month check'
+                );
+                assert.equal(
+                    testMoment.date(),
+                    i,
+                    'lenient day of month ordinal parsing of number ' +
+                        i +
+                        ' date check'
+                );
+            }
+        });
+
+        test('strict day of month ordinal parsing', function (assert) {
+            var i, ordinalStr, testMoment;
+            for (i = 1; i <= 31; ++i) {
+                ordinalStr = moment([2014, 0, i]).format('YYYY MM Do');
+                testMoment = moment(ordinalStr, 'YYYY MM Do', true);
+                assert.ok(
+                    testMoment.isValid(),
+                    'strict day of month ordinal parsing ' + i
+                );
+            }
+        });
+
+        test('meridiem invariant', function (assert) {
+            var h, m, t1, t2;
+            for (h = 0; h < 24; ++h) {
+                for (m = 0; m < 60; m += 15) {
+                    t1 = moment.utc([2000, 0, 1, h, m]);
+                    t2 = moment.utc(t1.format('A h:mm'), 'A h:mm');
+                    assert.equal(
+                        t2.format('HH:mm'),
+                        t1.format('HH:mm'),
+                        'meridiem at ' + t1.format('HH:mm')
+                    );
+                }
+            }
+        });
+
+        test('date format correctness', function (assert) {
+            var data = moment.localeData()._longDateFormat;
+            eachOwnProp(data, function (srchToken) {
+                // Check each format string to make sure it does not contain any
+                // tokens that need to be expanded.
+                eachOwnProp(data, function (baseToken) {
+                    // strip escaped sequences
+                    var format = data[baseToken].replace(/(\[[^\]]*\])/g, '');
+                    assert.equal(
+                        false,
+                        !!~format.indexOf(srchToken),
+                        'contains ' + srchToken + ' in ' + baseToken
+                    );
+                });
+            });
+        });
+
+        test('month parsing correctness', function (assert) {
+            var i, m;
+
+            if (locale === 'tr') {
+                // I can't fix it :(
+                assert.expect(0);
+                return;
+            }
+            function tester(format) {
+                var r;
+                r = moment(m.format(format), format);
+                assert.equal(r.month(), m.month(), 'month ' + i + ' fmt ' + format);
+                if (locale !== 'ka') {
+                    r = moment(m.format(format).toLocaleUpperCase(), format);
+                    assert.equal(
+                        r.month(),
+                        m.month(),
+                        'month ' + i + ' fmt ' + format + ' upper'
+                    );
+                }
+                r = moment(m.format(format).toLocaleLowerCase(), format);
+                assert.equal(
+                    r.month(),
+                    m.month(),
+                    'month ' + i + ' fmt ' + format + ' lower'
+                );
+
+                r = moment(m.format(format), format, true);
+                assert.equal(
+                    r.month(),
+                    m.month(),
+                    'month ' + i + ' fmt ' + format + ' strict'
+                );
+                if (locale !== 'ka') {
+                    r = moment(m.format(format).toLocaleUpperCase(), format, true);
+                    assert.equal(
+                        r.month(),
+                        m.month(),
+                        'month ' + i + ' fmt ' + format + ' upper strict'
+                    );
+                }
+                r = moment(m.format(format).toLocaleLowerCase(), format, true);
+                assert.equal(
+                    r.month(),
+                    m.month(),
+                    'month ' + i + ' fmt ' + format + ' lower strict'
+                );
+            }
+
+            for (i = 0; i < 12; ++i) {
+                m = moment([2015, i, 15, 18]);
+                tester('MMM');
+                tester('MMM.');
+                tester('MMMM');
+                tester('MMMM.');
+            }
+        });
+
+        test('weekday parsing correctness', function (assert) {
+            var i, m;
+
+            if (
+                locale === 'tr' ||
+                locale === 'az' ||
+                locale === 'ro' ||
+                locale === 'mt' ||
+                locale === 'ga'
+            ) {
+                // tr, az: There is a lower-case letter (ı), that converted to
+                // upper then lower changes to i
+                // ro: there is the letter ț which behaves weird under IE8
+                // mt: letter Ħ
+                // ga: month with spaces
+                assert.expect(0);
+                return;
+            }
+            function tester(format) {
+                var r,
+                    baseMsg =
+                        'weekday ' +
+                        m.weekday() +
+                        ' fmt ' +
+                        format +
+                        ' ' +
+                        m.toISOString();
+                r = moment(m.format(format), format);
+                assert.equal(r.weekday(), m.weekday(), baseMsg);
+                if (locale !== 'ka') {
+                    r = moment(m.format(format).toLocaleUpperCase(), format);
+                    assert.equal(r.weekday(), m.weekday(), baseMsg + ' upper');
+                }
+                r = moment(m.format(format).toLocaleLowerCase(), format);
+                assert.equal(r.weekday(), m.weekday(), baseMsg + ' lower');
+                r = moment(m.format(format), format, true);
+                assert.equal(r.weekday(), m.weekday(), baseMsg + ' strict');
+                if (locale !== 'ka') {
+                    r = moment(m.format(format).toLocaleUpperCase(), format, true);
+                    assert.equal(
+                        r.weekday(),
+                        m.weekday(),
+                        baseMsg + ' upper strict'
+                    );
+                }
+                r = moment(m.format(format).toLocaleLowerCase(), format, true);
+                assert.equal(r.weekday(), m.weekday(), baseMsg + ' lower strict');
+            }
+
+            for (i = 0; i < 7; ++i) {
+                m = moment.utc([2015, 0, i + 1, 18]);
+                tester('dd');
+                tester('ddd');
+                tester('dddd');
+            }
+        });
+
+        test('valid localeData', function (assert) {
+            assert.equal(
+                moment().localeData().months().length,
+                12,
+                'months should return 12 months'
+            );
+            assert.equal(
+                moment().localeData().monthsShort().length,
+                12,
+                'monthsShort should return 12 months'
+            );
+            assert.equal(
+                moment().localeData().weekdays().length,
+                7,
+                'weekdays should return 7 days'
+            );
+            assert.equal(
+                moment().localeData().weekdaysShort().length,
+                7,
+                'weekdaysShort should return 7 days'
+            );
+            assert.equal(
+                moment().localeData().weekdaysMin().length,
+                7,
+                'monthsShort should return 7 days'
+            );
+        });
+
+        test('localeData weekdays can localeSort', function (assert) {
+            var weekdays = moment().localeData().weekdays(),
+                weekdaysShort = moment().localeData().weekdaysShort(),
+                weekdaysMin = moment().localeData().weekdaysMin(),
+                shift = moment().localeData()._week.dow;
+            assert.deepEqual(
+                moment().localeData().weekdays(true),
+                weekdays.slice(shift, 7).concat(weekdays.slice(0, shift)),
+                'weekdays should localeSort'
+            );
+            assert.deepEqual(
+                moment().localeData().weekdaysShort(true),
+                weekdaysShort.slice(shift, 7).concat(weekdaysShort.slice(0, shift)),
+                'weekdaysShort should localeSort'
+            );
+            assert.deepEqual(
+                moment().localeData().weekdaysMin(true),
+                weekdaysMin.slice(shift, 7).concat(weekdaysMin.slice(0, shift)),
+                'weekdaysMin should localeSort'
+            );
+        });
+    }
+
+    /*global QUnit:false*/
+
+    function localeModule(name, lifecycle) {
+        QUnit.module('locale:' + name, {
+            beforeEach: function () {
+                moment.locale(name);
+                moment.createFromInputFallback = function (config) {
+                    throw new Error('input not handled by moment: ' + config._i);
+                };
+                setupDeprecationHandler(test, moment);
+                if (lifecycle && lifecycle.setup) {
+                    lifecycle.setup();
+                }
+            },
+            afterEach: function () {
+                moment.locale('en');
+                teardownDeprecationHandler(test, moment);
+                if (lifecycle && lifecycle.teardown) {
+                    lifecycle.teardown();
+                }
+            },
+        });
+        defineCommonLocaleTests(name);
+    }
+
     localeModule('ar-sa');
 
     test('parse', function (assert) {
@@ -14858,6 +15702,11 @@
             'prije par sekundi',
             'now from now should display as in the past'
         );
+        assert.equal(
+            moment().subtract({ h: 1 }).fromNow(),
+            'prije jedan sat',
+            '1 hour ago'
+        );
     });
 
     test('fromNow', function (assert) {
@@ -14866,6 +15715,12 @@
             'za par sekundi',
             'in a few seconds'
         );
+        assert.equal(
+            moment().add({ m: 1 }).fromNow(),
+            'za jednu minutu',
+            'in 1 minute'
+        );
+        assert.equal(moment().add({ h: 1 }).fromNow(), 'za jedan sat', 'in 1 hour');
         assert.equal(moment().add({ d: 5 }).fromNow(), 'za 5 dana', 'in 5 days');
     });
 
@@ -16349,9 +17204,9 @@
 
     test('format', function (assert) {
         var a = [
-                ['dddd, MMMM Do YYYY, h:mm:ss', 'neděle, února 14. 2010, 3:25:50'],
+                ['dddd, Do MMMM YYYY, h:mm:ss', 'neděle, 14. února 2010, 3:25:50'],
                 ['ddd, h', 'ne, 3'],
-                ['M Mo MM MMMM MMM', '2 2. 02 února úno'],
+                ['M Mo MM MMMM MMM', '2 2. 02 únor úno'],
                 ['YYYY YY', '2010 10'],
                 ['D Do DD', '14 14. 14'],
                 ['d do dddd ddd dd', '0 0. neděle ne ne'],
@@ -16419,7 +17274,7 @@
 
     test('format month', function (assert) {
         var expected =
-                'ledna led_února úno_března bře_dubna dub_května kvě_června čvn_července čvc_srpna srp_září zář_října říj_listopadu lis_prosince pro'.split(
+                'leden led_únor úno_březen bře_duben dub_květen kvě_červen čvn_červenec čvc_srpen srp_září zář_říjen říj_listopad lis_prosinec pro'.split(
                     '_'
                 ),
             i;
@@ -16434,11 +17289,11 @@
 
     test('format month case', function (assert) {
         var months = {
-                nominative:
+                accusative:
                     'ledna_února_března_dubna_května_června_července_srpna_září_října_listopadu_prosince'.split(
                         '_'
                     ),
-                accusative:
+                nominative:
                     'leden_únor_březen_duben_květen_červen_červenec_srpen_září_říjen_listopad_prosinec'.split(
                         '_'
                     ),
@@ -35128,7 +35983,7 @@
 
     test('test lenient month parsing', function (assert) {
         assert.ok(
-            moment('nov 01, 2015', 'MMM D, YYYY', true).isValid(),
+            moment('nov 01, 2015', 'MMM DD, YYYY', true).isValid(),
             'nov 01, 2015 should parse correctly'
         );
     });
@@ -64195,6 +65050,981 @@
         defineCommonLocaleTests(name);
     }
 
+    localeModule('ku-kmr');
+
+    test('parse', function (assert) {
+        var i,
+            tests = [
+                'Rêbendan Rêb',
+                'Sibat Sib',
+                'Adar Ada',
+                'Nîsan Nîs',
+                'Gulan Gul',
+                'Hezîran Hez',
+                'Tîrmeh Tîr',
+                'Tebax Teb',
+                'Îlon Îlo',
+                'Cotmeh Cot',
+                'Mijdar Mij',
+                'Berfanbar Ber',
+            ];
+
+        function equalTest(input, mmm, i) {
+            assert.equal(
+                moment(input, mmm).month(),
+                i,
+                input + ' should be month ' + (i + 1)
+            );
+        }
+
+        function equalTestStrict(input, mmm, monthIndex) {
+            assert.equal(
+                moment(input, mmm, true).month(),
+                monthIndex,
+                input + ' ' + mmm + ' should be strict month ' + (monthIndex + 1)
+            );
+        }
+
+        for (i = 0; i < 12; i++) {
+            tests[i] = tests[i].split(' ');
+            equalTest(tests[i][0], 'MMM', i);
+            equalTest(tests[i][1], 'MMM', i);
+            equalTest(tests[i][0], 'MMMM', i);
+            equalTest(tests[i][1], 'MMMM', i);
+            equalTest(tests[i][0].toLocaleLowerCase(), 'MMMM', i);
+            equalTest(tests[i][1].toLocaleLowerCase(), 'MMMM', i);
+            equalTest(tests[i][0].toLocaleUpperCase(), 'MMMM', i);
+            equalTest(tests[i][1].toLocaleUpperCase(), 'MMMM', i);
+
+            equalTestStrict(tests[i][1], 'MMM', i);
+            equalTestStrict(tests[i][0], 'MMMM', i);
+            equalTestStrict(tests[i][1].toLocaleLowerCase(), 'MMM', i);
+            equalTestStrict(tests[i][1].toLocaleUpperCase(), 'MMM', i);
+            equalTestStrict(tests[i][0].toLocaleLowerCase(), 'MMMM', i);
+            equalTestStrict(tests[i][0].toLocaleUpperCase(), 'MMMM', i);
+        }
+    });
+
+    test('format', function (assert) {
+        var a = [
+                [
+                    'dddd, Do MMMM YYYY, h:mm:ss a',
+                    'Yekşem, 14ê Sibat 2010, 3:25:50 pn',
+                ],
+                ['ddd, hA', 'Yek, 3PN'],
+                ['M Mo MM MMMM MMM', '2 2. 02 Sibat Sib'],
+                ['YYYY YY', '2010 10'],
+                ['D Do DD', '14 14ê 14'],
+                ['d do dddd ddd dd', '0 0ê Yekşem Yek Ye'],
+                ['DDD DDDo DDDD', '45 45ê 045'],
+                ['w wo ww', '6 6. 06'],
+                ['h hh', '3 03'],
+                ['H HH', '15 15'],
+                ['m mm', '25 25'],
+                ['s ss', '50 50'],
+                ['a A', 'pn PN'],
+                ['DDDo [Adarê]', '45ê Adarê'],
+                ['LTS', '15:25:50'],
+                ['L', '14.02.2010'],
+                ['LL', '14ê Sibata 2010an'],
+                ['LLL', '14ê Sibata 2010an 15:25'],
+                ['LLLL', 'Yekşem, 14ê Sibata 2010an 15:25'],
+                ['l', '14.2.2010'],
+                ['ll', '14ê Sib. 2010an'],
+                ['lll', '14ê Sib. 2010an 15:25'],
+                ['llll', 'Yek., 14ê Sib. 2010an 15:25'],
+            ],
+            b = moment(new Date(2010, 1, 14, 15, 25, 50, 125)),
+            i;
+
+        for (i = 0; i < a.length; i++) {
+            assert.equal(b.format(a[i][0]), a[i][1], a[i][0] + ' ---> ' + a[i][1]);
+        }
+    });
+
+    test('parse era', function (assert) {
+        assert.equal(moment('2010 AD', 'y N', true).isValid(), true, '2010 AD');
+        assert.equal(moment('2010 AD', 'y N', true).year(), 2010, '2010 AD');
+
+        assert.equal(
+            moment('2010 Anno Domini', 'y N', true).isValid(),
+            false,
+            '2010 Anno Domini'
+        );
+        assert.equal(
+            moment('2010 Anno Domini', 'y N', false).isValid(),
+            true,
+            '2010 Anno Domini'
+        );
+        assert.equal(
+            moment('2010 Anno Domini', 'y NNNN', true).isValid(),
+            true,
+            '2010 Anno Domini'
+        );
+        assert.equal(
+            moment('2010 Anno Domini', 'y NNNN', true).year(),
+            2010,
+            '2010 Anno Domini'
+        );
+        assert.equal(
+            moment('2010 Anno Domini', 'y N', false).year(),
+            2010,
+            '2010 Anno Domini'
+        );
+
+        assert.equal(moment('469 BC', 'y N', true).isValid(), true, '469 BC');
+        assert.equal(moment('469 BC', 'y N', true).year(), -468, '469 BC');
+
+        assert.equal(
+            moment('469 Before Christ', 'y NNNN', true).isValid(),
+            true,
+            '469 Before Christ'
+        );
+        assert.equal(
+            moment('469 Before Christ', 'y NNNN', true).year(),
+            -468,
+            '469 Before Christ'
+        );
+    });
+
+    test('format era', function (assert) {
+        var a = [
+                ['+000001-01-01', 'N, NN, NNN', 'AD, AD, AD'],
+                ['+000001-01-01', 'NNNN', 'Anno Domini'],
+                ['+000001-01-01', 'NNNNN', 'AD'],
+                ['+000001-01-01', 'y', '1'],
+
+                ['+000000-12-31', 'N, NN, NNN', 'BC, BC, BC'],
+                ['+000000-12-31', 'NNNN', 'Before Christ'],
+                ['+000000-12-31', 'NNNNN', 'BC'],
+                ['+000000-12-31', 'y', '1'],
+
+                ['-000001-12-31', 'N, NN, NNN', 'BC, BC, BC'],
+                ['-000001-12-31', 'NNNN', 'Before Christ'],
+                ['-000001-12-31', 'NNNNN', 'BC'],
+                ['-000001-12-31', 'y', '2'],
+            ],
+            i,
+            l;
+
+        for (i = 0, l = a.length; i < l; ++i) {
+            assert.equal(
+                moment(a[i][0]).format(a[i][1]),
+                a[i][2],
+                a[i][0] + '; ' + a[i][1] + ' ---> ' + a[i][2]
+            );
+        }
+    });
+
+    test('format ordinal', function (assert) {
+        assert.equal(moment([2011, 0, 1]).format('DDDo'), '1ê', '1st');
+        assert.equal(moment([2011, 0, 2]).format('DDDo'), '2yê', '2nd');
+        assert.equal(moment([2011, 0, 3]).format('DDDo'), '3yê', '3rd');
+        assert.equal(moment([2011, 0, 4]).format('DDDo'), '4ê', '4th');
+        assert.equal(moment([2011, 0, 5]).format('DDDo'), '5ê', '5th');
+        assert.equal(moment([2011, 0, 6]).format('DDDo'), '6ê', '6th');
+        assert.equal(moment([2011, 0, 7]).format('DDDo'), '7ê', '7th');
+        assert.equal(moment([2011, 0, 8]).format('DDDo'), '8ê', '8th');
+        assert.equal(moment([2011, 0, 9]).format('DDDo'), '9ê', '9th');
+        assert.equal(moment([2011, 0, 10]).format('DDDo'), '10ê', '10th');
+
+        assert.equal(moment([2011, 0, 11]).format('DDDo'), '11ê', '11th');
+        assert.equal(moment([2011, 0, 12]).format('DDDo'), '12ê', '12th');
+        assert.equal(moment([2011, 0, 13]).format('DDDo'), '13ê', '13th');
+        assert.equal(moment([2011, 0, 14]).format('DDDo'), '14ê', '14th');
+        assert.equal(moment([2011, 0, 15]).format('DDDo'), '15ê', '15th');
+        assert.equal(moment([2011, 0, 16]).format('DDDo'), '16ê', '16th');
+        assert.equal(moment([2011, 0, 17]).format('DDDo'), '17ê', '17th');
+        assert.equal(moment([2011, 0, 18]).format('DDDo'), '18ê', '18th');
+        assert.equal(moment([2011, 0, 19]).format('DDDo'), '19ê', '19th');
+        assert.equal(moment([2011, 0, 20]).format('DDDo'), '20ê', '20th');
+
+        assert.equal(moment([2011, 0, 21]).format('DDDo'), '21ê', '21st');
+        assert.equal(moment([2011, 0, 22]).format('DDDo'), '22yê', '22nd');
+        assert.equal(moment([2011, 0, 23]).format('DDDo'), '23yê', '23rd');
+        assert.equal(moment([2011, 0, 24]).format('DDDo'), '24ê', '24th');
+        assert.equal(moment([2011, 0, 25]).format('DDDo'), '25ê', '25th');
+        assert.equal(moment([2011, 0, 26]).format('DDDo'), '26ê', '26th');
+        assert.equal(moment([2011, 0, 27]).format('DDDo'), '27ê', '27th');
+        assert.equal(moment([2011, 0, 28]).format('DDDo'), '28ê', '28th');
+        assert.equal(moment([2011, 0, 29]).format('DDDo'), '29ê', '29th');
+        assert.equal(moment([2011, 0, 30]).format('DDDo'), '30ê', '30th');
+
+        assert.equal(moment([2011, 0, 31]).format('DDDo'), '31ê', '31st');
+    });
+
+    test('format month', function (assert) {
+        var i,
+            expected = [
+                'Rêbendan Rêb',
+                'Sibat Sib',
+                'Adar Ada',
+                'Nîsan Nîs',
+                'Gulan Gul',
+                'Hezîran Hez',
+                'Tîrmeh Tîr',
+                'Tebax Teb',
+                'Îlon Îlo',
+                'Cotmeh Cot',
+                'Mijdar Mij',
+                'Berfanbar Ber',
+            ];
+
+        for (i = 0; i < expected.length; i++) {
+            assert.equal(
+                moment([2011, i, 1]).format('MMMM MMM'),
+                expected[i],
+                expected[i]
+            );
+        }
+    });
+
+    test('format week', function (assert) {
+        var i,
+            expected = [
+                'Yekşem Yek Ye',
+                'Duşem Du Du',
+                'Sêşem Sê Sê',
+                'Çarşem Çar Ça',
+                'Pêncşem Pên Pê',
+                'În În În',
+                'Şemî Şem Şe',
+            ];
+
+        for (i = 0; i < expected.length; i++) {
+            assert.equal(
+                moment([2011, 0, 2 + i]).format('dddd ddd dd'),
+                expected[i],
+                expected[i]
+            );
+        }
+    });
+
+    test('from', function (assert) {
+        var start = moment([2007, 1, 28]);
+
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ s: 44 }), true),
+            'çend sanîye',
+            '44 seconds = a few seconds'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ s: 45 }), true),
+            'deqîqeyek',
+            '45 seconds = a minute'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ s: 89 }), true),
+            'deqîqeyek',
+            '89 seconds = a minute'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ s: 90 }), true),
+            '2 deqîqe',
+            '90 seconds = 2 minutes'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ m: 44 }), true),
+            '44 deqîqe',
+            '44 minutes = 44 minutes'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ m: 45 }), true),
+            'saetek',
+            '45 minutes = an hour'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ m: 89 }), true),
+            'saetek',
+            '89 minutes = an hour'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ m: 90 }), true),
+            '2 saet',
+            '90 minutes = 2 hours'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 5 }), true),
+            '5 saet',
+            '5 hours = 5 hours'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 21 }), true),
+            '21 saet',
+            '21 hours = 21 hours'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 22 }), true),
+            'rojek',
+            '22 hours = a day'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 35 }), true),
+            'rojek',
+            '35 hours = a day'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ h: 36 }), true),
+            '2 roj',
+            '36 hours = 2 days'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 1 }), true),
+            'rojek',
+            '1 day = a day'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 5 }), true),
+            '5 roj',
+            '5 days = 5 days'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 25 }), true),
+            '25 roj',
+            '25 days = 25 days'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 26 }), true),
+            'mehek',
+            '26 days = a month'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 30 }), true),
+            'mehek',
+            '30 days = a month'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 43 }), true),
+            'mehek',
+            '43 days = a month'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 46 }), true),
+            '2 meh',
+            '46 days = 2 months'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 74 }), true),
+            '2 meh',
+            '75 days = 2 months'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 76 }), true),
+            '3 meh',
+            '76 days = 3 months'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ M: 1 }), true),
+            'mehek',
+            '1 month = a month'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ M: 5 }), true),
+            '5 meh',
+            '5 months = 5 months'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 345 }), true),
+            'salek',
+            '345 days = a year'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ d: 548 }), true),
+            '2 sal',
+            '548 days = 2 years'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ y: 1 }), true),
+            'salek',
+            '1 year = a year'
+        );
+        assert.equal(
+            start.from(moment([2007, 1, 28]).add({ y: 5 }), true),
+            '5 sal',
+            '5 years = 5 years'
+        );
+    });
+
+    test('suffix', function (assert) {
+        assert.equal(moment(30000).from(0), 'di çend sanîyeyan de', 'prefix');
+        assert.equal(moment(0).from(30000), 'berî çend sanîyeyan', 'suffix');
+    });
+
+    test('now from now', function (assert) {
+        assert.equal(
+            moment().fromNow(),
+            'berî çend sanîyeyan',
+            'now from now should display as in the past'
+        );
+    });
+
+    test('fromNow', function (assert) {
+        assert.equal(
+            moment().add({ s: 30 }).fromNow(),
+            'di çend sanîyeyan de',
+            'in a few seconds'
+        );
+        assert.equal(
+            moment().add({ d: 5 }).fromNow(),
+            'di 5 rojan de',
+            'in 5 days'
+        );
+    });
+
+    test('calendar day', function (assert) {
+        var a = moment().hours(12).minutes(0).seconds(0);
+
+        assert.equal(
+            moment(a).calendar(),
+            'Îro di saet 12:00 de',
+            'today at the same time'
+        );
+        assert.equal(
+            moment(a).add({ m: 25 }).calendar(),
+            'Îro di saet 12:25 de',
+            'Now plus 25 min'
+        );
+        assert.equal(
+            moment(a).add({ h: 1 }).calendar(),
+            'Îro di saet 13:00 de',
+            'Now plus 1 hour'
+        );
+        assert.equal(
+            moment(a).add({ d: 1 }).calendar(),
+            'Sibê di saet 12:00 de',
+            'tomorrow at the same time'
+        );
+        assert.equal(
+            moment(a).subtract({ h: 1 }).calendar(),
+            'Îro di saet 11:00 de',
+            'Now minus 1 hour'
+        );
+        assert.equal(
+            moment(a).subtract({ d: 1 }).calendar(),
+            'Duh di saet 12:00 de',
+            'yesterday at the same time'
+        );
+    });
+
+    test('calendar next week', function (assert) {
+        var i, m;
+
+        for (i = 2; i < 7; i++) {
+            m = moment().add({ d: i });
+            assert.equal(
+                m.calendar(),
+                m.format('dddd [di saet] LT [de]'),
+                'Today + ' + i + ' days current time'
+            );
+            m.hours(0).minutes(0).seconds(0).milliseconds(0);
+            assert.equal(
+                m.calendar(),
+                m.format('dddd [di saet] LT [de]'),
+                'Today + ' + i + ' days beginning of day'
+            );
+            m.hours(23).minutes(59).seconds(59).milliseconds(999);
+            assert.equal(
+                m.calendar(),
+                m.format('dddd [di saet] LT [de]'),
+                'Today + ' + i + ' days end of day'
+            );
+        }
+    });
+
+    test('calendar last week', function (assert) {
+        var i, m;
+
+        for (i = 2; i < 7; i++) {
+            m = moment().subtract({ d: i });
+            assert.equal(
+                m.calendar(),
+                m.format('dddd[a borî di saet] LT [de]'),
+                'Today - ' + i + ' days current time'
+            );
+            m.hours(0).minutes(0).seconds(0).milliseconds(0);
+            assert.equal(
+                m.calendar(),
+                m.format('dddd[a borî di saet] LT [de]'),
+                'Today - ' + i + ' days beginning of day'
+            );
+            m.hours(23).minutes(59).seconds(59).milliseconds(999);
+            assert.equal(
+                m.calendar(),
+                m.format('dddd[a borî di saet] LT [de]'),
+                'Today - ' + i + ' days end of day'
+            );
+        }
+    });
+
+    test('calendar all else', function (assert) {
+        var weeksAgo = moment().subtract({ w: 1 }),
+            weeksFromNow = moment().add({ w: 1 });
+
+        assert.equal(weeksAgo.calendar(), weeksAgo.format('L'), '1 week ago');
+        assert.equal(
+            weeksFromNow.calendar(),
+            weeksFromNow.format('L'),
+            'in 1 week'
+        );
+
+        weeksAgo = moment().subtract({ w: 2 });
+        weeksFromNow = moment().add({ w: 2 });
+
+        assert.equal(weeksAgo.calendar(), weeksAgo.format('L'), '2 weeks ago');
+        assert.equal(
+            weeksFromNow.calendar(),
+            weeksFromNow.format('L'),
+            'in 2 weeks'
+        );
+    });
+
+    test('weeks year starting sunday formatted', function (assert) {
+        assert.equal(
+            moment([2012, 0, 1]).format('w ww wo'),
+            '52 52 52.',
+            'Jan  1 2012 should be week 52'
+        );
+        assert.equal(
+            moment([2012, 0, 2]).format('w ww wo'),
+            '1 01 1.',
+            'Jan  2 2012 should be week 1'
+        );
+        assert.equal(
+            moment([2012, 0, 8]).format('w ww wo'),
+            '1 01 1.',
+            'Jan  8 2012 should be week 1'
+        );
+        assert.equal(
+            moment([2012, 0, 9]).format('w ww wo'),
+            '2 02 2.',
+            'Jan  9 2012 should be week 2'
+        );
+        assert.equal(
+            moment([2012, 0, 15]).format('w ww wo'),
+            '2 02 2.',
+            'Jan 15 2012 should be week 2'
+        );
+    });
+
+    test('weekdays strict parsing', function (assert) {
+        var m = moment('2015-01-01T12', moment.ISO_8601, true),
+            locale = moment.localeData('ku-kmr'),
+            i;
+
+        for (i = 0; i < 7; ++i) {
+            assert.equal(
+                moment(locale.weekdays(m.day(i), ''), 'dddd', true).isValid(),
+                true,
+                'parse weekday ' + i
+            );
+            assert.equal(
+                moment(locale.weekdaysShort(m.day(i), ''), 'ddd', true).isValid(),
+                true,
+                'parse short weekday ' + i
+            );
+            assert.equal(
+                moment(locale.weekdaysMin(m.day(i), ''), 'dd', true).isValid(),
+                true,
+                'parse min weekday ' + i
+            );
+        }
+    });
+
+})));
+
+
+
+;(function (global, factory) {
+   typeof exports === 'object' && typeof module !== 'undefined'
+       && typeof require === 'function' ? factory(require('../../moment')) :
+   typeof define === 'function' && define.amd ? define(['../../moment'], factory) :
+   factory(global.moment)
+}(this, (function (moment) { 'use strict';
+
+    function each(array, callback) {
+        var i;
+        for (i = 0; i < array.length; i++) {
+            callback(array[i], i, array);
+        }
+    }
+
+    function setupDeprecationHandler(test, moment, scope) {
+        test._expectedDeprecations = null;
+        test._observedDeprecations = null;
+        test._oldSupress = moment.suppressDeprecationWarnings;
+        moment.suppressDeprecationWarnings = true;
+        test.expectedDeprecations = function () {
+            test._expectedDeprecations = arguments;
+            test._observedDeprecations = [];
+        };
+        moment.deprecationHandler = function (name, msg) {
+            var deprecationId = matchedDeprecation(
+                name,
+                msg,
+                test._expectedDeprecations
+            );
+            if (deprecationId === -1) {
+                throw new Error(
+                    'Unexpected deprecation thrown name=' + name + ' msg=' + msg
+                );
+            }
+            test._observedDeprecations[deprecationId] = 1;
+        };
+    }
+
+    function teardownDeprecationHandler(test, moment, scope) {
+        moment.suppressDeprecationWarnings = test._oldSupress;
+
+        if (test._expectedDeprecations != null) {
+            var missedDeprecations = [];
+            each(test._expectedDeprecations, function (deprecationPattern, id) {
+                if (test._observedDeprecations[id] !== 1) {
+                    missedDeprecations.push(deprecationPattern);
+                }
+            });
+            if (missedDeprecations.length !== 0) {
+                throw new Error(
+                    'Expected deprecation warnings did not happen: ' +
+                        missedDeprecations.join(' ')
+                );
+            }
+        }
+    }
+
+    function matchedDeprecation(name, msg, deprecations) {
+        if (deprecations == null) {
+            return -1;
+        }
+        for (var i = 0; i < deprecations.length; ++i) {
+            if (name != null && name === deprecations[i]) {
+                return i;
+            }
+            if (
+                msg != null &&
+                msg.substring(0, deprecations[i].length) === deprecations[i]
+            ) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    /*global QUnit:false*/
+
+    var test = QUnit.test,
+        only = QUnit.only;
+
+    function hasOwnProp(a, b) {
+        return Object.prototype.hasOwnProperty.call(a, b);
+    }
+
+    function objectKeys(obj) {
+        if (Object.keys) {
+            return Object.keys(obj);
+        } else {
+            // IE8
+            var res = [],
+                i;
+            for (i in obj) {
+                if (hasOwnProp(obj, i)) {
+                    res.push(i);
+                }
+            }
+            return res;
+        }
+    }
+
+    function eachOwnProp(object, callback) {
+        each(objectKeys(object), callback);
+    }
+
+    function defineCommonLocaleTests(locale, options) {
+        test('lenient day of month ordinal parsing', function (assert) {
+            var i, ordinalStr, testMoment;
+            for (i = 1; i <= 31; ++i) {
+                ordinalStr = moment([2014, 0, i]).format('YYYY MM Do');
+                testMoment = moment(ordinalStr, 'YYYY MM Do');
+                assert.equal(
+                    testMoment.year(),
+                    2014,
+                    'lenient day of month ordinal parsing ' + i + ' year check'
+                );
+                assert.equal(
+                    testMoment.month(),
+                    0,
+                    'lenient day of month ordinal parsing ' + i + ' month check'
+                );
+                assert.equal(
+                    testMoment.date(),
+                    i,
+                    'lenient day of month ordinal parsing ' + i + ' date check'
+                );
+            }
+        });
+
+        test('lenient day of month ordinal parsing of number', function (assert) {
+            var i, testMoment;
+            for (i = 1; i <= 31; ++i) {
+                testMoment = moment('2014 01 ' + i, 'YYYY MM Do');
+                assert.equal(
+                    testMoment.year(),
+                    2014,
+                    'lenient day of month ordinal parsing of number ' +
+                        i +
+                        ' year check'
+                );
+                assert.equal(
+                    testMoment.month(),
+                    0,
+                    'lenient day of month ordinal parsing of number ' +
+                        i +
+                        ' month check'
+                );
+                assert.equal(
+                    testMoment.date(),
+                    i,
+                    'lenient day of month ordinal parsing of number ' +
+                        i +
+                        ' date check'
+                );
+            }
+        });
+
+        test('strict day of month ordinal parsing', function (assert) {
+            var i, ordinalStr, testMoment;
+            for (i = 1; i <= 31; ++i) {
+                ordinalStr = moment([2014, 0, i]).format('YYYY MM Do');
+                testMoment = moment(ordinalStr, 'YYYY MM Do', true);
+                assert.ok(
+                    testMoment.isValid(),
+                    'strict day of month ordinal parsing ' + i
+                );
+            }
+        });
+
+        test('meridiem invariant', function (assert) {
+            var h, m, t1, t2;
+            for (h = 0; h < 24; ++h) {
+                for (m = 0; m < 60; m += 15) {
+                    t1 = moment.utc([2000, 0, 1, h, m]);
+                    t2 = moment.utc(t1.format('A h:mm'), 'A h:mm');
+                    assert.equal(
+                        t2.format('HH:mm'),
+                        t1.format('HH:mm'),
+                        'meridiem at ' + t1.format('HH:mm')
+                    );
+                }
+            }
+        });
+
+        test('date format correctness', function (assert) {
+            var data = moment.localeData()._longDateFormat;
+            eachOwnProp(data, function (srchToken) {
+                // Check each format string to make sure it does not contain any
+                // tokens that need to be expanded.
+                eachOwnProp(data, function (baseToken) {
+                    // strip escaped sequences
+                    var format = data[baseToken].replace(/(\[[^\]]*\])/g, '');
+                    assert.equal(
+                        false,
+                        !!~format.indexOf(srchToken),
+                        'contains ' + srchToken + ' in ' + baseToken
+                    );
+                });
+            });
+        });
+
+        test('month parsing correctness', function (assert) {
+            var i, m;
+
+            if (locale === 'tr') {
+                // I can't fix it :(
+                assert.expect(0);
+                return;
+            }
+            function tester(format) {
+                var r;
+                r = moment(m.format(format), format);
+                assert.equal(r.month(), m.month(), 'month ' + i + ' fmt ' + format);
+                if (locale !== 'ka') {
+                    r = moment(m.format(format).toLocaleUpperCase(), format);
+                    assert.equal(
+                        r.month(),
+                        m.month(),
+                        'month ' + i + ' fmt ' + format + ' upper'
+                    );
+                }
+                r = moment(m.format(format).toLocaleLowerCase(), format);
+                assert.equal(
+                    r.month(),
+                    m.month(),
+                    'month ' + i + ' fmt ' + format + ' lower'
+                );
+
+                r = moment(m.format(format), format, true);
+                assert.equal(
+                    r.month(),
+                    m.month(),
+                    'month ' + i + ' fmt ' + format + ' strict'
+                );
+                if (locale !== 'ka') {
+                    r = moment(m.format(format).toLocaleUpperCase(), format, true);
+                    assert.equal(
+                        r.month(),
+                        m.month(),
+                        'month ' + i + ' fmt ' + format + ' upper strict'
+                    );
+                }
+                r = moment(m.format(format).toLocaleLowerCase(), format, true);
+                assert.equal(
+                    r.month(),
+                    m.month(),
+                    'month ' + i + ' fmt ' + format + ' lower strict'
+                );
+            }
+
+            for (i = 0; i < 12; ++i) {
+                m = moment([2015, i, 15, 18]);
+                tester('MMM');
+                tester('MMM.');
+                tester('MMMM');
+                tester('MMMM.');
+            }
+        });
+
+        test('weekday parsing correctness', function (assert) {
+            var i, m;
+
+            if (
+                locale === 'tr' ||
+                locale === 'az' ||
+                locale === 'ro' ||
+                locale === 'mt' ||
+                locale === 'ga'
+            ) {
+                // tr, az: There is a lower-case letter (ı), that converted to
+                // upper then lower changes to i
+                // ro: there is the letter ț which behaves weird under IE8
+                // mt: letter Ħ
+                // ga: month with spaces
+                assert.expect(0);
+                return;
+            }
+            function tester(format) {
+                var r,
+                    baseMsg =
+                        'weekday ' +
+                        m.weekday() +
+                        ' fmt ' +
+                        format +
+                        ' ' +
+                        m.toISOString();
+                r = moment(m.format(format), format);
+                assert.equal(r.weekday(), m.weekday(), baseMsg);
+                if (locale !== 'ka') {
+                    r = moment(m.format(format).toLocaleUpperCase(), format);
+                    assert.equal(r.weekday(), m.weekday(), baseMsg + ' upper');
+                }
+                r = moment(m.format(format).toLocaleLowerCase(), format);
+                assert.equal(r.weekday(), m.weekday(), baseMsg + ' lower');
+                r = moment(m.format(format), format, true);
+                assert.equal(r.weekday(), m.weekday(), baseMsg + ' strict');
+                if (locale !== 'ka') {
+                    r = moment(m.format(format).toLocaleUpperCase(), format, true);
+                    assert.equal(
+                        r.weekday(),
+                        m.weekday(),
+                        baseMsg + ' upper strict'
+                    );
+                }
+                r = moment(m.format(format).toLocaleLowerCase(), format, true);
+                assert.equal(r.weekday(), m.weekday(), baseMsg + ' lower strict');
+            }
+
+            for (i = 0; i < 7; ++i) {
+                m = moment.utc([2015, 0, i + 1, 18]);
+                tester('dd');
+                tester('ddd');
+                tester('dddd');
+            }
+        });
+
+        test('valid localeData', function (assert) {
+            assert.equal(
+                moment().localeData().months().length,
+                12,
+                'months should return 12 months'
+            );
+            assert.equal(
+                moment().localeData().monthsShort().length,
+                12,
+                'monthsShort should return 12 months'
+            );
+            assert.equal(
+                moment().localeData().weekdays().length,
+                7,
+                'weekdays should return 7 days'
+            );
+            assert.equal(
+                moment().localeData().weekdaysShort().length,
+                7,
+                'weekdaysShort should return 7 days'
+            );
+            assert.equal(
+                moment().localeData().weekdaysMin().length,
+                7,
+                'monthsShort should return 7 days'
+            );
+        });
+
+        test('localeData weekdays can localeSort', function (assert) {
+            var weekdays = moment().localeData().weekdays(),
+                weekdaysShort = moment().localeData().weekdaysShort(),
+                weekdaysMin = moment().localeData().weekdaysMin(),
+                shift = moment().localeData()._week.dow;
+            assert.deepEqual(
+                moment().localeData().weekdays(true),
+                weekdays.slice(shift, 7).concat(weekdays.slice(0, shift)),
+                'weekdays should localeSort'
+            );
+            assert.deepEqual(
+                moment().localeData().weekdaysShort(true),
+                weekdaysShort.slice(shift, 7).concat(weekdaysShort.slice(0, shift)),
+                'weekdaysShort should localeSort'
+            );
+            assert.deepEqual(
+                moment().localeData().weekdaysMin(true),
+                weekdaysMin.slice(shift, 7).concat(weekdaysMin.slice(0, shift)),
+                'weekdaysMin should localeSort'
+            );
+        });
+    }
+
+    /*global QUnit:false*/
+
+    function localeModule(name, lifecycle) {
+        QUnit.module('locale:' + name, {
+            beforeEach: function () {
+                moment.locale(name);
+                moment.createFromInputFallback = function (config) {
+                    throw new Error('input not handled by moment: ' + config._i);
+                };
+                setupDeprecationHandler(test, moment);
+                if (lifecycle && lifecycle.setup) {
+                    lifecycle.setup();
+                }
+            },
+            afterEach: function () {
+                moment.locale('en');
+                teardownDeprecationHandler(test, moment);
+                if (lifecycle && lifecycle.teardown) {
+                    lifecycle.teardown();
+                }
+            },
+        });
+        defineCommonLocaleTests(name);
+    }
+
     localeModule('ku');
 
     var months = [
@@ -78475,12 +80305,12 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ m: 45 }), true),
-            'en time',
+            'én time',
             '45 minutes = an hour'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ m: 89 }), true),
-            'en time',
+            'én time',
             '89 minutes = an hour'
         );
         assert.equal(
@@ -78500,12 +80330,12 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ h: 22 }), true),
-            'en dag',
+            'én dag',
             '22 hours = a day'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ h: 35 }), true),
-            'en dag',
+            'én dag',
             '35 hours = a day'
         );
         assert.equal(
@@ -78515,7 +80345,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 1 }), true),
-            'en dag',
+            'én dag',
             '1 day = a day'
         );
         assert.equal(
@@ -78530,17 +80360,17 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 26 }), true),
-            'en måned',
+            'én måned',
             '26 days = a month'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 30 }), true),
-            'en måned',
+            'én måned',
             '30 days = a month'
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ d: 43 }), true),
-            'en måned',
+            'én måned',
             '43 days = a month'
         );
         assert.equal(
@@ -78560,7 +80390,7 @@
         );
         assert.equal(
             start.from(moment([2007, 1, 28]).add({ M: 1 }), true),
-            'en måned',
+            'én måned',
             '1 month = a month'
         );
         assert.equal(
@@ -119933,22 +121763,22 @@
                     diff < -6
                         ? 'sameElse'
                         : diff < -1
-                        ? 'lastWeek'
-                        : diff < 0
-                        ? 'lastDay'
-                        : diff < 1
-                        ? 'sameDay'
-                        : diff < 2
-                        ? 'nextDay'
-                        : diff < 7
-                        ? 'nextWeek'
-                        : myMoment.month() === now.month() &&
-                          myMoment.year() === now.year()
-                        ? 'thisMonth'
-                        : nextMonth.month() === myMoment.month() &&
-                          nextMonth.year() === myMoment.year()
-                        ? 'nextMonth'
-                        : 'sameElse';
+                          ? 'lastWeek'
+                          : diff < 0
+                            ? 'lastDay'
+                            : diff < 1
+                              ? 'sameDay'
+                              : diff < 2
+                                ? 'nextDay'
+                                : diff < 7
+                                  ? 'nextWeek'
+                                  : myMoment.month() === now.month() &&
+                                      myMoment.year() === now.year()
+                                    ? 'thisMonth'
+                                    : nextMonth.month() === myMoment.month() &&
+                                        nextMonth.year() === myMoment.year()
+                                      ? 'nextMonth'
+                                      : 'sameElse';
             return retVal;
         };
 
@@ -122434,8 +124264,8 @@
         );
         assert.equal(
             moment('2012-05-25', 'YYYY-M-DD', true).isValid(),
-            true,
-            'valid one-digit month'
+            false,
+            'isValid one-digit month'
         );
         assert.equal(
             moment('2012-05-25', 'YYYY-MM-DD', true).isValid(),
@@ -122455,8 +124285,8 @@
         );
         assert.equal(
             moment('2012-05-02', 'YYYY-MM-D', true).isValid(),
-            true,
-            'valid two-digit day'
+            false,
+            'isValid two-digit day'
         );
         assert.equal(
             moment('2012-05-02', 'YYYY-MM-DD', true).isValid(),
@@ -122490,6 +124320,114 @@
             moment('123', 'S', true).isValid(),
             false,
             'invalid three-digit milisecond'
+        );
+
+        assert.equal(
+            moment('2002-05-02 09:30:26', 'YYYY-MM-DD H:mm:ss', true).isValid(),
+            false,
+            'invalid two-digit hour'
+        );
+
+        assert.equal(
+            moment('2002-05-02 11:30:26', 'YYYY-MM-DD H:mm:ss', true).isValid(),
+            true,
+            'valid two-digit hour'
+        );
+
+        assert.equal(
+            moment('2002-05-02 09:30:26', 'YYYY-MM-DD h:mm:ss', true).isValid(),
+            false,
+            'invalid two-digit hour'
+        );
+
+        assert.equal(
+            moment('2002-05-02 11:30:26', 'YYYY-MM-DD h:mm:ss', true).isValid(),
+            true,
+            'valid two-digit hour'
+        );
+
+        assert.equal(
+            moment('2002-05-02 09:30:26', 'YYYY-MM-DD k:mm:ss', true).isValid(),
+            false,
+            'invalid two-digit hour'
+        );
+
+        assert.equal(
+            moment('2002-05-02 11:30:26', 'YYYY-MM-DD k:mm:ss', true).isValid(),
+            true,
+            'valid two-digit hour'
+        );
+
+        assert.equal(
+            moment('2002-05-02 11:09:26', 'YYYY-MM-DD hh:m:ss', true).isValid(),
+            false,
+            'invalid two-digit minute'
+        );
+
+        assert.equal(
+            moment('2002-05-02 11:12:26', 'YYYY-MM-DD hh:m:ss', true).isValid(),
+            true,
+            'valid two-digit minute'
+        );
+
+        assert.equal(
+            moment('2002-05-02 11:09:06', 'YYYY-MM-DD hh:mm:s', true).isValid(),
+            false,
+            'invalid two-digit second'
+        );
+
+        assert.equal(
+            moment('2002-05-02 11:09:16', 'YYYY-MM-DD hh:mm:s', true).isValid(),
+            true,
+            'valid two-digit second'
+        );
+
+        assert.equal(
+            moment('2012-W07', 'YYYY-[W]W', true).isValid(),
+            false,
+            'invalid two-digit week'
+        );
+
+        assert.equal(
+            moment('2012-W17', 'YYYY-[W]W', true).isValid(),
+            true,
+            'valid two-digit week'
+        );
+
+        assert.equal(
+            moment('2012-W07', 'YYYY-[W]w', true).isValid(),
+            false,
+            'invalid two-digit week'
+        );
+
+        assert.equal(
+            moment('2012-W17', 'YYYY-[W]w', true).isValid(),
+            true,
+            'valid two-digit week'
+        );
+
+        assert.equal(
+            moment('08 June 2012', ['D MMMM YYYY'], true).isValid(),
+            false,
+            'invalid two-digit day'
+        );
+
+        assert.equal(
+            moment('18 June 2012', ['D MMMM YYYY'], true).isValid(),
+            true,
+            'valid two-digit day'
+        );
+
+        assert.equal(
+            moment('2012-05-02', 'YYYY-M-DD', true).isValid(),
+            false,
+            'invalid two-digit month'
+        );
+
+        assert.equal(
+            moment('2012-11-02', 'YYYY-M-DD', true).isValid(),
+            true,
+            'valid two-digit month'
         );
 
         assert.equal(
@@ -123304,10 +125242,6 @@
         return Object.prototype.hasOwnProperty.call(a, b);
     }
 
-    function addUnitAlias(unit, shorthand) {
-        var lowerCase = unit.toLowerCase();
-    }
-
     var hookCallback;
 
     function hooks() {
@@ -123319,30 +125253,6 @@
             (typeof Function !== 'undefined' && input instanceof Function) ||
             Object.prototype.toString.call(input) === '[object Function]'
         );
-    }
-
-    function isLeapYear(year) {
-        return (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
-    }
-
-    function absFloor(number) {
-        if (number < 0) {
-            // -0 -> 0
-            return Math.ceil(number) || 0;
-        } else {
-            return Math.floor(number);
-        }
-    }
-
-    function toInt(argumentForCoercion) {
-        var coercedNumber = +argumentForCoercion,
-            value = 0;
-
-        if (coercedNumber !== 0 && isFinite(coercedNumber)) {
-            value = absFloor(coercedNumber);
-        }
-
-        return value;
     }
 
     function zeroFill(number, targetLength, forceSign) {
@@ -123396,6 +125306,8 @@
         match1to4 = /\d{1,4}/, //       0 - 9999
         match1to6 = /[+-]?\d{1,6}/, // -999999 - 999999
         matchSigned = /[+-]?\d+/, //    -inf - inf
+        match1to2NoLeadingZero = /^[1-9]\d?/, //         1-99
+        match1to2HasZero = /^([1-9]\d|\d)/, //           0-99
         regexes;
 
     regexes = {};
@@ -123413,6 +125325,26 @@
             typeof input === 'number' ||
             Object.prototype.toString.call(input) === '[object Number]'
         );
+    }
+
+    function absFloor(number) {
+        if (number < 0) {
+            // -0 -> 0
+            return Math.ceil(number) || 0;
+        } else {
+            return Math.floor(number);
+        }
+    }
+
+    function toInt(argumentForCoercion) {
+        var coercedNumber = +argumentForCoercion,
+            value = 0;
+
+        if (coercedNumber !== 0 && isFinite(coercedNumber)) {
+            value = absFloor(coercedNumber);
+        }
+
+        return value;
     }
 
     var tokens = {};
@@ -123442,11 +125374,56 @@
         });
     }
 
+    function isLeapYear(year) {
+        return (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
+    }
+
     var YEAR = 0,
         MONTH = 1,
         HOUR = 3,
         MINUTE = 4,
         SECOND = 5;
+
+    // FORMATTING
+
+    addFormatToken('Y', 0, 0, function () {
+        var y = this.year();
+        return y <= 9999 ? zeroFill(y, 4) : '+' + y;
+    });
+
+    addFormatToken(0, ['YY', 2], 0, function () {
+        return this.year() % 100;
+    });
+
+    addFormatToken(0, ['YYYY', 4], 0, 'year');
+    addFormatToken(0, ['YYYYY', 5], 0, 'year');
+    addFormatToken(0, ['YYYYYY', 6, true], 0, 'year');
+
+    // PARSING
+
+    addRegexToken('Y', matchSigned);
+    addRegexToken('YY', match1to2, match2);
+    addRegexToken('YYYY', match1to4, match4);
+    addRegexToken('YYYYY', match1to6, match6);
+    addRegexToken('YYYYYY', match1to6, match6);
+
+    addParseToken(['YYYYY', 'YYYYYY'], YEAR);
+    addParseToken('YYYY', function (input, array) {
+        array[YEAR] =
+            input.length === 2 ? hooks.parseTwoDigitYear(input) : toInt(input);
+    });
+    addParseToken('YY', function (input, array) {
+        array[YEAR] = hooks.parseTwoDigitYear(input);
+    });
+    addParseToken('Y', function (input, array) {
+        array[YEAR] = parseInt(input, 10);
+    });
+
+    // HOOKS
+
+    hooks.parseTwoDigitYear = function (input) {
+        return toInt(input) + (toInt(input) > 68 ? 1900 : 2000);
+    };
 
     function mod(n, x) {
         return ((n % x) + x) % x;
@@ -123559,64 +125536,14 @@
 
     // FORMATTING
 
-    addFormatToken('Y', 0, 0, function () {
-        var y = this.year();
-        return y <= 9999 ? zeroFill(y, 4) : '+' + y;
-    });
-
-    addFormatToken(0, ['YY', 2], 0, function () {
-        return this.year() % 100;
-    });
-
-    addFormatToken(0, ['YYYY', 4], 0, 'year');
-    addFormatToken(0, ['YYYYY', 5], 0, 'year');
-    addFormatToken(0, ['YYYYYY', 6, true], 0, 'year');
-
-    // ALIASES
-
-    addUnitAlias('year');
-
-    // PARSING
-
-    addRegexToken('Y', matchSigned);
-    addRegexToken('YY', match1to2, match2);
-    addRegexToken('YYYY', match1to4, match4);
-    addRegexToken('YYYYY', match1to6, match6);
-    addRegexToken('YYYYYY', match1to6, match6);
-
-    addParseToken(['YYYYY', 'YYYYYY'], YEAR);
-    addParseToken('YYYY', function (input, array) {
-        array[YEAR] =
-            input.length === 2 ? hooks.parseTwoDigitYear(input) : toInt(input);
-    });
-    addParseToken('YY', function (input, array) {
-        array[YEAR] = hooks.parseTwoDigitYear(input);
-    });
-    addParseToken('Y', function (input, array) {
-        array[YEAR] = parseInt(input, 10);
-    });
-
-    // HOOKS
-
-    hooks.parseTwoDigitYear = function (input) {
-        return toInt(input) + (toInt(input) > 68 ? 1900 : 2000);
-    };
-
-    // FORMATTING
-
     addFormatToken('w', ['ww', 2], 'wo', 'week');
     addFormatToken('W', ['WW', 2], 'Wo', 'isoWeek');
 
-    // ALIASES
-
-    addUnitAlias('week');
-    addUnitAlias('isoWeek');
-
     // PARSING
 
-    addRegexToken('w', match1to2);
+    addRegexToken('w', match1to2, match1to2NoLeadingZero);
     addRegexToken('ww', match1to2, match2);
-    addRegexToken('W', match1to2);
+    addRegexToken('W', match1to2, match1to2NoLeadingZero);
     addRegexToken('WW', match1to2, match2);
 
     addWeekParseToken(
@@ -123644,12 +125571,6 @@
 
     addFormatToken('e', 0, 0, 'weekday');
     addFormatToken('E', 0, 0, 'isoWeekday');
-
-    // ALIASES
-
-    addUnitAlias('day');
-    addUnitAlias('weekday');
-    addUnitAlias('isoWeekday');
 
     // PARSING
 
@@ -123733,10 +125654,6 @@
     meridiem('a', true);
     meridiem('A', false);
 
-    // ALIASES
-
-    addUnitAlias('hour');
-
     // PARSING
 
     function matchMeridiem(isStrict, locale) {
@@ -123745,9 +125662,9 @@
 
     addRegexToken('a', matchMeridiem);
     addRegexToken('A', matchMeridiem);
-    addRegexToken('H', match1to2);
-    addRegexToken('h', match1to2);
-    addRegexToken('k', match1to2);
+    addRegexToken('H', match1to2, match1to2HasZero);
+    addRegexToken('h', match1to2, match1to2NoLeadingZero);
+    addRegexToken('k', match1to2, match1to2NoLeadingZero);
     addRegexToken('HH', match1to2, match2);
     addRegexToken('hh', match1to2, match2);
     addRegexToken('kk', match1to2, match2);
@@ -123839,13 +125756,9 @@
         return this.localeData().months(this, format);
     });
 
-    // ALIASES
-
-    addUnitAlias('month');
-
     // PARSING
 
-    addRegexToken('M', match1to2);
+    addRegexToken('M', match1to2, match1to2NoLeadingZero);
     addRegexToken('MM', match1to2, match2);
     addRegexToken('MMM', function (isStrict, locale) {
         return locale.monthsShortRegex(isStrict);
@@ -127555,6 +129468,12 @@
             assert.equal(arg, 5);
         };
         durationObject.foo(5);
+    });
+
+    test('valueOf and asMilliseconds have the same function', function (assert) {
+        var t1 = +moment.duration({ months: 2 }),
+            t2 = moment.duration({ months: 2 }).asMilliseconds();
+        assert.ok(t1 === t2, 'the final value should be equal');
     });
 
 })));
@@ -136150,6 +138069,29 @@
         }
     });
 
+    test('destructive operation', function (assert) {
+        assert.equal(
+            moment('2018-05-15').add(100, 'years').isValid(),
+            true,
+            'add 100 years is valid'
+        );
+        assert.equal(
+            moment('2018-05-15').add(1000000, 'years').isValid(),
+            false,
+            'add 1000000 years is invalid'
+        );
+        assert.equal(
+            moment('2018-05-15').subtract(100, 'years').isValid(),
+            true,
+            'subtract 100 years is valid'
+        );
+        assert.equal(
+            moment('2018-05-15').subtract(1000000, 'years').isValid(),
+            false,
+            'subtract 1000000 years is invalid'
+        );
+    });
+
 })));
 
 
@@ -143269,6 +145211,14 @@
         assert.equal(moment([2008, 11, 29]).weekYear(), 2009);
         assert.equal(moment([2009, 11, 27]).weekYear(), 2009);
         assert.equal(moment([2009, 11, 28]).weekYear(), 2010);
+
+        moment.locale('dow:1 doy:4', { week: { dow: 1, doy: 4 } });
+        assert.equal(moment([2015, 11, 27]).locale('dow:1 doy:4').weekYear(), 2015);
+        assert.equal(
+            moment([2015, 11, 27]).locale('dow:1 doy:4').weekYear(2015).date(),
+            27
+        );
+        moment.defineLocale('dow:1 doy:4', null);
     });
 
     // Verifies that the week number, week day computation is correct for all dow, doy combinations
@@ -147283,27 +149233,9 @@
         assert.equal(moment().zone(-90).format('ZZ'), '+0130', '-90 -> +0130');
         assert.equal(moment().zone(-120).format('ZZ'), '+0200', '-120 -> +0200');
 
-        assert.equal(
-            moment()
-                .zone(+60)
-                .format('ZZ'),
-            '-0100',
-            '+60 -> -0100'
-        );
-        assert.equal(
-            moment()
-                .zone(+90)
-                .format('ZZ'),
-            '-0130',
-            '+90 -> -0130'
-        );
-        assert.equal(
-            moment()
-                .zone(+120)
-                .format('ZZ'),
-            '-0200',
-            '+120 -> -0200'
-        );
+        assert.equal(moment().zone(+60).format('ZZ'), '-0100', '+60 -> -0100');
+        assert.equal(moment().zone(+90).format('ZZ'), '-0130', '+90 -> -0130');
+        assert.equal(moment().zone(+120).format('ZZ'), '-0200', '+120 -> -0200');
     });
 
     test('parse zone without a timezone', function (assert) {
